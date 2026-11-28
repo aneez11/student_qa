@@ -1,25 +1,25 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, BookOpen, ChevronRight, FileText, Loader2, Layers3 } from "lucide-react";
+import { ArrowRight, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Navbar } from "@/components/Navbar";
 import type { Chapters } from "@/lib/types";
-import { GRADE_DATA, API_ENDPOINTS } from "@/lib/constants";
+import { API_ENDPOINTS, GRADE_DATA } from "@/lib/constants";
 import { getTotalQuestions } from "@/lib/helpers";
 
 const Grade = () => {
   const { gradeId } = useParams();
   const [chapterIds, setChapterIds] = useState<string[]>([]);
-  const [loading, setLoading] = useState<boolean>(true);
+  const [chapters, setChapters] = useState<Chapters[]>([]);
+  const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+
   const numericGradeId = Number(gradeId);
   const currentGrade =
     numericGradeId in GRADE_DATA
       ? GRADE_DATA[numericGradeId as keyof typeof GRADE_DATA]
       : undefined;
 
-  const [chapters, setChapters] = useState<Record<string, Chapters[]>>({});
   const breadcrumbs = useMemo(
     () => [
       { label: "Home", to: "/" },
@@ -29,84 +29,67 @@ const Grade = () => {
   );
 
   useEffect(() => {
-    const fetchChapters = async () => {
-      if (!gradeId) return;
+    if (!gradeId) return;
+    const controller = new AbortController();
 
+    const load = async () => {
       setLoading(true);
       setError(null);
+
       try {
-        const response = await fetch(API_ENDPOINTS.CHAPTER_INDEX(gradeId));
-        if (!response.ok) {
-          throw new Error(`Failed to load index.json for grade ${gradeId}`);
+        const indexResponse = await fetch(API_ENDPOINTS.CHAPTER_INDEX(gradeId), {
+          signal: controller.signal,
+        });
+        if (!indexResponse.ok) {
+          throw new Error(`Could not load the chapter list for grade ${gradeId}.`);
         }
 
-        const chapterFiles: string[] = await response.json();
-        const chapterIds = chapterFiles.map((file) =>
-          file.replace(/\.json$/, "")
+        const files: string[] = await indexResponse.json();
+        const ids = files.map((file) => file.replace(/\.json$/, ""));
+        setChapterIds(ids);
+
+        const chapterData = await Promise.all(
+          ids.map(async (id) => {
+            const response = await fetch(API_ENDPOINTS.CHAPTER_DATA(gradeId, id), {
+              signal: controller.signal,
+            });
+            if (!response.ok) {
+              throw new Error(`Could not load chapter ${id}.`);
+            }
+            return (await response.json()) as Chapters;
+          }),
         );
 
-        setChapterIds(chapterIds);
+        setChapters(chapterData);
       } catch (err) {
+        if (controller.signal.aborted) return;
         console.error(err);
-        setError("Failed to load chapter list. Please try again later.");
+        setError(err instanceof Error ? err.message : "Something went wrong while loading chapters.");
       } finally {
-        setLoading(false);
+        if (!controller.signal.aborted) setLoading(false);
       }
     };
 
-    fetchChapters();
+    load();
+    return () => controller.abort();
   }, [gradeId]);
 
-  useEffect(() => {
-    const fetchChapters = async (gradeId: string) => {
-      if (chapterIds.length === 0) return;
-
-      setLoading(true);
-      setError(null);
-      try {
-        // Fetch chapters with better error handling and caching
-        const chapterPromises = chapterIds.map(async (id) => {
-          const response = await fetch(API_ENDPOINTS.CHAPTER_DATA(gradeId, id));
-          if (!response.ok) {
-            throw new Error(
-              `Failed to fetch chapter ${id}: ${response.statusText}`
-            );
-          }
-          return response.json();
-        });
-
-        const chapterData = await Promise.all(chapterPromises);
-
-        if (currentGrade && currentGrade.subjects.length > 0) {
-          setChapters({
-            [currentGrade.subjects[0]]: chapterData,
-          });
-        }
-      } catch (err) {
-        console.error("Error loading chapter list for", gradeId, err);
-        setError(
-          err instanceof Error
-            ? err.message
-            : "Failed to load chapters. Please try again later."
-        );
-      } finally {
-        setLoading(false);
-      }
-    };
-    if (gradeId) {
-      fetchChapters(gradeId);
-    }
-  }, [gradeId, currentGrade, chapterIds]);
+  const totalQuestions = useMemo(
+    () => chapters.reduce((total, chapter) => total + getTotalQuestions(chapter), 0),
+    [chapters],
+  );
 
   if (loading) {
     return (
       <div className="min-h-screen">
         <Navbar breadcrumbs={breadcrumbs} />
-        <div className="flex items-center justify-center px-4 py-24">
-          <div className="rounded-[2rem] border border-border/60 bg-card/80 px-8 py-10 text-center shadow-xl backdrop-blur">
-            <Loader2 className="mx-auto mb-4 h-12 w-12 animate-spin text-primary" />
-            <p className="text-lg font-medium">Loading chapter library...</p>
-            <p className="mt-2 text-sm text-muted-foreground">Pulling the latest chapter index and question counts.</p>
+        <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6" aria-busy="true">
+          <div className="h-8 w-1/2 animate-pulse rounded-md bg-muted" />
+          <div className="mt-2 h-4 w-1/3 animate-pulse rounded-md bg-muted/70" />
+          <div className="mt-8 grid gap-2 sm:grid-cols-2">
+            {[0, 1, 2, 3].map((item) => (
+              <div key={item} className="h-20 animate-pulse rounded-xl border border-border bg-muted/40" />
+            ))}
           </div>
         </div>
       </div>
@@ -117,136 +100,69 @@ const Grade = () => {
     return (
       <div className="min-h-screen">
         <Navbar breadcrumbs={breadcrumbs} />
-        <div className="flex items-center justify-center px-4 py-24">
-          <div className="max-w-md rounded-[2rem] border border-border/60 bg-card/80 p-8 text-center shadow-xl backdrop-blur">
-            <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-destructive/10 text-destructive">
-              <Layers3 className="h-7 w-7" />
-            </div>
-            <h3 className="text-lg font-semibold">Error loading content</h3>
-            <p className="mt-2 text-sm leading-7 text-muted-foreground">{error}</p>
-            <Button asChild className="mt-6 rounded-full">
-              <Link to="/">Back to home</Link>
-            </Button>
-          </div>
+        <div className="mx-auto max-w-md px-4 py-16 text-center sm:px-6">
+          <h1 className="text-lg font-semibold">Could not load this grade</h1>
+          <p className="mt-2 text-sm leading-6 text-muted-foreground">{error}</p>
+          <Button asChild variant="outline" className="mt-6">
+            <Link to="/">Back to home</Link>
+          </Button>
         </div>
       </div>
     );
   }
 
-  const totalQuestions = Object.values(chapters)
-    .flatMap((subjectChapters) => subjectChapters)
-    .reduce((total, chapter) => total + getTotalQuestions(chapter), 0);
-
   return (
-    <div className="min-h-screen pb-16">
+    <div className="min-h-screen pb-20">
       <Navbar breadcrumbs={breadcrumbs} />
 
-      <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        <section className="mb-8 rounded-[2rem] border border-border/60 bg-card/70 p-6 shadow-sm backdrop-blur lg:p-8">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <div>
-              <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
-                <BookOpen className="h-3.5 w-3.5" />
-                {currentGrade?.name || "Grade"}
-              </div>
-              <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-                Chapter library
-              </h1>
-              <p className="mt-2 max-w-2xl text-sm leading-7 text-muted-foreground">
-                Jump into the subject overview, scan chapter counts, and open the reading view from here.
-              </p>
-            </div>
-            <div className="grid gap-3 sm:grid-cols-3">
-              <div className="rounded-2xl border border-border/60 bg-background/80 px-4 py-3">
-                <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Subjects</div>
-                <div className="mt-1 text-lg font-semibold">{currentGrade?.subjects.length || 0}</div>
-              </div>
-              <div className="rounded-2xl border border-border/60 bg-background/80 px-4 py-3">
-                <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Chapters</div>
-                <div className="mt-1 text-lg font-semibold">{chapterIds.length}</div>
-              </div>
-              <div className="rounded-2xl border border-border/60 bg-background/80 px-4 py-3">
-                <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Questions</div>
-                <div className="mt-1 text-lg font-semibold">{totalQuestions}</div>
-              </div>
-            </div>
-          </div>
-        </section>
+      <main className="mx-auto max-w-4xl px-4 sm:px-6">
+        <header className="pt-8 sm:pt-10">
+          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+            {currentGrade?.name ?? `Grade ${gradeId}`}
+          </h1>
+          <p className="mt-2 text-sm text-muted-foreground">
+            {chapterIds.length} chapter{chapterIds.length === 1 ? "" : "s"} · {totalQuestions} question
+            {totalQuestions === 1 ? "" : "s"}
+          </p>
+        </header>
 
-        <div className="grid gap-6 lg:grid-cols-[280px_minmax(0,1fr)]">
-          <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
-            <Card className="border-border/60 bg-card/80 shadow-sm backdrop-blur">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2 text-lg">
-                  <Layers3 className="h-5 w-5 text-primary" />
-                  Subjects
-                </CardTitle>
-                <CardDescription>
-                  Available subjects for {currentGrade?.name}
-                </CardDescription>
-              </CardHeader>
-              <CardContent className="space-y-2">
-                {currentGrade?.subjects.map((subject) => (
-                  <a
-                    key={subject}
-                    href={`#${subject.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
-                    className="flex items-center justify-between rounded-2xl border border-border/60 bg-background/80 px-4 py-3 text-sm font-medium transition-all hover:border-primary/30 hover:bg-primary/5"
-                  >
-                    <span>{subject}</span>
-                    <ChevronRight className="h-4 w-4 text-muted-foreground" />
-                  </a>
-                ))}
-              </CardContent>
-            </Card>
-          </aside>
+        <ul className="mt-6 divide-y divide-border overflow-hidden rounded-xl border border-border bg-card">
+          {chapters.map((chapter) => {
+            const count = getTotalQuestions(chapter);
 
-          <div className="space-y-8">
-            {Object.entries(chapters).map(([subject, subjectChapters]) => (
-              <section key={subject} id={subject.toLowerCase().replace(/[^a-z0-9]+/g, "-")} className="space-y-4">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-                    <FileText className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <h2 className="text-2xl font-bold tracking-tight">{subject}</h2>
-                    <p className="text-sm text-muted-foreground">Select a chapter to start reading.</p>
-                  </div>
-                </div>
+            return (
+              <li key={chapter.chapter_no}>
+                <Link
+                  to={`/grade/${gradeId}/${chapter.chapter_no}`}
+                  className="group flex items-center gap-3 px-4 py-3.5 transition-colors hover:bg-muted/50 sm:px-5"
+                >
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-muted text-xs font-semibold tabular-nums text-muted-foreground">
+                    {chapter.chapter_no}
+                  </span>
 
-                <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-                  {subjectChapters.map((chapter) => (
-                    <Link key={chapter.chapter_no} to={`/grade/${gradeId}/${chapter.chapter_no}`} className="group">
-                      <Card className="relative h-full overflow-hidden rounded-[1.75rem] border-border/60 bg-card/90 shadow-sm transition-all duration-300 group-hover:-translate-y-1 group-hover:border-primary/30 group-hover:shadow-xl">
-                        <div className="absolute inset-x-0 top-0 h-1 bg-linear-to-r from-primary via-teal-500 to-emerald-400" />
-                        <CardHeader className="pb-3 pt-6">
-                          <div className="flex items-center justify-between gap-3">
-                            <span className="inline-flex rounded-full bg-muted px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                              Chapter {chapter.chapter_no}
-                            </span>
-                            <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
-                              {getTotalQuestions(chapter)} questions
-                            </span>
-                          </div>
-                          <CardTitle className="pt-2 text-xl leading-snug transition-colors group-hover:text-primary">
-                            {chapter.name}
-                          </CardTitle>
-                        </CardHeader>
-                        <CardContent className="pb-6">
-                          <div className="mb-4 h-1.5 overflow-hidden rounded-full bg-muted">
-                            <div className="h-full w-2/3 rounded-full bg-linear-to-r from-primary to-teal-500 transition-all duration-300 group-hover:w-full" />
-                          </div>
-                          <Button className="w-full rounded-full" variant="outline">
-                            View chapter <ArrowLeft className="h-4 w-4 rotate-180" />
-                          </Button>
-                        </CardContent>
-                      </Card>
-                    </Link>
-                  ))}
-                </div>
-              </section>
-            ))}
-          </div>
-        </div>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-sm font-medium text-foreground group-hover:text-primary">
+                      {chapter.name}
+                    </span>
+                    <span className="mt-0.5 block text-xs text-muted-foreground">
+                      {count} question{count === 1 ? "" : "s"} · {chapter.questions.length} group
+                      {chapter.questions.length === 1 ? "" : "s"}
+                    </span>
+                  </span>
+
+                  <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground/60 transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
+                </Link>
+              </li>
+            );
+          })}
+
+          {chapters.length === 0 && (
+            <li className="flex flex-col items-center gap-2 px-6 py-12 text-center">
+              <FileText className="h-5 w-5 text-muted-foreground" />
+              <p className="text-sm font-medium">No chapters available yet</p>
+            </li>
+          )}
+        </ul>
       </main>
     </div>
   );

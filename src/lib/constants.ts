@@ -32,15 +32,18 @@ export const GRADE_DATA = {
 
 // Available grades for home page
 export const AVAILABLE_GRADES = [
-  { id: 9, name: "Grade 9", subjects: 8, questions: 400, color: "bg-cyan-500" },
-  {
-    id: 10,
-    name: "Grade 10",
-    subjects: 8,
-    questions: 450,
-    color: "bg-amber-500",
-  },
+  { id: 9, name: "Grade 9", chapters: 7, questions: 281 },
+  { id: 10, name: "Grade 10", chapters: 5, questions: 522 },
 ] as const;
+
+// Code fence languages registered with the syntax highlighter
+export const CODE_LANGUAGES = [
+  "python",
+  "sql",
+  "xml",
+  "javascript",
+  "plaintext",
+];
 
 // API endpoints
 export const API_ENDPOINTS = {

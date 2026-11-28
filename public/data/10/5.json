@@ -1,109 +1,484 @@
 {
   "chapter_no": 5,
-  "name": "Digital Commerce",
+  "name": "AI Contemporary Technologies",
   "questions": [
     {
-      "question_group": "Write very short answer of the following questions:",
+      "question_group": "Descriptive Questions - Answer the following questions briefly",
       "questions": [
         {
           "id": 1,
-          "question": "a. What is digital commerce?",
-          "answer": "Digital commerce is buying and selling products or services using digital platforms.",
+          "question": "a) Write any three advantages of Artificial Intelligence (AI).",
+          "answer": "<p>Three advantages of AI are:</p><ol><li>It performs tasks that normally need human intelligence, such as learning from past experience, understanding language, recognizing pictures and making decisions.</li><li>It diagnoses diseases from medical images, recommends products and enables self-driving cars, making work faster and smarter.</li><li>It helps in security through facial recognition and anomaly detection, and reduces human effort in repetitive tasks.</li></ol>",
           "content_type": "text"
         },
         {
           "id": 2,
-          "question": "b. What is e-commerce?",
-          "answer": "E-commerce is commercial transactions conducted online over the internet.",
-          "content_type": "text"
+          "question": "b) Write the differences between Artificial Intelligence (AI) and Machine Learning (ML).",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Artificial Intelligence (AI)",
+              "Machine Learning (ML)"
+            ],
+            "rows": [
+              [
+                "Meaning",
+                "A broad field that aims to make machines think and act like humans.",
+                "A part of AI that helps machines learn from data."
+              ],
+              [
+                "Scope",
+                "Includes reasoning, problem-solving, learning and decision-making.",
+                "Mainly focuses on learning patterns from data and improving over time."
+              ],
+              [
+                "Dependence on data",
+                "Can work with or without learning from data.",
+                "Always needs data to learn and make predictions."
+              ],
+              [
+                "Examples",
+                "Siri, self-driving cars, chatbots.",
+                "YouTube recommendations, spam filters, Google autocomplete."
+              ],
+              [
+                "Relationship",
+                "AI is the bigger concept.",
+                "ML is a subset inside AI."
+              ]
+            ]
+          }
         },
         {
           "id": 3,
-          "question": "c. What is the primary goal of G2C model?",
-          "answer": "The G2C model aims to provide government services directly to citizens efficiently.",
+          "question": "c) Mention any two chatbots used for generating text and images.",
+          "answer": "<p>Two chatbots are ChatGPT (developed by OpenAI) and Google Gemini (formerly Bard). Both can answer questions, write text and help create content such as stories, emails and ideas.</p>",
           "content_type": "text"
         },
         {
           "id": 4,
-          "question": "d. What is e-governance?",
-          "answer": "E-governance is using digital technology to provide government services and information to the public.",
+          "question": "d) What is e-commerce? Mention any two e-commerce websites of Nepal.",
+          "answer": "<p>e-Commerce (Electronic Commerce) means buying and selling goods and services using the internet. Instead of going to physical shops, people visit online stores through websites and mobile apps, order products and make payments online. Two e-commerce websites of Nepal are Daraz and Foodmandu.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 5,
+          "question": "e) Which AI tool is used for suggesting code while writing computer programs?",
+          "answer": "<p>GitHub Copilot is used for suggesting code while writing programs. It is an AI-powered coding assistant developed by GitHub in collaboration with OpenAI that suggests code lines or entire functions inside editors like Visual Studio Code.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 6,
+          "question": "f) Write any three AI-integrated application tools.",
+          "answer": "<p>Three AI-integrated application tools are Google Docs (Smart Compose, grammar and spelling check, voice typing), Gmail (Smart Compose, Smart Reply, spam filtering) and Microsoft Office 365 (Editor in Word, Design Ideas in PowerPoint, Data Analysis in Excel).</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 7,
+          "question": "g) Write any three ethical issues in AI. Give one reason why AI ethics is necessary.",
+          "answer": "<p>Three ethical issues in AI are Bias, Privacy and Security. AI ethics is necessary because AI can make decisions, give advice and control machines, so it must be made sure that it does not harm people, spread false information, harm privacy or treat people unfairly.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 8,
+          "question": "h) Write any two applications of the Internet of Things (IoT).",
+          "answer": "<p>Two applications of IoT are Smart Homes (smart lights, smart TVs and voice-controlled assistants like Alexa) and Smart Health Devices (smartwatches and health trackers that check heart rate, steps and sleep patterns and send data to doctors).</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 9,
+          "question": "i) Write any two applications of Virtual Reality (VR).",
+          "answer": "<p>Two applications of VR are Education (virtual classrooms, science labs and medical training) and Gaming &amp; Entertainment (3D video games, adventure rides and immersive storytelling).</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 10,
+          "question": "j) Write any three features of cloud computing.",
+          "answer": "<p>Three features of cloud computing are:</p><ol><li>On-Demand Service: users can access services whenever they need them.</li><li>Broad Network Access: cloud services work on computers, tablets and smartphones through the internet.</li><li>Rapid Elasticity: resources can be quickly expanded or reduced based on demand.</li></ol><p>Resource Pooling, Measured Service and Virtualization are the remaining features.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 11,
+          "question": "k) Why are generative AI tools important? Give the examples of generative AI tools.",
+          "answer": "<p>Generative AI tools are important because they can create new content such as stories, pictures, songs and designs by learning from existing data, instead of only giving answers. They save time and help people in different fields. Examples are GitHub Copilot, ChatGPT and Google Gemini.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 12,
+          "question": "l) Write any two merits and any two demerits of cloud computing.",
+          "answer": "<p>Two merits: Cost Saving (no need to buy expensive hardware or software; you pay only for what you use) and Accessibility (data and applications can be accessed from anywhere using the internet).</p><p>Two demerits: Internet Dependency (a stable internet connection is needed; without it access is limited) and Security and Privacy Risks (storing data online may expose it to hacking or unauthorized access).</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 13,
+          "question": "m) What is e-governance? Write any two common examples of e-governance.",
+          "answer": "<p>e-Governance (Electronic Governance) means using technology and the internet to provide government services to citizens easily and quickly, so people do not have to visit government offices. Two common examples are filling online forms for passports and checking SEE exam results online. Paying water and electricity bills through apps is another example.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 14,
+          "question": "n) What is e-education? Write any two merits and any two demerits of e-education.",
+          "answer": "<p>e-Education (Electronic Education) means teaching and learning through the internet using computers, smartphones and digital platforms, so students and teachers can connect online for classes, share study materials and take exams.</p><p>Two merits: Flexibility (students can learn anytime and anywhere) and Access to Resources (a wide range of digital learning materials, videos and online libraries).</p><p>Two demerits: Lack of Social Interaction (limited face-to-face interaction with teachers and peers) and Self-Discipline Required (students need to be self-motivated to study online).</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 15,
+          "question": "o) What is the importance of a chatbot?",
+          "answer": "<p>A chatbot is a computer program that talks with users through text or voice and provides information or services. It is important because it answers questions instantly at any time, gives human-like replies, helps students with homework and definitions, writes content, explains difficult topics and translates languages, which saves time and effort.</p>",
           "content_type": "text"
         }
       ]
     },
     {
-      "question_group": "Write short answer of the following questions:",
+      "question_group": "Descriptive Questions - Answer the following questions comprehensively",
       "questions": [
         {
-          "id": 1,
-          "question": "a. Why does G2B play a crucial role in business development?",
-          "answer": "G2B (Government to Business) plays a crucial role in business development by providing services like licenses, tax information, and regulations, which help businesses operate smoothly and efficiently.",
+          "id": 16,
+          "question": "a) What is Artificial Intelligence (AI)? Explain with an example. Mention the applications of AI.",
+          "answer": "<p>Artificial Intelligence (AI) is the ability of a computer or machine to think, learn and make decisions like humans. AI does not have emotions like humans, but it can process information and give useful results by using data and patterns. It is a branch of computer science that makes machines smart and helps computers perform tasks that normally need human intelligence, such as learning from past experience, understanding language, recognizing pictures, solving problems and making decisions.</p><p>Example: voice assistants like Siri or Google Assistant, which understand spoken commands and reply.</p><p>Applications of AI: Healthcare (diagnosing diseases from X-rays and MRIs), Education (lessons that adapt to learners' needs), Transportation (self-driving cars, traffic management, route optimization), Retail &amp; E-commerce (product recommendations), Smart Assistants, Security (facial recognition, anomaly detection, cybersecurity monitoring), Robotics (assembling products or assisting in surgeries) and Natural Language Processing.</p>",
           "content_type": "text"
         },
         {
-          "id": 2,
-          "question": "b. Why is the concept of e-governance developed?",
-          "answer": "E-governance was developed to make government services more efficient, transparent, and accessible to citizens through the use of digital technology.",
+          "id": 17,
+          "question": "b) What is Machine Learning (ML)? Differentiate between supervised and unsupervised learning with suitable examples. Mention the applications of ML.",
+          "answer": "<p>Machine Learning (ML) is a part of AI where computers learn from data and improve themselves without being directly told what to do. We do not always give clear rules; as the machine gets more information, it becomes smarter, like teaching a child who learns from examples.</p><table border='1' cellpadding='5' style='border-collapse: collapse;'><thead><tr><th>Supervised Learning</th><th>Unsupervised Learning</th></tr></thead><tbody><tr><td>Uses labeled data (with correct answers)</td><td>Uses unlabeled data (no correct answers)</td></tr><tr><td>Learning is guided, like a teacher</td><td>Learning is unguided; the machine finds patterns itself</td></tr><tr><td>Predicts outcomes or classifies data</td><td>Discovers hidden patterns or groups in data</td></tr><tr><td>Examples: spam detection, image recognition, house price prediction</td><td>Examples: customer grouping, anomaly detection, image clustering</td></tr></tbody></table><p>Applications of ML: Recommendation Systems (YouTube, Netflix, Amazon), Search Engines (Google autocomplete), Healthcare, Finance (credit card fraud detection), Self-Driving Cars (Tesla Autopilot), Voice and Speech Recognition (Siri, Google Assistant) and Image and Face Recognition (face unlock on smartphones).</p>",
           "content_type": "text"
         },
         {
-          "id": 3,
-          "question": "c. Why is G2G model developed?",
-          "answer": "The G2G (Government to Government) model is developed to improve communication, coordination, and data sharing between different government departments and agencies.",
+          "id": 18,
+          "question": "c) How does Artificial Intelligence play a crucial role in the field of robotics? Explain.",
+          "answer": "<p>AI in Robotics means using Artificial Intelligence to make robots smart and intelligent. In the past, robots could only follow fixed instructions given by humans, but with AI, robots can now think, learn from experience and make decisions on their own. AI helps robots sense their surroundings, find patterns and act according to the situation.</p><p>For example, a cleaning robot uses sensors to detect a wall or obstacle in front of it, and AI helps it decide whether to turn left or right so it avoids hitting the wall and continues cleaning without stopping. It is used in hospitals, factories, homes and transport services, and improves the robot's ability to handle new situations without human help. Simulation, using tools like MIT Scratch and RoboBlockly, lets students test such robotic tasks safely on a computer.</p>",
           "content_type": "text"
         },
         {
-          "id": 4,
-          "question": "d. How does G2G model increase the efficiency of the government processes?",
-          "answer": "G2G increases efficiency by allowing departments to share information electronically, reduce paperwork, speed up decision-making, and minimize errors.",
+          "id": 19,
+          "question": "d) What is Integrated AI? Mention any two uses of integrated AI tools in office work with examples.",
+          "answer": "<p>Integrated AI tools are advanced systems that combine several AI abilities such as text writing, image making, voice recognition, translation and decision-making into one platform, so they perform multiple jobs together in a smooth and smart way.</p><p>Two uses in office work are:</p><ol><li>Writing and checking documents: Google Docs uses Smart Compose to suggest words, and grammar and spelling check to correct mistakes.</li><li>Managing presentations and spreadsheets: Microsoft Office 365 uses Design Ideas in PowerPoint to suggest layouts and Data Analysis in Excel to find patterns and create charts automatically.</li></ol>",
           "content_type": "text"
         },
         {
-          "id": 5,
-          "question": "e. How does G2E improve the knowledge of the employee?",
-          "answer": "G2E (Government to Employee) improves employee knowledge by providing online training, resources, and information, which helps employees perform their work more effectively.",
+          "id": 20,
+          "question": "e) What is the Internet of Things (IoT)? How does IoT help in the development of smart cities and smart homes?",
+          "answer": "<p>The Internet of Things (IoT) is a technology where everyday physical objects like machines, home appliances, vehicles, lights and security systems are connected to the internet. These devices collect and share data with each other through the internet without human help, which makes them smart because they can sense, send and receive information.</p><p>In <strong>smart homes</strong>, devices like smart lights, smart TVs and voice-controlled assistants make homes more comfortable and safe; lights turn on automatically when someone enters a room. In <strong>smart cities</strong>, traffic control systems, smart streetlights and public safety alarms help the city run better. IoT is also used in agriculture (sensors for soil moisture, weather and water levels), smart transportation and factories.</p>",
           "content_type": "text"
         },
         {
-          "id": 6,
-          "question": "f. Differentiate between e-commerce and e-business.",
-          "answer": "E-commerce involves buying and selling products or services online, while e-business includes e-commerce plus all other business processes like customer service, supply chain management, and internal operations done electronically.",
+          "id": 21,
+          "question": "f) How does cloud computing make computing tasks reliable? Mention the features of cloud computing.",
+          "answer": "<p>Cloud computing allows people to store, manage and access data and programs over the internet instead of using their personal computer's hard drive. It makes computing tasks reliable because data is backed up automatically on online servers and can be recovered quickly during system failure, security updates happen automatically, files can be accessed from any device, and many users can work on the same document at the same time.</p><p>Features: On-Demand Service, Broad Network Access, Resource Pooling, Rapid Elasticity, Measured Service and Virtualization.</p>",
           "content_type": "text"
         },
         {
-          "id": 7,
-          "question": "g. List out the technology related to e-commerce.",
-          "answer": "Technologies related to e-commerce include the internet, websites, mobile apps, online payment systems, electronic data interchange (EDI), and cloud computing.",
+          "id": 22,
+          "question": "g) What is cloud computing? Explain the cloud computing models.",
+          "answer": "<p>Cloud computing is a modern technology that allows people to store, manage and access data and programs over the internet instead of using their personal computer's hard drive. It provides computing services like storage, software and processing power through online servers called the cloud, and popular providers include Google Cloud, Amazon Web Services (AWS), Microsoft Azure, IBM Cloud and Oracle Cloud.</p><p>The three cloud service models are:</p><ol><li><strong>SaaS (Software as a Service):</strong> provides ready-made software that users access directly through the internet without installing anything, e.g., Google Docs, Gmail, Microsoft 365, Zoom.</li><li><strong>PaaS (Platform as a Service):</strong> offers a complete platform for developers to create, test and deploy applications, e.g., Google App Engine, Azure App Service, Firebase.</li><li><strong>IaaS (Infrastructure as a Service):</strong> provides virtual computing resources such as servers, storage and networks, e.g., Amazon EC2, Google Compute Engine, Azure Virtual Machines.</li></ol>",
           "content_type": "text"
         },
         {
-          "id": 8,
-          "question": "h. Write the features of e-commerce.",
-          "answer": "The features of e-commerce include: <ol><li>Online shopping lets customers look at and buy things from anywhere anytime without going to stores.</li><li>Electronic payments give safe and quick money transfers using digital ways like cards and online wallets.</li><li>Global reach lets businesses talk to customers all over the world, making market chances bigger.</li><li>Convenience gives customers an easy shopping experience that works all day every day with simple menus.</li><li>Faster transactions make order and payment handling quick, saving a lot of time for people.</li><li>Lower operating costs help businesses spend less on store buildings and workers.</li></ol>",
+          "id": 23,
+          "question": "h) Illustrate the merits and demerits of e-commerce with suitable examples.",
+          "answer": "<p><strong>Merits:</strong></p><ol><li>Convenience: shop anytime and anywhere, e.g., ordering clothes from Daraz without visiting a shop.</li><li>Wider Reach: businesses can sell to customers worldwide.</li><li>Cost-Effective: reduces costs for shops, staff and marketing.</li><li>Easy Comparison: customers compare prices and features easily.</li><li>Faster Transactions: payments and deliveries are quicker.</li></ol><p><strong>Demerits:</strong></p><ol><li>Security Risks: online transactions may be vulnerable to fraud or hacking.</li><li>No Physical Inspection: customers cannot see or touch products before buying.</li><li>Delivery Issues: products may be delayed or damaged during shipping.</li><li>Internet Dependency: requires a stable internet connection.</li><li>Privacy Concerns: personal data may be misused without consent.</li></ol>",
           "content_type": "text"
         },
         {
-          "id": 9,
-          "question": "i. Write the limitations of e-commerce.",
-          "answer": "The limitations of e-commerce include: <ol><li>Security risks can lead to data theft and fraud, making customers worry about their personal information.</li><li>Lack of personal interaction means no face-to-face talks, which can make the buying experience less fun.</li><li>Dependency on internet means if the connection fails, shopping stops completely for users.</li><li>Technical issues like website crashes or slow loading can frustrate users and stop sales.</li><li>Limited trust among some customers happens because they fear scams or poor product quality online.</li></ol>",
+          "id": 24,
+          "question": "i) How does e-governance make services reliable and effective for citizens? Illustrate with examples.",
+          "answer": "<p>e-Governance uses technology and the internet to provide government services to citizens easily and quickly. It makes services reliable and effective because citizens can access services online anytime and anywhere, records stay transparent which reduces corruption, time is saved by avoiding visits to government offices, paperwork and administrative costs are reduced, and applications are processed faster.</p><p>Examples: filling online forms for passports, checking SEE exam results online and paying water and electricity bills through apps.</p>",
           "content_type": "text"
         },
         {
-          "id": 10,
-          "question": "j. What are the common models of e-commerce?",
-          "answer": "The common models of e-commerce are: <ol><li><strong>B2B (Business to Business):</strong> Businesses sell to other businesses online.</li><li><strong>B2C (Business to Consumer):</strong> Businesses sell directly to consumers online.</li><li><strong>C2C (Consumer to Consumer):</strong> Consumers sell to other consumers online.</li><li><strong>C2B (Consumer to Business):</strong> Consumers sell to businesses online.</li></ol>",
+          "id": 25,
+          "question": "j) How does e-education change the traditional education system? Why is it reliable for the teaching-learning process? Illustrate with examples.",
+          "answer": "<p>e-Education means teaching and learning through the internet using computers, smartphones and digital platforms. It changes the traditional system by letting students and teachers connect online for classes, share study materials and give or take exams without being physically in school or college.</p><p>It is reliable because learning is flexible (anytime and anywhere), students get a wide range of digital materials, videos and online libraries, it is cost-effective, learning can be personalized at the student's own pace and interactive tools like multimedia, quizzes and virtual classrooms enhance understanding. Examples: attending online classes on Zoom, watching recorded lessons on YouTube, or joining courses on Khan Academy and Coursera. Its limits are internet dependency, lack of social interaction and the need for self-discipline.</p>",
           "content_type": "text"
         },
         {
-          "id": 11,
-          "question": "k. Write the common models of e-governance.",
-          "answer": "The common models of e-governance are: <ol><li><strong>G2C (Government to Citizen):</strong> Government provides services to citizens online.</li><li><strong>G2B (Government to Business):</strong> Government interacts with businesses electronically.</li><li><strong>G2G (Government to Government):</strong> Government departments communicate digitally.</li><li><strong>G2E (Government to Employee):</strong> Government offers services to employees online.</li></ol>",
+          "id": 26,
+          "question": "k) Mention the merits and demerits of cloud computing.",
+          "answer": "<p><strong>Merits:</strong></p><ol><li>Cost Saving: no need to buy expensive hardware or software; pay only for what you use.</li><li>Accessibility: data and applications are available from anywhere using the internet.</li><li>Scalability: storage and computing power can be increased or decreased as needed.</li><li>Automatic Updates: software and security updates happen automatically.</li><li>Data Backup &amp; Recovery: automatic backup and quick recovery during system failure.</li><li>Collaboration: many users can work on the same project at the same time.</li></ol><p><strong>Demerits:</strong></p><ol><li>Internet Dependency: a stable internet connection is required.</li><li>Security and Privacy Risks: online data may be exposed to hacking.</li><li>Limited Control: users have less control over hardware and software.</li><li>Downtime Issues: outages can temporarily stop access.</li><li>Ongoing Costs: continuous use may cost more over time.</li><li>Data Transfer Limitations: uploading or downloading large data can be slow and costly.</li></ol>",
           "content_type": "text"
         },
         {
-          "id": 12,
-          "question": "l. Write the similarities between e-commerce and traditional commerce.",
-          "answer": "The similarities between e-commerce and traditional commerce are: <ol><li>Both involve buying and selling goods or services</li><li>Both require customer interaction</li><li>Both aim to generate profit</li><li>Both involve exchange of value through transactions</li></ol> ",
+          "id": 27,
+          "question": "l) What is robotics. Explain the applications of robotics.",
+          "answer": "<p>Robotics is a field of technology that designs, builds and operates robots to perform tasks automatically. With AI, robots can sense their surroundings, learn from experience and make decisions on their own instead of only following fixed instructions.</p><p>Applications of robotics include hospitals (assisting in surgeries), factories (assembling products and monitoring production), homes (cleaning robots that detect walls and obstacles), transport services (self-driving vehicles and GPS-based systems), agriculture and space or disaster-response work where humans cannot easily go.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 28,
+          "question": "m) What is ethical issues in AI? Explain ethical issues in AI.",
+          "answer": "<p>Ethics in AI means the set of rules, principles and moral guidelines that decide how AI should be created, used and controlled to be fair, safe and helpful for everyone. The main ethical issues in AI are:</p><ol><li><strong>Bias:</strong> unfair or unequal behaviour shown by AI when its training data is unbalanced, incomplete or favours one group. For example, an AI trained mostly with images of men may wrongly favour male candidates.</li><li><strong>Privacy:</strong> keeping personal information such as names, photos, locations and voice recordings safe. For example, a voice assistant recording private talks without asking is a privacy risk.</li><li><strong>Security:</strong> protecting AI systems from being hacked or misused. For example, if someone hacks a self-driving car's AI system, it could control the car dangerously.</li></ol>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Write the Full Form of:",
+      "questions": [
+        {
+          "id": 29,
+          "question": "a) AI",
+          "answer": "<p>Artificial Intelligence</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 30,
+          "question": "b) ML",
+          "answer": "<p>Machine Learning</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 31,
+          "question": "c) VR",
+          "answer": "<p>Virtual Reality</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 32,
+          "question": "d) IoT",
+          "answer": "<p>Internet of Things</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 33,
+          "question": "e) XR",
+          "answer": "<p>Extended Reality</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 34,
+          "question": "f) AR",
+          "answer": "<p>Augmented Reality</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 35,
+          "question": "g) MR",
+          "answer": "<p>Mixed Reality</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 36,
+          "question": "h) e-Commerce",
+          "answer": "<p>Electronic Commerce</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 37,
+          "question": "i) e-Governance",
+          "answer": "<p>Electronic Governance</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Write the tech terms for the following:",
+      "questions": [
+        {
+          "id": 38,
+          "question": "a) A technology that allows machines to think, learn, and make decisions like humans.",
+          "answer": "<p>Artificial Intelligence (AI)</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 39,
+          "question": "b) The ability of a machine to learn from data without being directly programmed.",
+          "answer": "<p>Machine Learning (ML)</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 40,
+          "question": "c) A computer-generated, three-dimensional environment that allows people to experience and interact with a virtual world.",
+          "answer": "<p>Virtual Reality (VR)</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 41,
+          "question": "d) A branch of AI where a computer learns using labeled data.",
+          "answer": "<p>Supervised Learning</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 42,
+          "question": "e) A technology where devices like lights, fans, and security systems are connected to the internet and work smartly.",
+          "answer": "<p>Internet of Things (IoT)</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 43,
+          "question": "f) An AI-powered code-writing tool developed by GitHub and OpenAI.",
+          "answer": "<p>GitHub Copilot</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 44,
+          "question": "g) A program or tool that automatically offers suggested sentences or phrases while typing in applications like Gmail.",
+          "answer": "<p>Smart Compose</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 45,
+          "question": "h) An AI-based system used to block unwanted or harmful emails.",
+          "answer": "<p>Spam Filtering</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 46,
+          "question": "i) A type of AI tool that can answer users' questions through text or voice chat.",
+          "answer": "<p>Chatbot</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 47,
+          "question": "j) The moral principles and rules for the safe and fair use of AI systems.",
+          "answer": "<p>Ethics in AI</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 48,
+          "question": "k) A computer program that imitates real-world robot actions on a computer before testing them physically.",
+          "answer": "<p>Simulation</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 49,
+          "question": "l) A form of learning where the machine learns patterns and relationships from unlabeled data.",
+          "answer": "<p>Unsupervised Learning</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 50,
+          "question": "m) Online service that allows storing, managing, and accessing data through the internet.",
+          "answer": "<p>Cloud Computing</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 51,
+          "question": "n) A platform where online shopping is done using the internet.",
+          "answer": "<p>e-Commerce</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 52,
+          "question": "o) A digital service that provides government-related information and services online.",
+          "answer": "<p>e-Governance</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Application-based Questions",
+      "questions": [
+        {
+          "id": 53,
+          "question": "a) Suppose you are a school IT officer and want to manage attendance, assignments, and notices online for students. Which technology will you suggest for storing and accessing this information? Write one reason for your choice.",
+          "answer": "<p>I will suggest cloud computing, using a service like Google Drive or OneDrive. Reason: data and files are stored on online servers, so students and teachers can access attendance, assignments and notices anytime and anywhere from any device with an internet connection, and the data is backed up automatically.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 54,
+          "question": "b) A farmer wants to monitor the soil moisture and temperature of his field using smart devices. Which technology will be suitable for him, and how does it help?",
+          "answer": "<p>The Internet of Things (IoT) is suitable. Sensors in the field check soil moisture, weather and water levels and send the data through the internet, so the farmer can monitor the field from his phone and water or protect the crops at the right time. This helps him grow crops in a smarter way and reduce waste.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 55,
+          "question": "c) During an online class, a teacher asks students to share notes and documents quickly through the internet. Which digital service should they use, and why?",
+          "answer": "<p>They should use cloud storage such as Google Drive, OneDrive or Dropbox. These services let students upload notes and documents online and share a link, so everyone can open the latest file immediately from any device, and many people can work on the same document at the same time.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 56,
+          "question": "d) You are writing an email in Gmail, and the system starts showing suggested replies like \"Thank you\" and \"Okay, noted.\" Which AI feature is helping you, and what is its benefit?",
+          "answer": "<p>The feature is Smart Reply. Its benefit is that it offers ready-made short replies for common emails, so the user can reply quickly with just a click and save time and effort.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 57,
+          "question": "e) A game developer wants to create a 3D video game that gives players an immersive, life like experience. Which technology should they use, and give one reason.",
+          "answer": "<p>The developer should use Virtual Reality (VR). Reason: VR takes users into a completely digital, imaginary world using a VR headset that displays 3D scenes, so the real world is fully replaced by the virtual game world and players feel as if they are inside it.</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Case Study-based Questions",
+      "questions": [
+        {
+          "id": 58,
+          "question": "a) Case: A large shopping website uses AI to manage its customer orders, suggest products, block spam reviews, and give automatic replies to customer queries. It also stores product images, prices, and customer details online. i. Which AI technology is being used for suggesting products to customers? ii. Which service allows storing product images and customer data online? iii. Which AI feature blocks fake or unwanted reviews?",
+          "answer": "<p>i) Machine Learning is used for suggesting products, through a Recommendation System that studies the customer's past behaviour and browsing history.</p><p>ii) Cloud computing (cloud storage) allows storing product images, prices and customer data online, e.g., Google Cloud, AWS or Azure.</p><p>iii) AI-based spam filtering (with Natural Language Processing) blocks fake or unwanted reviews and spam.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 59,
+          "question": "b) Case: A modern school uses different digital technologies to manage learning and administrative tasks. Students share assignments through online storage, teachers take virtual classes, and the computer lab uses AI tools to help students improve their writing and coding. i. Which technology helps students to store and submit assignments online? ii. Which AI tool can suggest coding solutions for students in computer classes? iii. Which technology is used for taking virtual online classes with real-time interaction?",
+          "answer": "<p>i) Cloud computing / cloud storage (e.g., Google Drive, OneDrive) helps students store and submit assignments online.</p><p>ii) GitHub Copilot suggests coding solutions by completing code automatically while students type.</p><p>iii) e-Education platforms such as Zoom or Microsoft Teams are used for virtual online classes with real-time interaction.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 60,
+          "question": "c) Case: A city hospital has installed smart devices to monitor patient health conditions like heart rate and oxygen levels. The system uses AI to alert doctors if any patient's condition becomes serious. Smart security cameras and automatic lighting systems are also installed in the hospital for safety and energy-saving. i. Which technology connects these smart medical devices to the internet for monitoring? ii. Which technology is used to control the smart security cameras and lighting systems in the hospital? iii. Why is AI important in such a hospital monitoring system? Give one reason.",
+          "answer": "<p>i) The Internet of Things (IoT) connects the smart medical devices to the internet so they can collect and share health data.</p><p>ii) IoT (a smart building/smart home system) is used to control the smart security cameras and automatic lighting systems.</p><p>iii) AI is important because it studies the patient data, finds patterns and alerts doctors immediately when a patient's condition becomes serious, so treatment can start on time.</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Activity-based Questions",
+      "questions": [
+        {
+          "id": 61,
+          "question": "a. Form a group of three students. Collect and list the names of at least five AI tools or applications you or your family members use in daily life. Write how each one helps in daily activities.",
+          "answer": "<p>Five AI tools and their help:</p><ol><li>Google Assistant / Siri – understands voice commands and answers questions or sets reminders.</li><li>YouTube / Netflix recommendations – suggests videos and movies based on what we watched.</li><li>Google Maps – finds the fastest route and predicts traffic.</li><li>Gmail Smart Reply / Smart Compose – suggests quick replies and completes sentences while writing email.</li><li>Face unlock on smartphones – recognizes the owner's face to unlock the phone securely.</li></ol>",
+          "content_type": "text"
+        },
+        {
+          "id": 62,
+          "question": "b. In pairs, discuss and draw a simple flowchart to show how a smart home IoT system automatically turns on and off lights based on motion detection. Present your flowchart and explain each step to the class.",
+          "answer": "<p>Flowchart steps: (1) Motion sensor detects movement in the room → (2) Sensor sends the signal through the internet to the smart home controller → (3) The controller checks the rule, e.g., \"if motion = yes, light = on\" → (4) If movement is detected, the controller sends a command and the light turns ON → (5) When no movement is detected for a set time, the sensor reports it, the controller sends another command and the light turns OFF → (6) The system repeats this check continuously to save energy.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 63,
+          "question": "c. Work in a group of four. Visit your school's computer lab or research online (under teacher's supervision) to explore how cloud storage is used for sharing documents and assignments. Prepare a short poster/chart showing its benefits for students and teachers.",
+          "answer": "<p>Benefits of cloud storage for students: assignments can be submitted online from anywhere, files are never lost because of automatic backup, notes can be shared with classmates through a link and the same file can be edited together. Benefits for teachers: assignments arrive in one place, feedback can be given online, study materials can be shared with the whole class at once and progress can be checked anytime. Examples: Google Drive, OneDrive and Dropbox.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 64,
+          "question": "d. Form a group of three students. List four different e-Services available in Nepal (like online shopping, online bill payment, or online exam results). Discuss how these services make people's lives easier and present your findings in the class.",
+          "answer": "<p>Four e-Services in Nepal: (1) Online shopping (Daraz), (2) Online bill payment (water, electricity and mobile recharge through apps), (3) Online exam results (SEE results portal) and (4) e-Governance services such as online passport forms and citizenship applications. These services make life easier because people save travel time, pay and apply from home, get instant information and avoid standing in long queues at offices.</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Practical-based Questions",
+      "questions": [
+        {
+          "id": 65,
+          "question": "1) Show how AI helps a robot work in a simulation. Observe how it senses walls or obstacles and moves automatically.",
+          "answer": "<p>Open a simulation platform such as MIT Scratch or RoboBlockly.com and add a robot sprite. Program it to move forward continuously; add a wall/obstacle sprite and use the sensing blocks so that when the robot touches the wall, it changes direction and continues. This shows that without AI the robot would stop at the wall, but with AI it senses the obstacle, decides a new path and keeps working.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 66,
+          "question": "2) Use tools like ChatGPT, GitHub Copilot, and Google Gemini to learn, write, or create simple content.",
+          "answer": "<p>Open ChatGPT or Google Gemini and ask a question, e.g., \"Explain the water cycle in simple words\"; compare the answer with the textbook. Then open Visual Studio Code with GitHub Copilot, start writing a small Python loop and observe the suggested code while typing. Note how each tool helps: ChatGPT and Gemini answer and write content, while Copilot suggests code.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 67,
+          "question": "3) Visit e-commerce, e-governance, and e-education sites to see how people shop, get services, and learn online.",
+          "answer": "<p>Visit an e-commerce site such as Daraz and add a product to the cart to see the ordering and payment steps; visit an e-governance site to open an online form or check exam results; and visit an e-education platform such as Khan Academy or Coursera to open a lesson. Record the services each site provides and how each saves time compared with visiting a place physically.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 68,
+          "question": "4) Explore VR or XR sites to take a virtual tour and see how they create 3-D or mixed-reality experiences.",
+          "answer": "<p>Open a virtual tour site or a mobile AR app and take a virtual tour of a museum or historical place. Observe how the 3D scene responds as you move, and how AR app places digital objects, like animals, on top of the real camera view. Note the devices used (VR headset, smartphone or smart glasses) and how the experience blends the real and digital worlds.</p>",
           "content_type": "text"
         }
       ]

@@ -16,9 +16,10 @@ export function getTotalQuestions(chapter: Chapters): number {
 export function filterQuestions(
   questions: QuestionGroup[],
   searchQuery: string,
-  contentFilter: string,
   groupFilter: string,
 ): QuestionGroup[] {
+  const query = searchQuery.trim().toLowerCase();
+
   return questions
     .filter((group) => {
       const matchesGroup =
@@ -28,12 +29,10 @@ export function filterQuestions(
     .map((group) => ({
       ...group,
       questions: group.questions.filter((q) => {
-        const matchesContentType =
-          contentFilter === "all" || q.content_type === contentFilter;
-        const matchesSearch =
-          q.question?.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          q.answer?.toLowerCase().includes(searchQuery.toLowerCase());
-        return matchesContentType && matchesSearch;
+        return (
+          q.question?.toLowerCase().includes(query) ||
+          q.answer?.toLowerCase().includes(query)
+        );
       }),
     }))
     .filter((group) => group.questions.length > 0);

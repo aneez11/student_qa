@@ -1,278 +1,2213 @@
 {
   "chapter_no": 4,
-  "name": "Computer Security",
+  "name": "Programming in Python",
   "questions": [
     {
-      "question_group": "Write very short answer of the following questions:",
+      "question_group": "Answer the following questions briefly",
       "questions": [
         {
           "id": 1,
-          "question": "a. What is computer security?",
-          "answer": "Computer security is the process of protecting computer systems and data from theft, damage, or unauthorized access.",
+          "question": "a) What is the purpose of the def keyword in Python?",
+          "answer": "<p>The <code>def</code> keyword is used to define (create) a user-defined function. It is followed by the function name, optional parameters in parentheses and a colon, and then the indented function body.</p>",
           "content_type": "text"
         },
         {
           "id": 2,
-          "question": "b. What is information security?",
-          "answer": "Information security is the practice of protecting information and its critical elements from unauthorized access and use.",
-          "content_type": "text"
+          "question": "b) Write the difference between division operator (/) and floor division (//).",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "/ (Division)",
+              "// (Floor Division)"
+            ],
+            "rows": [
+              [
+                "Result type",
+                "Returns the exact quotient as a floating-point number.",
+                "Returns only the whole-number part of the quotient, discarding the decimal part."
+              ],
+              [
+                "Example",
+                "10 / 3 gives 3.3333333333333335",
+                "10 // 3 gives 3"
+              ],
+              [
+                "Use",
+                "Used when the decimal value of the quotient is needed.",
+                "Used when only the integer quotient is needed."
+              ]
+            ]
+          }
         },
         {
           "id": 3,
-          "question": "c. What is hacking?",
-          "answer": "Hacking is the act of identifying and exploiting weaknesses in a computer system or network to gain unauthorized access.",
+          "question": "c) Which function is used to display the first few records of a CSV file using pandas?",
+          "answer": "<p>The <code>head()</code> function is used. For example, <code>print(students.head())</code> shows the first five records by default, and <code>students.head(3)</code> shows the first three records.</p>",
           "content_type": "text"
         },
         {
           "id": 4,
-          "question": "d. Who is hacker?",
-          "answer": "A hacker is a person who uses technical knowledge to gain unauthorized access to data or computer systems.",
+          "question": "d) What is library function.",
+          "answer": "<p>A library function (also called a built-in function) is a predefined function that Python provides and that can be used directly without defining it. Examples are <code>print()</code>, <code>input()</code>, <code>len()</code>, <code>sum()</code>, <code>max()</code> and <code>abs()</code>.</p>",
           "content_type": "text"
         },
         {
           "id": 5,
-          "question": "e. Define the term 'ethical hacker.'",
-          "answer": "An ethical hacker is a security expert who legally penetrates a system to find and fix vulnerabilities to improve security.",
+          "question": "e) Write the types of python operators.",
+          "answer": "<p>The common types of Python operators are:</p><ol><li>Arithmetic operators: +, -, *, /, //, %, **</li><li>Relational (comparison) operators: ==, !=, &lt;, &gt;, &lt;=, &gt;=</li><li>Logical operators: and, or, not</li><li>Assignment operators: =, +=, -=, *=, /=, //=, %=, **=</li></ol>",
           "content_type": "text"
         },
         {
           "id": 6,
-          "question": "f. What is phishing attack?",
-          "answer": "Phishing is a fraudulent attempt to obtain sensitive information like passwords by pretending as a trustworthy entity.",
+          "question": "f) What is the use of the break statement in a loop?",
+          "answer": "<p>The <code>break</code> statement immediately exits the loop when a condition is met, so the remaining iterations are not executed and control moves to the statement after the loop.</p>",
           "content_type": "text"
         },
         {
           "id": 7,
-          "question": "g. What is keylogger?",
-          "answer": "A keylogger is a type of surveillance software or hardware used to record every keystroke made on a computer keyboard.",
+          "question": "g) Write the basic fundamental syntax of python.",
+          "answer": "<ol><li>Uses indentation instead of {} to define code blocks.</li><li>End of the statements do not require semicolons.</li><li>Single-line comments use #, and multi-line comments use triple quotes (\"\"\" \"\"\").</li><li>Python is case-sensitive, meaning Name and name are different variables.</li><li>No need to declare variable types; Python assigns types dynamically.</li><li>Python allows multiple statements in one line using ;, but it is not recommended.</li><li>Long statements can be split using \\ or enclosed in parentheses.</li></ol>",
           "content_type": "text"
         },
         {
           "id": 8,
-          "question": "h. What is botnet?",
-          "answer": "A botnet is a network of private computers infected with malicious software and controlled as a group without the owners' knowledge.",
+          "question": "h) Which file mode is used to open a file for reading only?",
+          "answer": "<p>The <code>r</code> (read) mode is used to open a file for reading only. It is the default mode, and it gives an error if the file does not exist.</p>",
           "content_type": "text"
         },
         {
           "id": 9,
-          "question": "i. What is rootkit?",
-          "answer": "A rootkit is a collection of software tools that enable an unauthorized user to gain control of a computer system without being detected.",
+          "question": "i) List out the python data types.",
+          "answer": "<p>The Python data types are: Numeric types (<code>int</code>, <code>float</code>), Text type (<code>str</code>), Boolean type (<code>bool</code>), Sequence types (<code>list</code>, <code>tuple</code>) and Mapping type (<code>dict</code>).</p>",
           "content_type": "text"
         },
         {
           "id": 10,
-          "question": "j. What is malicious code?",
-          "answer": "Malicious code (malware) is any code in any part of a software system intended to cause undesired effects or damage.",
+          "question": "j) Write the benefits of user defined function.",
+          "answer": "<ol><li>Code Reusability: avoids repetition by using the same function multiple times.</li><li>Modularity: breaks large programs into smaller, manageable parts.</li><li>Readability: improves the structure and clarity of the code.</li><li>Easy for Debugging: makes it easier to find and fix errors.</li></ol>",
           "content_type": "text"
         },
         {
           "id": 11,
-          "question": "k. What is social engineering?",
-          "answer": "Social engineering is a technique where attackers use psychological tricks to manipulate people into revealing confidential information or performing unauthorized actions.",
-          "content_type": "text"
+          "question": "k) Write the difference between parameter and argument.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Parameter",
+              "Argument"
+            ],
+            "rows": [
+              [
+                "Meaning",
+                "A variable listed inside the parentheses when a function is defined.",
+                "The actual value passed into a function's parameter when calling it."
+              ],
+              [
+                "Where it appears",
+                "In the function definition.",
+                "In the function call."
+              ],
+              [
+                "Example",
+                "In def greet(name):, name is the parameter.",
+                "In greet(\"Anita\"), \"Anita\" is the argument."
+              ]
+            ]
+          }
         },
         {
           "id": 12,
-          "question": "l. What is biometric system?",
-          "answer": "A biometric system is a security mechanism that identifies people based on physical traits like fingerprints or facial recognition.",
-          "content_type": "text"
+          "question": "l) Write the difference between error and exception.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Error",
+              "Exception"
+            ],
+            "rows": [
+              [
+                "Meaning",
+                "A problem in a program that causes it to stop running.",
+                "A special kind of error that can be handled during the program's execution."
+              ],
+              [
+                "Handling",
+                "Cannot usually be handled while the program runs.",
+                "Can be caught and handled using try-except."
+              ],
+              [
+                "Examples",
+                "Syntax error, runtime error, logical error.",
+                "ZeroDivisionError, ValueError, IndexError."
+              ]
+            ]
+          }
         },
         {
           "id": 13,
-          "question": "m. What is cryptography?",
-          "answer": "Cryptography is a method of protecting information by converting it into an unreadable form using mathematical techniques so that only authorized people can read it.",
-          "content_type": "text"
+          "question": "m) Write difference between library function and user defined function.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Library Function",
+              "User-Defined Function"
+            ],
+            "rows": [
+              [
+                "Definition",
+                "Predefined functions provided by Python that are used directly.",
+                "Functions created by the programmer to perform a specific task."
+              ],
+              [
+                "Created by",
+                "Python itself.",
+                "The programmer."
+              ],
+              [
+                "Keyword",
+                "No def keyword is needed; they are ready to use.",
+                "Defined using the def keyword."
+              ],
+              [
+                "Examples",
+                "print(), input(), len(), sum(), abs()",
+                "simple_interest(), area_rectangle(), calculate_grade()"
+              ]
+            ]
+          }
         },
         {
           "id": 14,
-          "question": "n. What is hardware security?",
-          "answer": "Hardware security means protecting physical parts of a computer from theft, damage, or harm caused by the environment.",
+          "question": "n) When is the else block in a try-except else statement executed?",
+          "answer": "<p>The <code>else</code> block runs only when no error occurs in the <code>try</code> block. If an exception is raised in the try block, the except block runs and the else block is skipped.</p>",
           "content_type": "text"
         },
         {
           "id": 15,
-          "question": "o. What are logical threats?",
-          "answer": "Logical threats are attacks on software or data, like viruses, malware, or hacking, that don’t involve damaging the physical hardware.",
+          "question": "o) What is a package in Python?",
+          "answer": "<p>A package is a collection of related modules grouped together in a folder (directory). It helps organize a program when it gets bigger and has many modules, and it needs a special file named <code>__init__.py</code> inside the folder to tell Python that the folder is a package.</p>",
           "content_type": "text"
         }
       ]
     },
     {
-      "question_group": "Write short answer of the following questions:",
+      "question_group": "Answer the following questions comprehensively",
       "questions": [
         {
-          "id": 1,
-          "question": "a. Why is information security needed?",
-          "answer": "Information security is needed to protect important and sensitive data from unauthorized access, theft, or misuse. It ensures that information remains confidential, accurate, and available when required, helping individuals and organizations maintain trust and prevent losses.",
-          "content_type": "text"
-        },
-        {
-          "id": 2,
-          "question": "b. Why is computer security important?",
-          "answer": "Computer security is important to protect computer systems and data from attacks, viruses, and unauthorized access. It helps prevent data loss, keeps systems running smoothly, and ensures that personal and organizational information is safe from misuse.",
-          "content_type": "text"
-        },
-        {
-          "id": 3,
-          "question": "c. Why are ethical hackers hired by well-known companies?",
-          "answer": "Well-known companies hire ethical hackers to test their computer systems for security weaknesses. These hackers try to find vulnerabilities that real hackers could exploit, so the company can fix them and protect sensitive data and resources.",
-          "content_type": "text"
-        },
-        {
-          "id": 4,
-          "question": "d. Why is phishing called a social engineering fraud?",
-          "answer": "Phishing is called social engineering fraud because it tricks people using psychological manipulation. Attackers often pretend to be trusted sources to make people reveal passwords, bank details, or other private information.",
-          "content_type": "text"
-        },
-        {
-          "id": 5,
-          "question": "e. Why are malicious codes developed?",
-          "answer": "Malicious codes, like viruses and malware, are developed to harm computer systems, steal information, or disrupt normal operations. They can cause data loss, damage software, or allow unauthorized access to sensitive information.",
-          "content_type": "text"
-        },
-        {
-          "id": 6,
-          "question": "f. Why is social engineering attack technique developed?",
-          "answer": "Social engineering attacks are developed to manipulate people into giving away confidential information or performing actions that compromise security. Instead of targeting computers directly, these attacks exploit human trust and behavior.",
-          "content_type": "text"
-        },
-        {
-          "id": 7,
-          "question": "g. What is firewall? Why is it used?",
-          "answer": "A firewall is a security system that monitors and controls network traffic between computers or networks. It is used to block unauthorized access, prevent attacks, and allow only safe and trusted data to pass through.",
-          "content_type": "text"
-        },
-        {
-          "id": 8,
-          "question": "h. Why is cryptography important?",
-          "answer": "Cryptography is important because it protects information by converting it into a secret code. Only authorized people can read it, which helps prevent unauthorized access, data theft, or misuse, ensuring confidentiality and privacy.",
-          "content_type": "text"
-        },
-        {
-          "id": 9,
-          "question": "i. Why is antivirus software developed?",
-          "answer": "Antivirus software is developed to detect, prevent, and remove harmful programs like viruses, malware, and spyware. It helps protect computer systems and data from being damaged or stolen.",
-          "content_type": "text"
-        },
-        {
-          "id": 10,
-          "question": "j. How does an updated operating system software protect from harmful activities?",
-          "answer": "An updated operating system protects computers by fixing security vulnerabilities, patching bugs, and adding new safety features. Updates help prevent hackers and malware from exploiting weaknesses in the system.",
-          "content_type": "text"
-        },
-        {
-          "id": 11,
-          "question": "k. Why is hardware important?",
-          "answer": "Hardware is important because it forms the physical parts of a computer, like the CPU, memory, and storage, which are necessary for the computer to function. Without hardware, software cannot operate.",
-          "content_type": "text"
-        },
-        {
-          "id": 12,
-          "question": "l. Why is insurance of computer systems important?",
-          "answer": "Insurance of computer systems is important to protect against financial loss caused by theft, damage, or natural disasters. It helps organizations recover quickly if the systems are harmed.",
-          "content_type": "text"
-        },
-        {
-          "id": 13,
-          "question": "m. Why are fire detectors and fire extinguishers important for hardware security?",
-          "answer": "Fire detectors and fire extinguishers are important to protect computer hardware from fire damage. They detect fire early and allow immediate action to prevent loss of expensive equipment.",
-          "content_type": "text"
-        },
-        {
-          "id": 14,
-          "question": "n. Why is an air-conditioned room ideal for computers?",
-          "answer": "An air-conditioned room is ideal because computers generate heat and can overheat. A controlled temperature prevents damage, improves performance, and increases the lifespan of the hardware.",
-          "content_type": "text"
-        },
-        {
-          "id": 15,
-          "question": "o. List down the types of computer security and explain them briefly.",
-          "answer": "The main types of computer security are : <ol><li><strong>Information Security:</strong> It deals with securing data, information, and software from unauthorized access, modification, and deletion.</li>  <li><strong>Application Security:</strong> It deals with securing an application by building security features to withstand cyber threats such as SQL (Standard Query Language) injection, DoS (Denial of Service) attacks, data breaches, etc.</li>  <li><strong>Hardware Security:</strong> It means securing a standalone computer hardware by keeping it updated and patched.</li>  <li><strong>Network Security:</strong> It deals with securing both the software and hardware technologies from the networking infrastructure.</li>  <li><strong>Cyber Security:</strong> It deals with the protection of computer systems which communicate over the internet.</li> </ol>",
-          "content_type": "text"
-        },
-        {
           "id": 16,
-          "question": "p. Give brief explanation of computer threats.",
-          "answer": "Computer threats are potential dangers that can harm computer systems or data. They include viruses, malware, hacking, phishing, and physical risks like theft or fire.",
-          "content_type": "text"
+          "question": "a) Explain the concept of file handling in Python. Write a program to create a text file, write a message in it, and then read the message from the file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>File handling is a technique in Python that allows a program to create, open, read, write, append and close files stored in the computer's permanent storage like a hard disk. It uses the built-in <code>open()</code> function with a mode (<code>r</code>, <code>w</code>, <code>a</code>) and methods like <code>write()</code>, <code>read()</code>, <code>readline()</code> and <code>close()</code>. Its importance is permanent storage, large data handling, data sharing, easy access and organized storage.</p><p>In the program, the file is opened in <code>w</code> mode to write a message, then reopened in <code>r</code> mode to read and display it.</p>",
+          "code": "file = open(\"myfile.txt\", \"w\")\nfile.write(\"Namaste, How are you?\")\nfile.close()\nfile = open(\"myfile.txt\", \"r\")\ncontent = file.read()\nprint(content)\nfile.close()"
         },
         {
           "id": 17,
-          "question": "q. Differentiate between physical and logical threats.",
-          "answer": "Physical threats affect hardware and include theft, fire, or damage. Logical threats affect software and data, such as viruses, malware, and hacking.",
-          "content_type": "text"
+          "question": "b) What is a user-defined function? Write the syntax for defining and calling a function in Python, with a practical example.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>A user-defined function is a function created by the programmer to perform a specific task. Unlike built-in functions, these functions are defined using the <code>def</code> keyword and can be customized as needed. They provide code reusability, modularity, readability and easy debugging.</p><p>Defining a function means creating it with <code>def</code>, giving it a name and specifying its code. Calling a function means executing it by using its name followed by parentheses.</p><p>Syntax:</p><pre>def function_name(parameters):\n    \"\"\"Optional docstring\"\"\"\n    statements\n    return value   # optional</pre>",
+          "code": "def greet():\n    print(\"Hello, welcome to Python!\")\ngreet()"
         },
         {
           "id": 18,
-          "question": "r. What are the common types of logical threats? Explain briefly.",
-          "answer": "Common logical threats include viruses, worms, trojans, spyware, <br/> and phishing attacks. They can steal, delete, or alter data and disrupt computer systems.",
-          "content_type": "text"
+          "question": "c) Explain the difference between local scope and global scope in Python with suitable examples.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Local Scope",
+              "Global Scope"
+            ],
+            "rows": [
+              [
+                "Where defined",
+                "Inside a function.",
+                "Outside all functions."
+              ],
+              [
+                "Accessibility",
+                "Accessible only within that function.",
+                "Accessible throughout the program, including inside functions."
+              ],
+              [
+                "Lifetime",
+                "Created when the function is called.",
+                "Created when the program starts."
+              ],
+              [
+                "Destruction",
+                "Destroyed when the function ends.",
+                "Destroyed when the program ends."
+              ],
+              [
+                "Outside access",
+                "Cannot be accessed outside the function.",
+                "Can be accessed anywhere."
+              ],
+              [
+                "Declaration",
+                "No keyword is needed.",
+                "If modified inside a function, the global keyword is needed."
+              ],
+              [
+                "Example",
+                "def show():<br>    message = \"Hello!\"<br>    print(message)",
+                "school_name = \"Everest School\"<br>def display_school():<br>    print(school_name)"
+              ]
+            ]
+          }
         },
         {
           "id": 19,
-          "question": "s. What are the information security mechanisms?",
-          "answer": "Information security mechanisms include passwords, encryption, firewalls, antivirus software, and access controls. They protect data from unauthorized access and attacks.",
-          "content_type": "text"
+          "question": "d) What are the different types of modes available in file handling in Python? Describe each mode with its purpose.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Mode",
+              "Operation",
+              "Description"
+            ],
+            "rows": [
+              [
+                "r",
+                "Read",
+                "Opens the file for reading only. It is the default mode and gives an error if the file does not exist."
+              ],
+              [
+                "w",
+                "Write",
+                "Opens the file for writing. Creates a new file if it does not exist and overwrites the existing file."
+              ],
+              [
+                "a",
+                "Append",
+                "Opens the file to add new data at the end of the existing content. Creates the file if it does not exist."
+              ]
+            ]
+          }
         },
         {
           "id": 20,
-          "question": "t. What is password? Write the characteristics of a strong password.",
-          "answer": "A password is a secret word or phrase used to access a system. A strong password should be long, contain letters, numbers, and symbols, and be hard to guess.",
-          "content_type": "text"
+          "question": "e) What is a CSV file? How do you read and write data to a CSV file using the pandas library in Python? Provide examples.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>A CSV (Comma-Separated Values) file is a simple text file where data is stored in rows and columns, and each value is separated by a comma. Its rows contain records and the first line usually contains the column headers.</p><p>The pandas library converts a CSV file directly into a DataFrame. <code>DataFrameName.to_csv(\"file.csv\", index=False)</code> writes a DataFrame to a CSV file, where <code>index=False</code> prevents pandas from adding an extra index column. <code>pd.read_csv(\"file.csv\")</code> reads a CSV file into a DataFrame.</p>",
+          "code": "import pandas as pd\ndata = {\"Name\": [\"Ramu\", \"Vurka\", \"Mahima\"], \"Marks\": [85, 90, 78]}\nstudents = pd.DataFrame(data)\nstudents.to_csv(\"students.csv\", index=False)\nprint(\"CSV file created successfully!\")\nstudents = pd.read_csv(\"students.csv\")\nprint(students)"
         },
         {
           "id": 21,
-          "question": "u. What are encryption and decryption?",
-          "answer": "Encryption is the process of converting data into a secret code to prevent unauthorized access. Decryption is converting the coded data back into its original form so it can be read.",
+          "question": "f) What is data visualization? Name any four types of charts available in Matplotlib and explain when each type is typically used.",
+          "answer": "<p>Data visualization is the process of representing information and data in the form of visual elements such as graphs, charts, plots and maps, so that patterns, trends and insights can be recognized at a glance.</p><p>Four types of charts in Matplotlib are:</p><ol><li><strong>Line chart</strong> (plt.plot): used to show trends over time, like marks increasing or sales decreasing.</li><li><strong>Bar chart</strong> (plt.bar / plt.barh): used to compare quantities of different categories and highlight the highest and lowest values.</li><li><strong>Pie chart</strong> (plt.pie): used to show the proportion or percentage of each part compared to the whole.</li><li><strong>Histogram</strong>: used to show the frequency of data in ranges (a type of bar graph).</li></ol>",
           "content_type": "text"
         },
         {
           "id": 22,
-          "question": "v. Briefly explain 'antivirus software'.",
-          "answer": "Antivirus software is a program that detects, prevents, and removes harmful programs like viruses, malware, and spyware to keep the computer safe and running properly.",
-          "content_type": "text"
+          "question": "g) Describe the purpose and working of the try-except block in Python. Write a program to handle division by zero using error handling.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>A try-except block is used to catch and handle exceptions (errors) so the program can continue running smoothly instead of crashing. The risky code is written inside the <code>try</code> block; if an error occurs there, the matching <code>except</code> block runs. Multiple except blocks can handle different exceptions, the <code>else</code> block runs only when no error occurs, and the <code>finally</code> block runs whether an error occurs or not.</p><p>In this program, dividing by zero raises a ZeroDivisionError, which is caught and handled.</p>",
+          "code": "try:\n    num1 = int(input(\"Enter a number: \"))\n    print(100 / num1)\nexcept ZeroDivisionError:\n    print(\"You cannot divide by zero.\")\nexcept ValueError:\n    print(\"Please enter a valid number.\")"
         },
         {
           "id": 23,
-          "question": "w. What are the common techniques and tools used for hardware security?",
-          "answer": "Common hardware security techniques include locks, surveillance cameras, fire detectors, air-conditioning, UPS, and secure storage. These protect hardware from theft, damage, or environmental hazards.",
-          "content_type": "text"
+          "question": "h) What is the use of the turtle graphics library in Python? Write a program to draw a square using the turtle library.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>Turtle is a standard Python library used for creating simple graphics and drawings. It comes with a virtual \"turtle\" cursor that moves around the screen, leaving a trail like a pen drawing on paper. It is used to learn programming concepts visually, draw shapes and patterns, create simple animations and make creative art projects.</p><p>The steps are: import the turtle library, create a turtle object, use turtle functions to move and draw, and finish with <code>turtle.done()</code>.</p>",
+          "code": "import turtle\nt = turtle.Turtle()\nt.shape(\"turtle\")\nfor i in range(4):\n    t.forward(100)\n    t.left(90)\nturtle.done()"
         },
         {
           "id": 24,
-          "question": "x. Why should a computer system be regularly maintained?",
-          "answer": "Regular maintenance keeps the system running smoothly, prevents hardware failure, removes unnecessary files, updates software, and protects against security threats.",
-          "content_type": "text"
+          "question": "i) Explain the difference between a module and a package in Python. How can you import and use a user-defined module in a program?",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>A module is a single file with a .py extension that contains Python code like functions, variables and classes which can be reused in other programs. A package is a collection of related modules grouped together in a folder (directory), and it needs a special file named <code>__init__.py</code> inside it.</p><p>A user-defined module is imported with <code>import module_name</code> and its items are used with the module name as a prefix, or with <code>from module_name import item_name</code> to use the item directly.</p>",
+          "code": "# math_tools.py\ndef add(a, b):\n    return a + b\n\ndef subtract(a, b):\n    return a - b\n\n# main program\nimport math_tools\nprint(math_tools.add(5, 3))\nprint(math_tools.subtract(5, 3))"
         },
         {
           "id": 25,
-          "question": "y. Why is cleanliness an important factor for the well functioning of a computer system?",
-          "answer": "Cleanliness prevents dust, dirt, and moisture from damaging hardware, overheating, or slowing down the system. A clean environment increases performance and hardware lifespan.",
-          "content_type": "text"
+          "question": "j) What are the advantages of using libraries and built-in functions in Python? Give examples of any two string functions and two math functions with their uses.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>Libraries and built-in functions are ready-made functions that perform common tasks without writing the code from scratch. They save time, make the program more powerful and efficient, and help avoid repetition.</p><p>Two string functions: <code>upper()</code> converts a string to uppercase, and <code>len()</code> returns the length of a string. Two math functions: <code>math.sqrt(x)</code> returns the square root of x, and <code>math.pow(x, y)</code> returns x raised to the power y.</p>",
+          "code": "import math\ntext = \"hello\"\nprint(text.upper())\nprint(len(text))\nprint(math.sqrt(16))\nprint(math.pow(2, 3))"
         },
         {
           "id": 26,
-          "question": "z. What is physical security mechanism?",
-          "answer": "Physical security mechanisms protect computer hardware from theft, fire, water, or environmental damage. Examples include locks, CCTV cameras, fire extinguishers, and air-conditioned rooms.",
-          "content_type": "text"
+          "question": "k) Explain the decision-making process in Python with the help of if, if-else, and if-elif-else structures. Write one example program for each.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>Decision-making means choosing different actions based on conditions. Python provides three structures:</p><ol><li><code>if</code> executes a block only when the condition is True.</li><li><code>if-else</code> executes one block when the condition is True and another block when it is False.</li><li><code>if-elif-else</code> tests several conditions in order and runs the matching branch, with else as the final default.</li></ol>",
+          "code": "# if\nx = 7\nif x > 5:\n    print(\"big\")\n\n# if-else\nn = 2\nif n % 2 == 0:\n    print(\"even\")\nelse:\n    print(\"odd\")\n\n# if-elif-else\nnum = int(input(\"Enter a number: \"))\nif num > 0:\n    print(\"Positive\")\nelif num < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")"
         },
         {
           "id": 27,
-          "question": "za. What is the role of power protection devices in the computer system?",
-          "answer": "Power protection devices like UPS and surge protectors prevent damage from sudden power cuts, voltage fluctuations, or electrical surges, keeping computers safe and running properly.",
-          "content_type": "text"
+          "question": "l) What is looping? Explain for and while loops in Python with suitable examples.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>A loop (iteration) is a process of repeatedly executing a block of code until a condition is met. Python supports two types of looping techniques:</p><ol><li><code>for</code> loop: iterates over a sequence such as range, list, tuple or string.</li><li><code>while</code> loop: repeats as long as a condition is True.</li></ol>",
+          "code": "# for loop with a range\nfor i in range(1, 6):\n    print(i)\n\n# while loop\nx = 0\nwhile x < 5:\n    print(x)\n    x += 1"
         },
         {
           "id": 28,
-          "question": "zb. What is malware? What is its purpose?",
-          "answer": "Malware is harmful software designed to damage, steal, or disrupt computer systems. Its purpose is usually to gain unauthorized access, steal data, or harm the system.",
-          "content_type": "text"
+          "question": "m) What are loop control statements? Explain break, continue, and pass statements with examples.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>Loop control statements are special statements that modify the flow of loops by skipping, terminating or executing additional actions.</p><ol><li><code>break</code> stops the loop immediately when a condition is met.</li><li><code>continue</code> skips the current iteration and moves to the next iteration.</li><li><code>pass</code> does nothing; it is a placeholder used when a statement is syntactically required but no action is needed.</li></ol>",
+          "code": "# break\nfor num in range(1, 6):\n    if num == 3:\n        break\n    print(num)\n\n# continue\nfor i in range(1, 6):\n    if i == 3:\n        continue\n    print(i)\n\n# pass\nfor i in range(1, 4):\n    if i == 2:\n        pass\n    print(i)"
         },
         {
           "id": 29,
-          "question": "zc. Define computer virus and briefly explain common types of computer viruses.",
-          "answer": "A computer virus is a type of malware that spreads by attaching itself to files or programs. Common types include boot sector viruses, file-infecting viruses, macro viruses, and worms, all of which can damage data and slow down systems.",
+          "question": "n) What is a user-defined function? How do you define and call a function in Python? Write a program to find the square of a number using a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>A user-defined function is a function created by the programmer using the <code>def</code> keyword to perform a specific task. It is defined by writing <code>def function_name(parameters):</code> followed by the indented body, and it is called by writing the function name with parentheses.</p><p>The function below receives a number as an argument and prints its square.</p>",
+          "code": "def square(num):\n    print(\"Square is:\", num * num)\nsquare(5)"
+        },
+        {
+          "id": 30,
+          "question": "o) What are built-in functions in Python? Write short programs demonstrating the use of abs(), len(), pow(), and round().",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "<p>Built-in functions (library functions) are predefined functions that Python provides and that can be used directly without defining them, such as <code>print()</code>, <code>len()</code>, <code>abs()</code>, <code>sum()</code> and <code>max()</code>.</p><ul><li><code>abs(x)</code> returns the absolute value of x.</li><li><code>len(x)</code> returns the length of a string or collection.</li><li><code>pow(x, y)</code> returns x raised to the power y.</li><li><code>round(x, n)</code> rounds x to n decimal places.</li></ul>",
+          "code": "print(abs(-7))\nprint(len(\"Python\"))\nprint(pow(2, 3))\nprint(round(3.14159, 2))"
+        },
+        {
+          "id": 31,
+          "question": "p) Write any three differences between a user-defined function and a built-in function in Python.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "User-Defined Function",
+              "Built-in Function"
+            ],
+            "rows": [
+              [
+                "Definition",
+                "Created by the programmer to perform a specific task.",
+                "Predefined by Python and ready to use."
+              ],
+              [
+                "Definition keyword",
+                "Defined using the def keyword.",
+                "No def keyword is needed; it is available directly."
+              ],
+              [
+                "Customization",
+                "Can be customized as needed.",
+                "Cannot be changed; it works in a fixed way."
+              ]
+            ]
+          }
+        },
+        {
+          "id": 32,
+          "question": "q) Write any three differences between a line chart and a bar chart in Matplotlib.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Line Chart",
+              "Bar Chart"
+            ],
+            "rows": [
+              [
+                "Method",
+                "Created with plt.plot().",
+                "Created with plt.bar() or plt.barh()."
+              ],
+              [
+                "Appearance",
+                "Connects data points using straight lines.",
+                "Uses rectangular bars whose length or height shows the value."
+              ],
+              [
+                "Best use",
+                "Shows trends over time, like marks increasing or sales decreasing.",
+                "Compares quantities of different categories and highlights the highest and lowest values."
+              ]
+            ]
+          }
+        },
+        {
+          "id": 33,
+          "question": "r) Write any three differences between a Text File (.txt) and a CSV file.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Text File (.txt)",
+              "CSV File (.csv)"
+            ],
+            "rows": [
+              [
+                "Structure",
+                "Stores plain text without any fixed row-column structure.",
+                "Stores data in rows and columns, with each value separated by a comma."
+              ],
+              [
+                "Editing",
+                "Can be opened and edited in any text editor.",
+                "Can be opened in text editors and spreadsheet software like Excel."
+              ],
+              [
+                "Use",
+                "Used for notes, messages and simple records.",
+                "Used for exchanging simple tabular data and analysis with pandas."
+              ]
+            ]
+          }
+        },
+        {
+          "id": 34,
+          "question": "s) Write any three differences between the break statement and the continue statement.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "break",
+              "continue"
+            ],
+            "rows": [
+              [
+                "Action",
+                "Stops the loop immediately.",
+                "Skips the current iteration and moves to the next."
+              ],
+              [
+                "Remaining iterations",
+                "No further iterations are executed.",
+                "The loop continues with the next iteration."
+              ],
+              [
+                "Effect on else clause",
+                "The else block of the loop does not run.",
+                "The else block runs normally if the loop finishes without break."
+              ]
+            ]
+          }
+        },
+        {
+          "id": 35,
+          "question": "t) Write any three differences between the if-else structure and the if-elif-else structure.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "if-else",
+              "if-elif-else"
+            ],
+            "rows": [
+              [
+                "Conditions tested",
+                "Only one condition is tested.",
+                "Several conditions are tested in order."
+              ],
+              [
+                "Branches",
+                "Two branches: the if block and the else block.",
+                "More than two branches: if, one or more elif, and else."
+              ],
+              [
+                "Use",
+                "Used when there is only one decision to make.",
+                "Used when one of many possible cases must be selected, such as grading."
+              ]
+            ]
+          }
+        },
+        {
+          "id": 36,
+          "question": "u) Write any three differences between Turtle graphics and Matplotlib library.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Turtle Graphics",
+              "Matplotlib"
+            ],
+            "rows": [
+              [
+                "Purpose",
+                "Creates simple graphics and drawings with a moving turtle cursor.",
+                "Creates 2D graphs and plots of data."
+              ],
+              [
+                "Library type",
+                "Standard Python library that comes with Python.",
+                "Third-party library installed with pip install matplotlib."
+              ],
+              [
+                "Output",
+                "Draws shapes, patterns and simple animations on the screen.",
+                "Displays charts like line, bar, pie, scatter and histogram."
+              ]
+            ]
+          }
+        },
+        {
+          "id": 37,
+          "question": "v) What type of data is best represented using a pie plot and bar chart?",
+          "answer": "<p>A <strong>pie plot</strong> is best for showing the proportion or percentage of each part compared to the whole, such as category-wise market share or monthly expense distribution. A <strong>bar chart</strong> is best for comparing quantities of different categories and clearly highlighting the highest and lowest values, such as sales of different products or students in different classes.</p>",
           "content_type": "text"
+        },
+        {
+          "id": 38,
+          "question": "w) Explain the importance of data visualization in the field of data analysis?",
+          "answer": "<p>Data visualization turns complex datasets into simple visuals. Its importance in data analysis is:</p><ol><li>Quick Understanding: visuals make large amounts of data easier and quicker to understand than rows of numbers.</li><li>Recognize Trends and Patterns: it helps identify patterns, trends and relationships that might go unnoticed in text.</li><li>Better Decision-Making: clear insights support smarter and quicker decisions.</li><li>Clear Presentation for Everyone: complex data becomes accessible to people with different technical backgrounds.</li><li>Spot Outliers and Errors: unusual data points, errors or inconsistencies are identified quickly.</li><li>Storytelling with Data: the story behind the data is explained more effectively with visuals.</li></ol>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Practical Questions - Functions & Control Structures",
+      "questions": [
+        {
+          "id": 39,
+          "question": "1. Write a program to calculate the area of a circle using a user-defined function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The user-defined function area_circle() receives the radius and returns the area using Area = 3.14 × r².",
+          "code": "def area_circle(radius):\n    area = 3.14 * radius * radius\n    return area\nr = float(input(\"Enter the radius of the circle: \"))\nprint(\"Area of circle:\", area_circle(r))"
+        },
+        {
+          "id": 40,
+          "question": "2. Create a program to compute the simple interest using a user-defined function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function simple_interest() receives principal, time and rate and returns SI = (P × T × R) / 100.",
+          "code": "def simple_interest(p, t, r):\n    return (p * t * r) / 100\np = float(input(\"Enter principal amount: \"))\nt = float(input(\"Enter time in years: \"))\nr = float(input(\"Enter rate of interest: \"))\nprint(\"Simple Interest:\", simple_interest(p, t, r))"
+        },
+        {
+          "id": 41,
+          "question": "3. Write a program to calculate the average of three numbers using a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function average() adds the three arguments and divides the total by 3.",
+          "code": "def average(a, b, c):\n    return (a + b + c) / 3\nprint(\"Average:\", average(4, 5, 6))"
+        },
+        {
+          "id": 42,
+          "question": "4. Write a program using a function to check whether a number is positive or negative.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns a message after testing the number with if-elif-else.",
+          "code": "def check_number(num):\n    if num > 0:\n        return \"Positive\"\n    elif num < 0:\n        return \"Negative\"\n    else:\n        return \"Zero\"\nnum = int(input(\"Enter a number: \"))\nprint(check_number(num))"
+        },
+        {
+          "id": 43,
+          "question": "5. Create a program to find the greatest among three numbers using a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function compares the three arguments with if-elif-else and returns the greatest one.",
+          "code": "def greatest(a, b, c):\n    if a >= b and a >= c:\n        return a\n    elif b >= a and b >= c:\n        return b\n    else:\n        return c\nprint(\"Greatest number:\", greatest(5, 2, 9))"
+        },
+        {
+          "id": 44,
+          "question": "6. Write a program using a function to check whether a given year is a leap year or not.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function applies the leap year rule: divisible by 400, or divisible by 4 and not by 100.",
+          "code": "def is_leap_year(year):\n    if year % 400 == 0 or (year % 4 == 0 and year % 100 != 0):\n        return \"Leap Year\"\n    else:\n        return \"Not Leap Year\"\nyear = int(input(\"Enter a year: \"))\nprint(is_leap_year(year))"
+        },
+        {
+          "id": 45,
+          "question": "7. Make a program to display grade according to marks using if-elif-else inside a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function receives the percentage and returns the grade using the chapter's grade table inside an if-elif-else ladder.",
+          "code": "def grade(percentage):\n    if percentage >= 90:\n        return \"A\"\n    elif percentage >= 75:\n        return \"B\"\n    elif percentage >= 60:\n        return \"C\"\n    elif percentage >= 40:\n        return \"D\"\n    else:\n        return \"F\"\ntotal_marks = float(input(\"Enter total marks obtained (out of 500): \"))\npercentage = (total_marks / 500) * 100\nprint(\"Percentage:\", percentage)\nprint(\"Grade:\", grade(percentage))"
+        },
+        {
+          "id": 46,
+          "question": "8. Write a program using a function to print numbers from 1 to 10.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function contains a for loop with range(1, 11) and is called once.",
+          "code": "def print_numbers():\n    for i in range(1, 11):\n        print(i)\nprint_numbers()"
+        },
+        {
+          "id": 47,
+          "question": "9. Create a program to print the multiplication table of any number using a function and a for loop.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function receives the number and prints its table from 1 to 10 with a for loop.",
+          "code": "def multiplication_table(num):\n    for i in range(1, 11):\n        print(num, \"x\", i, \"=\", num * i)\nnum = int(input(\"Enter a number: \"))\nmultiplication_table(num)"
+        },
+        {
+          "id": 48,
+          "question": "10. Write a function to find the factorial of a number using a while loop.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function multiplies the numbers 1 to n inside a while loop and returns the factorial.",
+          "code": "def factorial(n):\n    fact = 1\n    i = 1\n    while i <= n:\n        fact = fact * i\n        i = i + 1\n    return fact\nprint(\"Factorial of 5 is:\", factorial(5))"
+        },
+        {
+          "id": 49,
+          "question": "11. Write a program using a function to print the sum of the first 10 natural numbers.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function adds the numbers 1 to 10 in a loop and returns the total.",
+          "code": "def sum_natural():\n    total = 0\n    for i in range(1, 11):\n        total = total + i\n    return total\nprint(\"Sum of first 10 natural numbers:\", sum_natural())"
+        },
+        {
+          "id": 50,
+          "question": "12. Write a program to print a pattern of * in a square shape using nested loops inside a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The outer loop controls the rows and the inner loop prints the stars of each row.",
+          "code": "def square_pattern(n):\n    for i in range(n):\n        for j in range(n):\n            print(\"*\", end=\" \")\n        print()\nsquare_pattern(4)"
+        },
+        {
+          "id": 51,
+          "question": "13. Create a program to print a number triangle pattern using nested loops and a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The inner loop runs from 1 to the current row number, so each row prints one more number than the previous row.",
+          "code": "def number_triangle(n):\n    for i in range(1, n + 1):\n        for j in range(1, i + 1):\n            print(j, end=\" \")\n        print()\nnumber_triangle(4)"
+        },
+        {
+          "id": 52,
+          "question": "14. Write a program to display a multiplication table from 1 to 5 using nested loops inside a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The outer loop selects the table 1 to 5 and the inner loop prints the multipliers 1 to 10.",
+          "code": "def tables():\n    for i in range(1, 6):\n        for j in range(1, 11):\n            print(i, \"x\", j, \"=\", i * j)\n        print()\ntables()"
+        },
+        {
+          "id": 53,
+          "question": "15. Write a program using a function to display numbers from 1 to 10, but stop the loop when it reaches 5 using break.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The break statement stops the loop as soon as i becomes 5, so 5 to 10 are not printed.",
+          "code": "def print_till_five():\n    for i in range(1, 11):\n        if i == 5:\n            break\n        print(i)\nprint_till_five()"
+        },
+        {
+          "id": 54,
+          "question": "16. Create a program to print numbers from 1 to 10, but skip number 5 using continue inside a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The continue statement skips only the iteration where i is 5 and the loop carries on.",
+          "code": "def skip_five():\n    for i in range(1, 11):\n        if i == 5:\n            continue\n        print(i)\nskip_five()"
+        },
+        {
+          "id": 55,
+          "question": "17. Write a function to print numbers from 1 to 5 and use pass when number is 3.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "pass does nothing, so it is used as a placeholder when i is 3 and the loop continues normally.",
+          "code": "def print_with_pass():\n    for i in range(1, 6):\n        if i == 3:\n            pass\n        print(i)\nprint_with_pass()"
+        },
+        {
+          "id": 56,
+          "question": "18. Make a function to find whether a number is prime or not using a loop and break statement.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns \"Not Prime\" as soon as a divisor is found with break, otherwise it returns \"Prime\".",
+          "code": "def is_prime(n):\n    if n < 2:\n        return \"Not Prime\"\n    for i in range(2, n):\n        if n % i == 0:\n            return \"Not Prime\"\n    return \"Prime\"\nnum = int(input(\"Enter a number: \"))\nprint(num, \"is\", is_prime(num))"
+        },
+        {
+          "id": 57,
+          "question": "19. Write a program to find the sum of digits of a number using a loop and a function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function extracts each digit with % 10 and removes it with // 10 inside a while loop.",
+          "code": "def sum_digits(num):\n    total = 0\n    while num > 0:\n        total = total + num % 10\n        num = num // 10\n    return total\nnum = int(input(\"Enter a number: \"))\nprint(\"Sum of digits:\", sum_digits(num))"
+        },
+        {
+          "id": 58,
+          "question": "20. Create a function to count how many digits a number contains using a while loop.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "Every division by 10 removes one digit, so the count of repetitions is the number of digits.",
+          "code": "def count_digits(num):\n    count = 0\n    while num > 0:\n        count = count + 1\n        num = num // 10\n    return count\nnum = int(input(\"Enter a number: \"))\nprint(\"Number of digits:\", count_digits(num))"
+        }
+      ]
+    },
+    {
+      "question_group": "Practical Questions - String and Math Functions",
+      "questions": [
+        {
+          "id": 59,
+          "question": "1. Write a program to input a number and find its square root using the math.sqrt() function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The math module is imported and math.sqrt() returns the square root of the entered number.",
+          "code": "import math\nnum = float(input(\"Enter a number: \"))\nprint(\"Square root of\", num, \"is\", math.sqrt(num))"
+        },
+        {
+          "id": 60,
+          "question": "2. Create a program to find the power of a number using the math.pow() function. (e.g., 2³ = 8)",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "math.pow() raises the first argument to the power of the second, so math.pow(2, 3) gives 8.0.",
+          "code": "import math\nbase = float(input(\"Enter the base: \"))\nexponent = int(input(\"Enter the exponent: \"))\nprint(base, \"raised to the power\", exponent, \"is\", math.pow(base, exponent))"
+        },
+        {
+          "id": 61,
+          "question": "3. Write a program to count the total number of characters in a string using the len() function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "len() returns the total number of characters, including spaces, in the entered string.",
+          "code": "text = input(\"Enter a string: \")\nprint(\"Total number of characters:\", len(text))"
+        },
+        {
+          "id": 62,
+          "question": "4. Create a program to convert a string to uppercase using the upper() function and display it.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The string function upper() converts all the characters of the entered string to uppercase.",
+          "code": "text = input(\"Enter a string: \")\nprint(\"Uppercase string:\", text.upper())"
+        },
+        {
+          "id": 63,
+          "question": "5. Write a program to input a floating-point number and display its absolute value using abs().",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "abs() returns the absolute (positive) value of the entered floating-point number.",
+          "code": "num = float(input(\"Enter a floating-point number: \"))\nprint(\"Absolute value:\", abs(num))"
+        }
+      ]
+    },
+    {
+      "question_group": "Practical Questions - Modules, Packages, and Libraries",
+      "questions": [
+        {
+          "id": 64,
+          "question": "1. Create a simple user-defined module named mytools.py containing a function greet() that displays \"Hello, Welcome to Python!\". Import this module in your main program and call the function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The module file holds the greet() function, and the main program imports the module and calls it with the module name as a prefix.",
+          "code": "# mytools.py\ndef greet():\n    print(\"Hello, Welcome to Python!\")\n\n# main_program.py\nimport mytools\nmytools.greet()"
+        },
+        {
+          "id": 65,
+          "question": "2. Use the built-in math module to calculate the power of a number (for example, 3⁴)",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The math module is imported and math.pow(3, 4) calculates 3 raised to the power 4.",
+          "code": "import math\nresult = math.pow(3, 4)\nprint(\"3 to the power 4 is\", result)"
+        },
+        {
+          "id": 66,
+          "question": "3. Create a package named mypackage containing two modules: mathmodule.py and stringmodule.py. The mathmodule.py should have a function to calculate square, and stringmodule.py should have a function to convert text to uppercase. Import and use both modules in a main program.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The package folder contains __init__.py plus the two modules, and the main program imports both modules from the package.",
+          "code": "# mypackage/__init__.py\n# can be empty or used for initial code setup\n\n# mypackage/mathmodule.py\ndef square(n):\n    return n * n\n\n# mypackage/stringmodule.py\ndef to_upper(text):\n    return text.upper()\n\n# main_program.py\nfrom mypackage import mathmodule\nfrom mypackage import stringmodule\nprint(\"Square of 5:\", mathmodule.square(5))\nprint(\"Uppercase text:\", stringmodule.to_upper(\"python\"))"
+        },
+        {
+          "id": 67,
+          "question": "4. Use the random module to generate a random number between 1 and 100.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "random.randint(1, 100) generates a random integer between 1 and 100, both included.",
+          "code": "import random\nnum = random.randint(1, 100)\nprint(\"Random number between 1 and 100:\", num)"
+        },
+        {
+          "id": 68,
+          "question": "5. Use the pandas library to create a DataFrame with student names and marks, then display it.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "A dictionary of names and marks is converted into a DataFrame with pd.DataFrame() and printed.",
+          "code": "import pandas as pd\ndata = {\"Name\": [\"Asha\", \"Bikash\", \"Chetan\"], \"Marks\": [85, 90, 78]}\nstudents = pd.DataFrame(data)\nprint(students)"
+        }
+      ]
+    },
+    {
+      "question_group": "Practical Questions - Turtle Graphics",
+      "questions": [
+        {
+          "id": 69,
+          "question": "1. Write a program using the turtle library to draw a square.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The loop repeats forward(100) and left(90) four times, because each corner of a square turns 90 degrees.",
+          "code": "import turtle\nt = turtle.Turtle()\nfor i in range(4):\n    t.forward(100)\n    t.left(90)\nturtle.done()"
+        },
+        {
+          "id": 70,
+          "question": "2. Write a program using turtle to draw a simple star.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The loop repeats forward(100) and right(144) five times, because each point of a five-pointed star turns 144 degrees.",
+          "code": "import turtle\nt = turtle.Turtle()\nfor i in range(5):\n    t.forward(100)\n    t.right(144)\nturtle.done()"
+        },
+        {
+          "id": 71,
+          "question": "3. Write a program using the turtle library to draw a triangle.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The loop repeats forward(100) and left(120) three times, because each exterior angle of a triangle is 120 degrees.",
+          "code": "import turtle\nt = turtle.Turtle()\nfor i in range(3):\n    t.forward(100)\n    t.left(120)\nturtle.done()"
+        },
+        {
+          "id": 72,
+          "question": "4. Write a program to draw a rectangle using turtle.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The turtle moves forward and turns left 90 degrees four times, using two different side lengths.",
+          "code": "import turtle\nt = turtle.Turtle()\nt.forward(150)\nt.left(90)\nt.forward(80)\nt.left(90)\nt.forward(150)\nt.left(90)\nt.forward(80)\nturtle.done()"
+        },
+        {
+          "id": 73,
+          "question": "5. Write a program to draw a circle using the turtle.circle() function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The circle() function draws a circle of the given radius from the turtle's current position.",
+          "code": "import turtle\nt = turtle.Turtle()\nt.circle(50)\nturtle.done()"
+        }
+      ]
+    },
+    {
+      "question_group": "Practical Questions - File Handling",
+      "questions": [
+        {
+          "id": 74,
+          "question": "1. Write a program to create a text file named notes.txt and write \"Hello Python\" into it.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file is opened in write mode, the text is stored with write(), and the file is closed.",
+          "code": "file = open(\"notes.txt\", \"w\")\nfile.write(\"Hello Python\")\nfile.close()\nprint(\"notes.txt file has been created successfully.\")"
+        },
+        {
+          "id": 75,
+          "question": "2. Write a program to read and display the content of a text file named notes.txt.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file is opened in read mode, read() returns the whole content, and it is printed before closing.",
+          "code": "file = open(\"notes.txt\", \"r\")\ncontent = file.read()\nprint(content)\nfile.close()"
+        },
+        {
+          "id": 76,
+          "question": "3. Create a program to write 5 lines of text into a file using a loop.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The loop runs 5 times, writes each line with a newline character, and the file is closed at the end.",
+          "code": "file = open(\"notes.txt\", \"w\")\nfor i in range(1, 6):\n    file.write(\"This is line \" + str(i) + \"\\n\")\nfile.close()\nprint(\"5 lines written successfully.\")"
+        },
+        {
+          "id": 77,
+          "question": "4. Write a program to append a message \"This is new content.\" to an existing file notes.txt.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file is opened in append mode, so the message is added at the end without removing the existing content.",
+          "code": "file = open(\"notes.txt\", \"a\")\nfile.write(\"\\nThis is new content.\")\nfile.close()\nprint(\"New content appended successfully.\")"
+        },
+        {
+          "id": 78,
+          "question": "5. Write a program to count the number of lines in a text file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "readlines() returns all lines as a list, and len() gives the number of lines in the file.",
+          "code": "file = open(\"notes.txt\", \"r\")\nlines = file.readlines()\nfile.close()\nprint(\"Number of lines:\", len(lines))"
+        },
+        {
+          "id": 79,
+          "question": "6. Write a program using the csv module to write the names and marks of 3 students into a students.csv file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The csv module's writer() and writerow() store the header and the three student records.",
+          "code": "import csv\nfile = open(\"students.csv\", \"w\", newline=\"\")\nwriter = csv.writer(file)\nwriter.writerow([\"Name\", \"Marks\"])\nfor i in range(3):\n    name = input(\"Enter student name: \")\n    marks = int(input(\"Enter marks: \"))\n    writer.writerow([name, marks])\nfile.close()\nprint(\"students.csv file has been created successfully.\")"
+        },
+        {
+          "id": 80,
+          "question": "7. Write a program to read and display the records from students.csv using the csv module.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file is opened in read mode, a reader object is created, and each row is printed as a list.",
+          "code": "import csv\nfile = open(\"students.csv\", \"r\")\nreader = csv.reader(file)\nprint(\"Student Records:\")\nfor row in reader:\n    print(row)\nfile.close()"
+        },
+        {
+          "id": 81,
+          "question": "8. Write a program to create a DataFrame with product names and prices, then save it to products.csv using pandas.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "A DataFrame is created from a dictionary and saved with to_csv(\"products.csv\", index=False).",
+          "code": "import pandas as pd\ndata = {\"Product\": [\"Pen\", \"Notebook\", \"Bag\"], \"Price\": [20, 50, 1500]}\nproducts = pd.DataFrame(data)\nproducts.to_csv(\"products.csv\", index=False)\nprint(\"products.csv file has been created successfully.\")"
+        },
+        {
+          "id": 82,
+          "question": "9. Write a program to read a products.csv file using read_csv() and display the records.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "pd.read_csv() loads the CSV file into a DataFrame, and print() displays all its records.",
+          "code": "import pandas as pd\nproducts = pd.read_csv(\"products.csv\")\nprint(products)"
+        },
+        {
+          "id": 83,
+          "question": "10. Write a program to read the first 3 records from a CSV file using pandas and head().",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "head(3) returns only the first three rows of the DataFrame read from the CSV file.",
+          "code": "import pandas as pd\nstudents = pd.read_csv(\"students.csv\")\nprint(students.head(3))"
+        }
+      ]
+    },
+    {
+      "question_group": "Practical Questions - Data Visualization",
+      "questions": [
+        {
+          "id": 84,
+          "question": "1. Write a program to display a simple line chart showing the number of students enrolled over 5 years.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The years and the number of enrolled students are plotted with plt.plot(), and plt.show() displays the chart.",
+          "code": "import matplotlib.pyplot as plt\nyears = [1, 2, 3, 4, 5]\nstudents = [120, 150, 180, 210, 250]\nplt.plot(years, students)\nplt.title(\"Students Enrolled over 5 Years\")\nplt.xlabel(\"Years\")\nplt.ylabel(\"Number of Students\")\nplt.grid()\nplt.show()"
+        },
+        {
+          "id": 85,
+          "question": "2. Create a program to plot a bar chart showing sales of 4 products: Pens, Notebooks, Erasers, and Markers. Input sales from the keyboard.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The sales of each product are entered in a loop and plotted with plt.bar().",
+          "code": "import matplotlib.pyplot as plt\nproducts = [\"Pens\", \"Notebooks\", \"Erasers\", \"Markers\"]\nsales = []\nfor item in products:\n    value = int(input(\"Enter sales for \" + item + \": \"))\n    sales.append(value)\nplt.bar(products, sales, color=\"skyblue\")\nplt.title(\"Product Sales\")\nplt.xlabel(\"Products\")\nplt.ylabel(\"Number of Sales\")\nplt.show()"
+        },
+        {
+          "id": 86,
+          "question": "3. Write a program to create a pie chart showing the percentage distribution of time spent on 5 daily activities.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The hours spent on each activity are entered, and plt.pie() with autopct shows each activity's percentage.",
+          "code": "import matplotlib.pyplot as plt\nactivities = [\"Study\", \"Sleep\", \"Play\", \"Meals\", \"Others\"]\nhours = []\nfor activity in activities:\n    value = float(input(\"Enter hours spent on \" + activity + \": \"))\n    hours.append(value)\ncolors = [\"skyblue\", \"lightgreen\", \"orange\", \"pink\", \"grey\"]\nplt.pie(hours, labels=activities, colors=colors, autopct=\"%1.1f%%\", startangle=90)\nplt.title(\"Time Spent on Daily Activities\")\nplt.show()"
+        },
+        {
+          "id": 87,
+          "question": "4. Display a horizontal bar chart showing marks of 5 students: Asha, Bikash, Chetan, Deepa, and Elina.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The student names and their marks are plotted with plt.barh(), which draws horizontal bars.",
+          "code": "import matplotlib.pyplot as plt\nstudents = [\"Asha\", \"Bikash\", \"Chetan\", \"Deepa\", \"Elina\"]\nmarks = [85, 78, 92, 88, 75]\nplt.barh(students, marks, color=\"lightgreen\")\nplt.title(\"Marks of 5 Students\")\nplt.xlabel(\"Marks\")\nplt.ylabel(\"Students\")\nplt.show()"
+        },
+        {
+          "id": 88,
+          "question": "5. Write a program to create a line chart showing temperature readings over 7 days.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The seven daily temperature readings are plotted with plt.plot() against the days of the week.",
+          "code": "import matplotlib.pyplot as plt\ndays = [\"Day 1\", \"Day 2\", \"Day 3\", \"Day 4\", \"Day 5\", \"Day 6\", \"Day 7\"]\ntemperatures = [26, 28, 27, 30, 29, 31, 28]\nplt.plot(days, temperatures, marker=\"o\")\nplt.title(\"Temperature Readings over 7 Days\")\nplt.xlabel(\"Days\")\nplt.ylabel(\"Temperature in °C\")\nplt.grid()\nplt.show()"
+        },
+        {
+          "id": 89,
+          "question": "6. Plot a pie chart showing favorite social media platforms among friends: WhatsApp, Instagram, Facebook, Twitter, and Snapchat. Input numbers from the keyboard.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The number of users for each platform is entered in a loop, and plt.pie() displays the percentage distribution.",
+          "code": "import matplotlib.pyplot as plt\nplatforms = [\"WhatsApp\", \"Instagram\", \"Facebook\", \"Twitter\", \"Snapchat\"]\ncolors = [\"green\", \"violet\", \"blue\", \"skyblue\", \"orange\"]\nusers = []\nfor platform in platforms:\n    count = int(input(\"Enter number of users for \" + platform + \": \"))\n    users.append(count)\nplt.pie(users, labels=platforms, colors=colors, autopct=\"%.1f%%\", startangle=140)\nplt.title(\"Social Media Usage Percentage Among Friends\")\nplt.show()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-1",
+      "questions": [
+        {
+          "id": 90,
+          "question": "1. Write a Python program that takes the user's name and age as input and prints a message.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program asks the user for a name and an age using input(), then displays both values in a single message with print().",
+          "code": "name = input(\"Enter your name: \")\nage = int(input(\"Enter your age: \"))\nprint(\"Hello\", name, \"! You are\", age, \"years old.\")"
+        },
+        {
+          "id": 91,
+          "question": "2. Write a Python program to input two numbers and display their sum, difference, product, and quotient. The program also calculates their remainder and power (the first number raised to the second).",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program takes two numbers from the user and displays all six arithmetic results using the operators +, -, *, /, % and **.",
+          "code": "a = float(input(\"Enter first number: \"))\nb = float(input(\"Enter second number: \"))\nprint(\"Sum:\", a + b)\nprint(\"Difference:\", a - b)\nprint(\"Product:\", a * b)\nprint(\"Quotient:\", a / b)\nprint(\"Remainder:\", a % b)\nprint(\"Power:\", a ** b)"
+        },
+        {
+          "id": 92,
+          "question": "3. Write a Python program that takes a number as input and prints: i) \"Positive\" if it's greater than 0. ii) \"Negative\" if it's less than 0. iii) \"Zero\" otherwise.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses the if-elif-else conditional structure to decide whether the entered number is positive, negative or zero.",
+          "code": "num = int(input(\"Enter a number: \"))\nif num > 0:\n    print(\"Positive\")\nelif num < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")"
+        },
+        {
+          "id": 93,
+          "question": "4. Write a program to print the first 10 natural numbers using a for loop.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses a for loop with range(1, 11), which produces the numbers 1 to 10 one by one.",
+          "code": "for i in range(1, 11):\n    print(i)"
+        },
+        {
+          "id": 94,
+          "question": "5. Write a program to display the multiplication table of a number entered by the user.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program asks for a number and prints its multiplication table from 1 to 10 using a for loop.",
+          "code": "num = int(input(\"Enter a number: \"))\nfor i in range(1, 11):\n    print(num, \"x\", i, \"=\", num * i)"
+        },
+        {
+          "id": 95,
+          "question": "6. Write a program that takes 5 numbers as input from the user and stores them in a list, then prints the list and its sum.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program collects 5 numbers in a list with append() inside a for loop, then prints the list and the sum of its elements using sum().",
+          "code": "numbers = []\nfor i in range(5):\n    num = int(input(\"Enter number \" + str(i + 1) + \": \"))\n    numbers.append(num)\nprint(\"List:\", numbers)\nprint(\"Sum:\", sum(numbers))"
+        },
+        {
+          "id": 96,
+          "question": "7. Write a program that creates a dictionary for a student with keys: \"name\", \"age\", and \"marks\". Take input from the user for all values, then print the dictionary.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program creates an empty dictionary and adds the three keys one by one with values entered by the user, then prints the whole dictionary.",
+          "code": "student = {}\nstudent[\"name\"] = input(\"Enter name: \")\nstudent[\"age\"] = int(input(\"Enter age: \"))\nstudent[\"marks\"] = float(input(\"Enter marks: \"))\nprint(student)"
+        },
+        {
+          "id": 97,
+          "question": "8. Write a program that takes a string input from the user and: i) Converts it to uppercase. ii) Finds its length. iii) Centers it in a width of 20 characters.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program applies the string functions upper(), len() and center(20) on the entered text.",
+          "code": "text = input(\"Enter a string: \")\nprint(\"Uppercase:\", text.upper())\nprint(\"Length:\", len(text))\nprint(\"Centered:\", text.center(20))"
+        },
+        {
+          "id": 98,
+          "question": "9. Write a program that takes a number as input, prints its absolute value, square root, and rounds it to 2 decimal places.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses the built-in abs() and round() functions and math.sqrt() from the math module on the entered number.",
+          "code": "import math\nnum = float(input(\"Enter a number: \"))\nprint(\"Absolute value:\", abs(num))\nprint(\"Square root:\", math.sqrt(num))\nprint(\"Rounded to 2 decimal places:\", round(num, 2))"
+        },
+        {
+          "id": 99,
+          "question": "10. Create a program that takes 10 numbers from the user and stores them in a list. Separate even and odd numbers into two different lists, then print both lists.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program stores 10 numbers in a list, then checks each number with the modulus operator and appends it to the even or odd list.",
+          "code": "numbers = []\neven = []\nodd = []\nfor i in range(10):\n    num = int(input(\"Enter number \" + str(i + 1) + \": \"))\n    numbers.append(num)\nfor num in numbers:\n    if num % 2 == 0:\n        even.append(num)\n    else:\n        odd.append(num)\nprint(\"Even numbers:\", even)\nprint(\"Odd numbers:\", odd)"
+        },
+        {
+          "id": 100,
+          "question": "11. Write a program to continuously add numbers entered by the user. Stop taking input when the sum exceeds 50.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses a while loop that keeps asking for numbers and adding them to the total until the total becomes greater than 50.",
+          "code": "total = 0\nwhile total <= 50:\n    num = int(input(\"Enter a number: \"))\n    total = total + num\n    print(\"Current sum:\", total)\nprint(\"Final sum:\", total)"
+        },
+        {
+          "id": 101,
+          "question": "12. Print numbers from 1 to 20, but skip multiples of 3 using continue.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses the continue statement to skip the current iteration whenever the number is divisible by 3.",
+          "code": "for i in range(1, 21):\n    if i % 3 == 0:\n        continue\n    print(i)"
+        },
+        {
+          "id": 102,
+          "question": "13. Given a list of numbers, find the first prime number using a loop. If a prime is found, break the loop. numbers = [10, 15, 16, 17, 20]",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program checks each number for primality with an inner loop and an else clause, then uses break to stop as soon as the first prime is found.",
+          "code": "numbers = [10, 15, 16, 17, 20]\nfor num in numbers:\n    if num < 2:\n        continue\n    for i in range(2, num):\n        if num % i == 0:\n            break\n    else:\n        print(\"First prime number is:\", num)\n        break"
+        },
+        {
+          "id": 103,
+          "question": "14. Use a nested loop to print the multiplication table from 1 to 5.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses an outer loop for the tables 1 to 5 and an inner loop for the multipliers 1 to 10.",
+          "code": "for i in range(1, 6):\n    for j in range(1, 11):\n        print(i, \"x\", j, \"=\", i * j)\n    print()"
+        },
+        {
+          "id": 104,
+          "question": "15. Ask the user for a number and check if it is prime. Use an else clause with a for loop to print \"Prime\" or \"Not Prime\".",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses the else clause of a for loop, which runs only when the loop finishes without break, to decide whether the number is prime.",
+          "code": "num = int(input(\"Enter a number: \"))\nif num < 2:\n    print(\"Not Prime\")\nelse:\n    for i in range(2, num):\n        if num % i == 0:\n            print(\"Not Prime\")\n            break\n    else:\n        print(\"Prime\")"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-2",
+      "questions": [
+        {
+          "id": 105,
+          "question": "1. Create a function that should print the name of your school when called.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program defines a function school_name() and calls it to print the school name.",
+          "code": "def school_name():\n    print(\"My school name is Everest School.\")\nschool_name()"
+        },
+        {
+          "id": 106,
+          "question": "2. Write a function to subtract two numbers and print the result. Inside the function, define two numbers and print the subtracted value from the first number to the second number.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program defines both numbers inside the function and prints their subtraction when the function is called.",
+          "code": "def subtract():\n    a = 10\n    b = 4\n    print(\"Subtraction is:\", a - b)\nsubtract()"
+        },
+        {
+          "id": 107,
+          "question": "3. Write a function that prints a multiplication of 2 and 5.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program defines a function that prints the product of 2 and 5.",
+          "code": "def multiply():\n    print(\"Multiplication of 2 and 5 is:\", 2 * 5)\nmultiply()"
+        },
+        {
+          "id": 108,
+          "question": "4. Write a function to print the square of a number. Define the number inside the function and print the square (number × number).",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program defines the number inside the function and prints its square.",
+          "code": "def square():\n    num = 6\n    print(\"Square is:\", num * num)\nsquare()"
+        },
+        {
+          "id": 109,
+          "question": "5. Create a function that prints your full name.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program defines a function that prints a full name when called.",
+          "code": "def full_name():\n    print(\"My full name is Anita Sharma.\")\nfull_name()"
+        },
+        {
+          "id": 110,
+          "question": "6. Create a Python program using a function to convert temperature from Celsius to Fahrenheit. The program should ask the user to enter temperature in Celsius, convert it using the formula (Celsius × 9/5) + 32, and display the result in Fahrenheit.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program defines a function that takes Celsius from the user and prints the converted Fahrenheit value.",
+          "code": "def celsius_to_fahrenheit():\n    celsius = float(input(\"Enter temperature in Celsius: \"))\n    fahrenheit = (celsius * 9 / 5) + 32\n    print(\"Temperature in Fahrenheit:\", fahrenheit)\ncelsius_to_fahrenheit()"
+        },
+        {
+          "id": 111,
+          "question": "7. Write a Python program using a function to convert a distance given in kilometers to miles. The program should take the distance in kilometers from the user, convert it to miles using the formula (1 kilometer = 0.621371 miles), and display the result.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program multiplies the kilometers entered by the user by 0.621371 inside a function.",
+          "code": "def km_to_miles():\n    km = float(input(\"Enter distance in kilometers: \"))\n    miles = km * 0.621371\n    print(\"Distance in miles:\", miles)\nkm_to_miles()"
+        },
+        {
+          "id": 112,
+          "question": "8. Create a Python program using a function to convert a time given in minutes to hours. The program should take the number of minutes as input from the user, convert it into hours by dividing by 60, and display the result.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program divides the entered minutes by 60 inside a function to display the time in hours.",
+          "code": "def minutes_to_hours():\n    minutes = float(input(\"Enter time in minutes: \"))\n    hours = minutes / 60\n    print(\"Time in hours:\", hours)\nminutes_to_hours()"
+        },
+        {
+          "id": 113,
+          "question": "9. Write a Python program with a function to calculate the cube of a number. The program should ask the user to enter a number, find its cube by multiplying the number three times, and display the final result.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program asks for a number and prints its cube (number × number × number) inside a function.",
+          "code": "def cube():\n    num = float(input(\"Enter a number: \"))\n    result = num * num * num\n    print(\"Cube of the number is:\", result)\ncube()"
+        },
+        {
+          "id": 114,
+          "question": "10. Develop a Python program using a function to convert weight from kilograms to grams. The program should take weight in kilograms from the user, convert it by multiplying by 1000, and print the result in grams.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program multiplies the weight in kilograms by 1000 inside a function.",
+          "code": "def kg_to_grams():\n    kg = float(input(\"Enter weight in kilograms: \"))\n    grams = kg * 1000\n    print(\"Weight in grams:\", grams)\nkg_to_grams()"
+        },
+        {
+          "id": 115,
+          "question": "11. Create a Python program using a function to convert the total number of days into years, weeks, and remaining days. The program should take the total number of days as input from the user, perform the conversion (1 year = 365 days, 1 week = 7 days), and display the final result.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses floor division and the modulus operator to split the total days into years, weeks and remaining days.",
+          "code": "def convert_days():\n    total_days = int(input(\"Enter total number of days: \"))\n    years = total_days // 365\n    remaining = total_days % 365\n    weeks = remaining // 7\n    days = remaining % 7\n    print(\"Years:\", years)\n    print(\"Weeks:\", weeks)\n    print(\"Days:\", days)\nconvert_days()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-3",
+      "questions": [
+        {
+          "id": 116,
+          "question": "1. Write a function that defines a variable message inside it with the value \"Hello, Students!\" and prints it inside the function. Try to print the same variable outside the function and see what happens.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The variable message is local to the function, so printing it outside gives a NameError. It is shown commented in the program, as in the book's illustration.",
+          "code": "def show_message():\n    message = \"Hello, Students!\"\n    print(message)\nshow_message()\n# print(message)   # Error: message is not defined outside the function"
+        },
+        {
+          "id": 117,
+          "question": "2. Create a function that calculates the square of a number. Define the number inside the function, square it, and print the result inside the function. Check if you can access that number outside the function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The number and its square exist only inside the function; they cannot be accessed outside because they belong to the local scope.",
+          "code": "def square_number():\n    num = 6\n    square = num * num\n    print(\"Square is:\", square)\nsquare_number()\n# print(num)   # Error: num is not defined outside the function"
+        },
+        {
+          "id": 118,
+          "question": "3. Write a function to calculate and display the sum of two numbers (both numbers should be declared inside the function). Try accessing those numbers outside the function observe the result.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "Both a and b are local variables, so they are created when the function is called and destroyed when it ends.",
+          "code": "def add_numbers():\n    a = 10\n    b = 5\n    print(\"Sum is:\", a + b)\nadd_numbers()\n# print(a)   # Error: a is not defined outside the function"
+        },
+        {
+          "id": 119,
+          "question": "4. Declare a variable school_name outside any function with a value of your school name. Create two different functions that print this school name. Call both functions to check if they can access the same global variable.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "school_name is a global variable, so both functions can read the same value without passing it as an argument.",
+          "code": "school_name = \"Everest School\"\ndef greet_student():\n    print(\"Welcome to\", school_name)\ndef show_school():\n    print(\"Our school is:\", school_name)\ngreet_student()\nshow_school()"
+        },
+        {
+          "id": 120,
+          "question": "5. Create a program with a global variable count = 0. Write a function increment() that adds 1 to count and displays it using the global keyword. Call the function twice and display the value of count after each call.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The global keyword tells Python to modify the global count instead of creating a new local variable.",
+          "code": "count = 0\ndef increment():\n    global count\n    count = count + 1\n    print(\"Count is:\", count)\nincrement()\nincrement()\nprint(\"Count outside function:\", count)"
+        },
+        {
+          "id": 121,
+          "question": "6. Declare a variable temperature = 25 globally. Write a function change_temperature() that modifies the value of temperature to 30 using the global keyword. Print the value of temperature both before and after calling the function.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program prints the global temperature before the call and after the function changes it with the global keyword.",
+          "code": "temperature = 25\ndef change_temperature():\n    global temperature\n    temperature = 30\nprint(\"Temperature before:\", temperature)\nchange_temperature()\nprint(\"Temperature after:\", temperature)"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-4",
+      "questions": [
+        {
+          "id": 122,
+          "question": "1. Write a function to print your full name.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function uses two required positional parameters, first and last, and prints the full name.",
+          "code": "def full_name(first, last):\n    print(\"Full name:\", first, last)\nfull_name(\"Anita\", \"Sharma\")"
+        },
+        {
+          "id": 123,
+          "question": "2. Write a function to multiply two numbers.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function takes two required positional arguments and prints their product.",
+          "code": "def multiply(a, b):\n    print(\"Product is:\", a * b)\nmultiply(4, 5)"
+        },
+        {
+          "id": 124,
+          "question": "3. Write a function to calculate the area of a rectangle.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function receives length and breadth as positional arguments and prints the area.",
+          "code": "def area_rectangle(length, breadth):\n    print(\"Area of rectangle:\", length * breadth)\narea_rectangle(10, 5)"
+        },
+        {
+          "id": 125,
+          "question": "4. Write a function to display a greeting message with your name.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function takes a name as a required positional parameter and prints a greeting.",
+          "code": "def greet(name):\n    print(\"Hello,\", name)\ngreet(\"Kiran\")"
+        },
+        {
+          "id": 126,
+          "question": "5. Write a function to multiply two numbers entered by the user.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program takes both numbers from the user and passes them to the function as positional arguments.",
+          "code": "def multiply(a, b):\n    print(\"Product is:\", a * b)\nx = float(input(\"Enter first number: \"))\ny = float(input(\"Enter second number: \"))\nmultiply(x, y)"
+        },
+        {
+          "id": 127,
+          "question": "6. Write a function to calculate simple interest using P, T, and R from the user.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function receives principal, time and rate as positional arguments and prints simple interest using SI = (P * T * R) / 100.",
+          "code": "def simple_interest(p, t, r):\n    print(\"Simple Interest:\", (p * t * r) / 100)\np = float(input(\"Enter principal amount: \"))\nt = float(input(\"Enter time in years: \"))\nr = float(input(\"Enter rate of interest: \"))\nsimple_interest(p, t, r)"
+        },
+        {
+          "id": 128,
+          "question": "7. Write a function to calculate the area of a circle with a default value for pi.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The parameter pi has a default value 3.14, so only the radius must be passed when calling the function.",
+          "code": "def area_circle(radius, pi=3.14):\n    print(\"Area of circle:\", pi * radius * radius)\narea_circle(7)"
+        },
+        {
+          "id": 129,
+          "question": "8. Write a function to multiply two numbers, defaulting second number to 2.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The second parameter b defaults to 2, so the function works when only one argument is passed and also when both are passed.",
+          "code": "def multiply(a, b=2):\n    print(\"Product is:\", a * b)\nmultiply(5)\nmultiply(5, 3)"
+        },
+        {
+          "id": 130,
+          "question": "9. Write a function to greet a user by name with a default greeting message.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The message parameter has a default value, so it is used only when no message is passed.",
+          "code": "def greet(name, message=\"Hello\"):\n    print(message + \",\", name)\ngreet(\"Anita\")\ngreet(\"Anita\", \"Welcome\")"
+        },
+        {
+          "id": 131,
+          "question": "10. Write a function to calculate the square of a number with a default number.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The number parameter defaults to 5 when no argument is passed.",
+          "code": "def square(num=5):\n    print(\"Square is:\", num * num)\nsquare()\nsquare(8)"
+        },
+        {
+          "id": 132,
+          "question": "11. Write a function to convert temperature to Fahrenheit, defaulting Celsius to 25. f = (c * 9/5) + 32",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The Celsius parameter defaults to 25, and the function applies f = (c * 9/5) + 32.",
+          "code": "def to_fahrenheit(celsius=25):\n    fahrenheit = (celsius * 9 / 5) + 32\n    print(\"Temperature in Fahrenheit:\", fahrenheit)\nto_fahrenheit()\nto_fahrenheit(30)"
+        },
+        {
+          "id": 133,
+          "question": "12. Write a function to display a student's name and grade using keyword arguments.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The arguments are passed by parameter name, so their order does not matter.",
+          "code": "def student(name, grade):\n    print(\"Name:\", name)\n    print(\"Grade:\", grade)\nstudent(grade=\"A\", name=\"Anita\")"
+        },
+        {
+          "id": 134,
+          "question": "13. Write a function to display product details using keyword arguments.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function prints the product name and price, passed as keyword arguments.",
+          "code": "def product(name, price):\n    print(\"Product:\", name)\n    print(\"Price:\", price)\nproduct(price=25, name=\"Pen\")"
+        },
+        {
+          "id": 135,
+          "question": "14. Write a function to print employee details using keyword arguments.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function displays name, department and salary passed by keyword.",
+          "code": "def employee(name, department, salary):\n    print(\"Employee Name:\", name)\n    print(\"Department:\", department)\n    print(\"Salary:\", salary)\nemployee(salary=25000, name=\"Ram\", department=\"IT\")"
+        },
+        {
+          "id": 136,
+          "question": "15. Write a function to display marks in different subjects, taken from user.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The three subject marks are taken from the user and passed as keyword arguments.",
+          "code": "def marks(math, science, english):\n    print(\"Math:\", math)\n    print(\"Science:\", science)\n    print(\"English:\", english)\nm = float(input(\"Enter Math marks: \"))\ns = float(input(\"Enter Science marks: \"))\ne = float(input(\"Enter English marks: \"))\nmarks(math=m, science=s, english=e)"
+        },
+        {
+          "id": 137,
+          "question": "16. Write a function to calculate and display volume of a cuboid using keyword arguments. volume = length * breadth * height",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The three dimensions are passed by keyword, and the function prints their product.",
+          "code": "def volume(length, breadth, height):\n    print(\"Volume of cuboid:\", length * breadth * height)\nvolume(height=4, length=5, breadth=3)"
+        },
+        {
+          "id": 138,
+          "question": "17. Write a function to print details of a car (brand, model, year).",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This function prints the brand, model and year of a car passed as keyword arguments.",
+          "code": "def car(brand, model, year):\n    print(\"Brand:\", brand)\n    print(\"Model:\", model)\n    print(\"Year:\", year)\ncar(year=2024, brand=\"Toyota\", model=\"Corolla\")"
+        },
+        {
+          "id": 139,
+          "question": "18. Write a function to display the square of any number of numbers passed to it.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The *numbers parameter collects any number of arguments into a tuple, and each value is squared in a loop.",
+          "code": "def display_squares(*numbers):\n    for num in numbers:\n        print(\"Square of\", num, \"is\", num * num)\ndisplay_squares(2, 3, 4)"
+        },
+        {
+          "id": 140,
+          "question": "19. Create a function that accepts any number of favorite food names and displays them in a list.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The *foods parameter collects all the names into a tuple, which is converted into a list for display.",
+          "code": "def favorite_foods(*foods):\n    print(\"Favorite foods:\", list(foods))\nfavorite_foods(\"Momo\", \"Pizza\", \"Chowmein\")"
+        },
+        {
+          "id": 141,
+          "question": "20. Write a function to find the largest number from any number of numbers passed as arguments.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The *numbers parameter collects all values, and the largest one is found with max().",
+          "code": "def largest(*numbers):\n    print(\"Largest number:\", max(numbers))\nlargest(12, 45, 7, 34)"
+        },
+        {
+          "id": 142,
+          "question": "21. Develop a function that takes the prices of any number of items and displays their total cost.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The *prices parameter collects all prices, and sum() calculates the total cost.",
+          "code": "def total_cost(*prices):\n    print(\"Total cost:\", sum(prices))\ntotal_cost(120, 340, 100, 280)"
+        },
+        {
+          "id": 143,
+          "question": "22. Create a function to count how many even numbers are there in the given set of numbers.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function counts every number in *numbers whose remainder on division by 2 is zero.",
+          "code": "def count_even(*numbers):\n    count = 0\n    for num in numbers:\n        if num % 2 == 0:\n            count = count + 1\n    print(\"Total even numbers:\", count)\ncount_even(10, 15, 16, 17, 20)"
+        },
+        {
+          "id": 144,
+          "question": "23. Write a function that takes any number of book titles and prints each title on a new line.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The *titles parameter collects all titles into a tuple, which is printed title by title in a loop.",
+          "code": "def book_titles(*titles):\n    for title in titles:\n        print(title)\nbook_titles(\"Muna Madan\", \"Palpasa Cafe\", \"Karnali Blues\")"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-5",
+      "questions": [
+        {
+          "id": 145,
+          "question": "1. Write a function that takes a number and prints its square root.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The number is passed as an argument and math.sqrt() returns its square root.",
+          "code": "import math\ndef square_root(num):\n    print(\"Square root is:\", math.sqrt(num))\nsquare_root(25)"
+        },
+        {
+          "id": 146,
+          "question": "2. Create a function that takes two floating-point numbers and displays their average.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The two float arguments are added and divided by 2 inside the function.",
+          "code": "def average(a, b):\n    print(\"Average is:\", (a + b) / 2)\naverage(4.5, 5.5)"
+        },
+        {
+          "id": 147,
+          "question": "3. Write a function that takes your favorite color as an argument and prints it in a sentence.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The color is passed as a string argument and printed inside a sentence.",
+          "code": "def favorite_color(color):\n    print(\"My favorite color is\", color)\nfavorite_color(\"Blue\")"
+        },
+        {
+          "id": 148,
+          "question": "4. Create a function that takes a word and prints it in uppercase.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The word string is passed as an argument and printed using upper().",
+          "code": "def uppercase(word):\n    print(word.upper())\nuppercase(\"python\")"
+        },
+        {
+          "id": 149,
+          "question": "5. Write a function that accepts a Boolean value and prints whether a person is eligible for voting.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The Boolean argument decides which message is printed by the if-else structure.",
+          "code": "def voting_eligibility(is_eligible):\n    if is_eligible:\n        print(\"You are eligible for voting.\")\n    else:\n        print(\"You are not eligible for voting.\")\nvoting_eligibility(True)\nvoting_eligibility(False)"
+        },
+        {
+          "id": 150,
+          "question": "6. Create a function that checks whether a shop is open or closed based on a Boolean argument.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The Boolean argument is tested inside the function to print the shop status.",
+          "code": "def shop_status(is_open):\n    if is_open:\n        print(\"The shop is open.\")\n    else:\n        print(\"The shop is closed.\")\nshop_status(True)\nshop_status(False)"
+        },
+        {
+          "id": 151,
+          "question": "7. Write a function that takes a tuple of 3 city names and prints them one by one.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The city names are passed as a tuple argument and printed with a for loop.",
+          "code": "def show_cities(cities):\n    for city in cities:\n        print(city)\nshow_cities((\"Kathmandu\", \"Pokhara\", \"Butwal\"))"
+        },
+        {
+          "id": 152,
+          "question": "8. Create a function that accepts a tuple of ages and displays the youngest age.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The ages are passed as a tuple, and the smallest value is found with min().",
+          "code": "def youngest_age(ages):\n    print(\"Youngest age:\", min(ages))\nyoungest_age((28, 25, 30, 22))"
+        },
+        {
+          "id": 153,
+          "question": "9. Write a function that takes a dictionary containing a book's title and author, then prints them.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The dictionary is passed as an argument and its values are accessed with their keys.",
+          "code": "def book_info(book):\n    print(\"Book Title:\", book[\"title\"])\n    print(\"Author:\", book[\"author\"])\ndetails = {\"title\": \"Muna Madan\", \"author\": \"Laxmi Prasad Devkota\"}\nbook_info(details)"
+        },
+        {
+          "id": 154,
+          "question": "10. Create a function that accepts a dictionary with subject names and marks, and prints each subject with its marks.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The dictionary is passed as an argument and looped through with items() to print each subject and mark.",
+          "code": "def subject_marks(subjects):\n    for subject, mark in subjects.items():\n        print(subject, \":\", mark)\nmarks = {\"Math\": 80, \"Science\": 75, \"English\": 85}\nsubject_marks(marks)"
+        },
+        {
+          "id": 155,
+          "question": "11. Write a function that takes your birth year as a variable and calculates your age.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The birth year is passed as a variable argument, and the age is calculated from the current year.",
+          "code": "def calculate_age(birth_year):\n    current_year = 2026\n    print(\"Your age is:\", current_year - birth_year)\nmy_birth_year = int(input(\"Enter your birth year: \"))\ncalculate_age(my_birth_year)"
+        },
+        {
+          "id": 156,
+          "question": "12. Create a function that accepts the number of hours you study daily and prints a motivational message.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The number of hours is passed as an argument and used in the motivational message.",
+          "code": "def study_message(hours):\n    print(\"Studying\", hours, \"hours daily will make you successful!\")\nstudy_message(3)"
+        },
+        {
+          "id": 157,
+          "question": "13. Write a function that accepts the result of 5 * 4 as an argument and displays the result.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The expression 5 * 4 is evaluated first and the result is passed as an argument.",
+          "code": "def show_result(result):\n    print(\"Result of 5 * 4 is:\", result)\nshow_result(5 * 4)"
+        },
+        {
+          "id": 158,
+          "question": "14. Create a function that takes the sum of two numbers as an argument and prints whether it's even or odd.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The expression is passed as an argument, and the function checks the passed sum with the modulus operator.",
+          "code": "def even_or_odd(total):\n    if total % 2 == 0:\n        print(total, \"is Even\")\n    else:\n        print(total, \"is Odd\")\neven_or_odd(4 + 7)"
+        },
+        {
+          "id": 159,
+          "question": "15. Write a function get_city() that returns a city name, and another function display_city() that takes this value and displays it.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The return value of get_city() is stored in a variable and passed to display_city().",
+          "code": "def get_city():\n    return \"Pokhara\"\ndef display_city(city):\n    print(\"City is:\", city)\ncity = get_city()\ndisplay_city(city)"
+        },
+        {
+          "id": 160,
+          "question": "16. Create a function calculate_area() that returns the area of a square, and another function show_area() that takes this value and displays it.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The area returned by calculate_area() is passed directly to show_area() as an argument.",
+          "code": "def calculate_area():\n    side = 6\n    return side * side\ndef show_area(area):\n    print(\"Area of square:\", area)\nshow_area(calculate_area())"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-6",
+      "questions": [
+        {
+          "id": 161,
+          "question": "1. Write a function that takes two numbers and returns their sum.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns the sum with the return statement, and the returned value is stored and printed.",
+          "code": "def add(a, b):\n    return a + b\nresult = add(5, 3)\nprint(\"Sum:\", result)"
+        },
+        {
+          "id": 162,
+          "question": "2. Write a function that takes the base and height of a triangle and returns its area.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns the area using the formula 1/2 × base × height.",
+          "code": "def triangle_area(base, height):\n    return 0.5 * base * height\narea = triangle_area(10, 5)\nprint(\"Area of triangle:\", area)"
+        },
+        {
+          "id": 163,
+          "question": "3. Write a function that takes your name and returns a greeting message.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns a string that joins the greeting with the name.",
+          "code": "def greet(name):\n    return \"Hello, \" + name + \"!\"\nmessage = greet(\"Kiran\")\nprint(message)"
+        },
+        {
+          "id": 164,
+          "question": "4. Write a function that checks if a given number is positive and returns True or False.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns a Boolean expression, which is True when the number is greater than zero.",
+          "code": "def is_positive(num):\n    return num > 0\nprint(is_positive(5))\nprint(is_positive(-3))"
+        },
+        {
+          "id": 165,
+          "question": "5. Write a function that returns a list of the first 5 odd numbers.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function builds a list of odd numbers inside a loop and returns the list.",
+          "code": "def first_five_odds():\n    numbers = []\n    for i in range(1, 11):\n        if i % 2 != 0:\n            numbers.append(i)\n    return numbers\nresult = first_five_odds()\nprint(\"First 5 odd numbers:\", result)"
+        },
+        {
+          "id": 166,
+          "question": "6. Write a function that returns a tuple containing your favorite 3 fruits.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns a tuple of three fruit names.",
+          "code": "def favorite_fruits():\n    return (\"Apple\", \"Mango\", \"Banana\")\nfruits = favorite_fruits()\nprint(fruits)"
+        },
+        {
+          "id": 167,
+          "question": "7. Write a function that returns a dictionary containing a book's title and author.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns a dictionary with the title and author keys.",
+          "code": "def book_details():\n    book = {\"title\": \"Muna Madan\", \"author\": \"Laxmi Prasad Devkota\"}\n    return book\ndetails = book_details()\nprint(\"Book Details:\", details)"
+        },
+        {
+          "id": 168,
+          "question": "8. Write a function that takes two numbers and returns their product plus 10.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The function returns the result of the expression (a * b) + 10.",
+          "code": "def product_plus_ten(a, b):\n    return a * b + 10\nprint(product_plus_ten(5, 3))"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-7",
+      "questions": [
+        {
+          "id": 169,
+          "question": "1. Create a module calculator.py with two functions: square(num) and cube(num). Then, in another program main_program.py, import this module and display the square and cube of 4.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The module file holds the two functions, and the main program imports it and calls both functions with the module name prefix.",
+          "code": "# calculator.py\ndef square(num):\n    return num * num\n\ndef cube(num):\n    return num * num * num\n\n# main_program.py\nimport calculator\nprint(\"Square of 4:\", calculator.square(4))\nprint(\"Cube of 4:\", calculator.cube(4))"
+        },
+        {
+          "id": 170,
+          "question": "2. Create a module info.py that has variables country = \"Nepal\" and currency = \"Rupees\". Write a program to import and display these values.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The module stores the variables, and the main program imports the module and prints them with the module name prefix.",
+          "code": "# info.py\ncountry = \"Nepal\"\ncurrency = \"Rupees\"\n\n# main_program.py\nimport info\nprint(\"Country:\", info.country)\nprint(\"Currency:\", info.currency)"
+        },
+        {
+          "id": 171,
+          "question": "3. Create a module maths_tools.py containing a function factorial(n). Import this function into another program and find the factorial of 5.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The factorial function is imported directly with the from keyword, so no module prefix is needed.",
+          "code": "# maths_tools.py\ndef factorial(n):\n    fact = 1\n    for i in range(1, n + 1):\n        fact = fact * i\n    return fact\n\n# main_program.py\nfrom maths_tools import factorial\nprint(\"Factorial of 5 is:\", factorial(5))"
+        },
+        {
+          "id": 172,
+          "question": "4. Create a package conversion_tools with a module temperature.py having two functions: c_to_f(c) and f_to_c(f). Write a program to use these functions.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The package folder contains an __init__.py file and the temperature module, and the main program imports the module from the package.",
+          "code": "# conversion_tools/__init__.py\n# can be empty or used for initial code setup\n\n# conversion_tools/temperature.py\ndef c_to_f(c):\n    return (c * 9 / 5) + 32\n\ndef f_to_c(f):\n    return (f - 32) * 5 / 9\n\n# main_program.py\nfrom conversion_tools import temperature\nprint(\"30 Celsius in Fahrenheit:\", temperature.c_to_f(30))\nprint(\"86 Fahrenheit in Celsius:\", temperature.f_to_c(86))"
+        },
+        {
+          "id": 173,
+          "question": "5. Create a package geometry with a module area.py containing functions rectangle_area(l, b) and circle_area(r). Write a program to use these.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The geometry package holds area.py, and the main program calls both functions through the module name.",
+          "code": "# geometry/__init__.py\n# can be empty or used for initial code setup\n\n# geometry/area.py\ndef rectangle_area(l, b):\n    return l * b\n\ndef circle_area(r):\n    return 3.14 * r * r\n\n# main_program.py\nfrom geometry import area\nprint(\"Area of rectangle:\", area.rectangle_area(10, 5))\nprint(\"Area of circle:\", area.circle_area(7))"
+        },
+        {
+          "id": 174,
+          "question": "6. Create a package string_tools with a module string_ops.py containing functions reverse_string(s) and count_vowels(s). Write a program to use these.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The string_ops module in the package reverses a string with slicing and counts vowels with a loop.",
+          "code": "# string_tools/__init__.py\n# can be empty or used for initial code setup\n\n# string_tools/string_ops.py\ndef reverse_string(s):\n    return s[::-1]\n\ndef count_vowels(s):\n    count = 0\n    for ch in s:\n        if ch in \"aeiouAEIOU\":\n            count = count + 1\n    return count\n\n# main_program.py\nfrom string_tools import string_ops\nprint(\"Reversed:\", string_ops.reverse_string(\"Python\"))\nprint(\"Number of vowels:\", string_ops.count_vowels(\"Education\"))"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-8",
+      "questions": [
+        {
+          "id": 175,
+          "question": "1. Find the square root of a number entered by the user.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program asks for a number and uses math.sqrt() from the math library to display its square root.",
+          "code": "import math\nnum = float(input(\"Enter a number: \"))\nprint(\"Square root of\", num, \"is\", math.sqrt(num))"
+        },
+        {
+          "id": 176,
+          "question": "2. Find the value of a number raised to a power entered by the user.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program takes the number and its power from the user and uses math.pow() to calculate the result.",
+          "code": "import math\nnum = float(input(\"Enter a number: \"))\npower = int(input(\"Enter the power: \"))\nprint(num, \"raised to the power\", power, \"is\", math.pow(num, power))"
+        },
+        {
+          "id": 177,
+          "question": "3. Find the square root of 144 using the math library.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program imports the math library and calls math.sqrt(144).",
+          "code": "import math\nprint(\"Square root of 144 is\", math.sqrt(144))"
+        },
+        {
+          "id": 178,
+          "question": "4. Find the value of 5 raised to the power of 3.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses math.pow(5, 3) to find the value of 5 raised to the power of 3.",
+          "code": "import math\nresult = math.pow(5, 3)\nprint(\"5 to the power of 3 is\", result)"
+        },
+        {
+          "id": 179,
+          "question": "5. Generate a random number between 1 and 10.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses random.randint(1, 10) to generate an integer between 1 and 10, both included.",
+          "code": "import random\nnum = random.randint(1, 10)\nprint(\"Random number:\", num)"
+        },
+        {
+          "id": 180,
+          "question": "6. Select a random item from a list: [\"Apple\", \"Banana\", \"Cherry\"]",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program uses random.choice() to pick one item from the list.",
+          "code": "import random\nfruits = [\"Apple\", \"Banana\", \"Cherry\"]\nprint(\"Randomly selected fruit is\", random.choice(fruits))"
+        },
+        {
+          "id": 181,
+          "question": "7. Create a simple DataFrame with names and marks.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program creates a dictionary of names and marks and converts it into a DataFrame using pd.DataFrame().",
+          "code": "import pandas as pd\ndata = {\"Names\": [\"Ram\", \"Sita\"], \"Marks\": [85, 90]}\ndf = pd.DataFrame(data)\nprint(df)"
+        },
+        {
+          "id": 182,
+          "question": "8. Create a series of numbers from 1 to 5.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program creates a pandas Series from the list [1, 2, 3, 4, 5].",
+          "code": "import pandas as pd\nnumbers = pd.Series([1, 2, 3, 4, 5])\nprint(numbers)"
+        },
+        {
+          "id": 183,
+          "question": "9. Draw a square using turtle.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program creates a turtle object and draws a square by moving forward 100 units and turning left 90 degrees four times.",
+          "code": "import turtle\nt = turtle.Turtle()\nfor i in range(4):\n    t.forward(100)\n    t.left(90)\nturtle.done()"
+        },
+        {
+          "id": 184,
+          "question": "10. Plot a simple line graph of x = [1, 2, 3] and y = [2, 4, 6].",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program imports matplotlib.pyplot as plt and draws a line chart of the given values.",
+          "code": "import matplotlib.pyplot as plt\nx = [1, 2, 3]\ny = [2, 4, 6]\nplt.plot(x, y)\nplt.title(\"Simple Line Graph\")\nplt.xlabel(\"X-axis\")\nplt.ylabel(\"Y-axis\")\nplt.show()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-9",
+      "questions": [
+        {
+          "id": 185,
+          "question": "1. Draw a straight horizontal line of 150 units using turtle.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "This program moves the turtle forward by 150 units, which draws a horizontal line.",
+          "code": "import turtle\nt = turtle.Turtle()\nt.forward(150)\nturtle.done()"
+        },
+        {
+          "id": 186,
+          "question": "2. Use turtle to draw a square of side 100 units.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The loop repeats forward(100) and left(90) four times to draw the square.",
+          "code": "import turtle\nt = turtle.Turtle()\nfor i in range(4):\n    t.forward(100)\n    t.left(90)\nturtle.done()"
+        },
+        {
+          "id": 187,
+          "question": "3. Draw an equilateral triangle using turtle.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The loop repeats forward(100) and left(120) three times, because each exterior angle of an equilateral triangle is 120 degrees.",
+          "code": "import turtle\nt = turtle.Turtle()\nfor i in range(3):\n    t.forward(100)\n    t.left(120)\nturtle.done()"
+        },
+        {
+          "id": 188,
+          "question": "4. Draw a square of side 100 units and fill it with blue color.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The square is drawn between begin_fill() and end_fill() after setting fillcolor(\"blue\").",
+          "code": "import turtle\nt = turtle.Turtle()\nt.fillcolor(\"blue\")\nt.begin_fill()\nfor i in range(4):\n    t.forward(100)\n    t.left(90)\nt.end_fill()\nturtle.done()"
+        },
+        {
+          "id": 189,
+          "question": "5. Move the turtle forward 100 units, then without drawing move it another 50 units, and then draw again for 100 units.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "penup() lifts the pen so the second movement leaves no line, and pendown() starts drawing again.",
+          "code": "import turtle\nt = turtle.Turtle()\nt.forward(100)\nt.penup()\nt.forward(50)\nt.pendown()\nt.forward(100)\nturtle.done()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-10",
+      "questions": [
+        {
+          "id": 190,
+          "question": "1. Write a Python program to read two numbers from the user and subtract them. Handle invalid input errors.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The try block converts the inputs to numbers, and the except ValueError block handles non-numeric input.",
+          "code": "try:\n    a = float(input(\"Enter first number: \"))\n    b = float(input(\"Enter second number: \"))\n    print(\"Difference:\", a - b)\nexcept ValueError:\n    print(\"Invalid input! Please enter numbers only.\")"
+        },
+        {
+          "id": 191,
+          "question": "2. Write a program to find the length of a string entered by the user and handle errors if the user enters a number instead.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program raises a ValueError when the input is a number and catches it in the except block.",
+          "code": "try:\n    text = input(\"Enter a string: \")\n    if text.isdigit():\n        raise ValueError(\"A number was entered instead of a string.\")\n    print(\"Length of the string is:\", len(text))\nexcept ValueError as e:\n    print(e)"
+        },
+        {
+          "id": 192,
+          "question": "3. Write a Python program to calculate the LCM (Least Common Multiple) of two numbers entered by the user. Handle invalid inputs.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program validates positive integers, then finds the HCF with a while loop and uses lcm = (a * b) // hcf.",
+          "code": "try:\n    a = int(input(\"Enter first number: \"))\n    b = int(input(\"Enter second number: \"))\n    if a <= 0 or b <= 0:\n        raise ValueError(\"Please enter positive numbers only.\")\n    x, y = a, b\n    while y != 0:\n        x, y = y, x % y\n    lcm = (a * b) // x\n    print(\"LCM of\", a, \"and\", b, \"is\", lcm)\nexcept ValueError as e:\n    print(e)"
+        },
+        {
+          "id": 193,
+          "question": "4. Write a program to convert a string to an integer using int(). Handle exceptions if it fails.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The int() conversion is placed inside try so that a ValueError is caught when the string is not numeric.",
+          "code": "try:\n    value = int(input(\"Enter a number: \"))\n    print(\"Converted integer:\", value)\nexcept ValueError:\n    print(\"Conversion failed! The input is not a valid integer.\")"
+        },
+        {
+          "id": 194,
+          "question": "5. Write a Python program to enter your favorite color. If the input is blank, display \"Favorite color is required!\" using a try-except block.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program checks for an empty string and raises a ValueError with the required message.",
+          "code": "try:\n    color = input(\"Enter your favorite color: \")\n    if color == \"\":\n        raise ValueError(\"Favorite color is required!\")\n    print(\"Your favorite color is:\", color)\nexcept ValueError as e:\n    print(e)"
+        },
+        {
+          "id": 195,
+          "question": "6. Write a Python program to check if a word entered by the user is a palindrome or not. Handle exceptions for blank input.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program raises a ValueError for blank input and otherwise compares the word with its reverse.",
+          "code": "try:\n    word = input(\"Enter a word: \")\n    if word == \"\":\n        raise ValueError(\"Blank input is not allowed.\")\n    if word == word[::-1]:\n        print(word, \"is a palindrome.\")\n    else:\n        print(word, \"is not a palindrome.\")\nexcept ValueError as e:\n    print(e)"
+        },
+        {
+          "id": 196,
+          "question": "7. Write a Python program to find the greatest number in a list entered by the user. Handle invalid or empty list inputs.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The numbers are read as space-separated text; an empty list raises a ValueError and non-numeric values are caught too.",
+          "code": "try:\n    values = input(\"Enter numbers separated by space: \").split()\n    if len(values) == 0:\n        raise ValueError(\"The list is empty.\")\n    numbers = [int(n) for n in values]\n    print(\"Greatest number is:\", max(numbers))\nexcept ValueError as e:\n    print(\"Invalid input!\", e)"
+        },
+        {
+          "id": 197,
+          "question": "8. Write a program to find the sum of the digits of an entered number. Handle invalid inputs.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program validates the number, then extracts each digit with % 10 and // 10 inside a while loop.",
+          "code": "try:\n    num = int(input(\"Enter a number: \"))\n    if num < 0:\n        raise ValueError(\"Please enter a positive number.\")\n    total = 0\n    while num > 0:\n        total = total + num % 10\n        num = num // 10\n    print(\"Sum of digits:\", total)\nexcept ValueError as e:\n    print(e)"
+        },
+        {
+          "id": 198,
+          "question": "9. Write a Python program to reverse an entered word. Handle blank input errors.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program raises a ValueError when the input is blank and otherwise prints the reversed word using slicing.",
+          "code": "try:\n    word = input(\"Enter a word: \")\n    if word == \"\":\n        raise ValueError(\"Blank input is not allowed.\")\n    print(\"Reversed word:\", word[::-1])\nexcept ValueError as e:\n    print(e)"
+        },
+        {
+          "id": 199,
+          "question": "10. Write a program to check if the number entered is positive, negative, or zero. Handle invalid inputs.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The input is converted inside try, and the except block handles non-numeric values.",
+          "code": "try:\n    num = float(input(\"Enter a number: \"))\n    if num > 0:\n        print(\"Positive\")\n    elif num < 0:\n        print(\"Negative\")\n    else:\n        print(\"Zero\")\nexcept ValueError:\n    print(\"Invalid input! Please enter a number.\")"
+        },
+        {
+          "id": 200,
+          "question": "11. Write a Python program to find the factorial of a number entered by the user. Handle invalid or negative input.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program rejects negative numbers with a ValueError and calculates the factorial with a for loop.",
+          "code": "try:\n    num = int(input(\"Enter a number: \"))\n    if num < 0:\n        raise ValueError(\"Factorial is not defined for negative numbers.\")\n    fact = 1\n    for i in range(1, num + 1):\n        fact = fact * i\n    print(\"Factorial of\", num, \"is\", fact)\nexcept ValueError as e:\n    print(e)"
+        },
+        {
+          "id": 201,
+          "question": "12. Write a Python program to input your age. If the input is blank, display \"Age is required!\" using exception handling.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program raises a ValueError with the message \"Age is required!\" when the user presses Enter without typing a value.",
+          "code": "try:\n    age = input(\"Enter your age: \")\n    if age == \"\":\n        raise ValueError(\"Age is required!\")\n    age = int(age)\n    print(\"Your age is:\", age)\nexcept ValueError as e:\n    print(e)"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-11",
+      "questions": [
+        {
+          "id": 202,
+          "question": "1. Write a program to create a file named message.txt and write your name and a welcome message into it. Then, display the message by reading the file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file is opened in write mode to store the name and message, then reopened in read mode and printed.",
+          "code": "file = open(\"message.txt\", \"w\")\nfile.write(\"Name: Sita\\nWelcome to Python programming!\")\nfile.close()\nfile = open(\"message.txt\", \"r\")\ncontent = file.read()\nprint(content)\nfile.close()"
+        },
+        {
+          "id": 203,
+          "question": "2. Write a Python program to input 5 subject names from the keyboard and save them into a file named subjects.txt. Then, read and display the contents of the file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The loop writes each subject name on a new line, and the file is then reopened and displayed.",
+          "code": "file = open(\"subjects.txt\", \"w\")\nfor i in range(5):\n    subject = input(\"Enter subject name: \")\n    file.write(subject + \"\\n\")\nfile.close()\nfile = open(\"subjects.txt\", \"r\")\ncontent = file.read()\nprint(content)\nfile.close()"
+        },
+        {
+          "id": 204,
+          "question": "3. Create a file named notes.txt and write three lines into it. Then, reopen the file in append mode and add two more lines. Finally, read and display the entire content of the file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file is written in 'w' mode first, extended in 'a' mode, and finally read in 'r' mode.",
+          "code": "file = open(\"notes.txt\", \"w\")\nfile.write(\"This is the first line.\\n\")\nfile.write(\"This is the second line.\\n\")\nfile.write(\"This is the third line.\\n\")\nfile.close()\nfile = open(\"notes.txt\", \"a\")\nfile.write(\"This line is added later.\\n\")\nfile.write(\"This line is also added later.\\n\")\nfile.close()\nfile = open(\"notes.txt\", \"r\")\ncontent = file.read()\nprint(content)\nfile.close()"
+        },
+        {
+          "id": 205,
+          "question": "4. Write a program to input 3 student names from the keyboard and store them into a file named students.txt. After storing, read the file and display the names on the screen.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "Three names are written to the file in write mode, then the file is read and displayed.",
+          "code": "file = open(\"students.txt\", \"w\")\nfor i in range(3):\n    name = input(\"Enter student name: \")\n    file.write(name + \"\\n\")\nfile.close()\nfile = open(\"students.txt\", \"r\")\ncontent = file.read()\nprint(\"Student Names:\")\nprint(content)\nfile.close()"
+        },
+        {
+          "id": 206,
+          "question": "5. Create a text file named info.txt manually with a few lines of text. Then, write a program to read and display the content of the file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file info.txt is created manually first; the program only opens it in read mode and displays its content.",
+          "code": "file = open(\"info.txt\", \"r\")\ncontent = file.read()\nprint(content)\nfile.close()"
+        },
+        {
+          "id": 207,
+          "question": "6. Create a Python program to manage a simple daily expenses record. i) The program should allow the user to enter multiple expenses (description first, then amount). ii) It should save the entries in a file named expenses.txt. iii) Finally, display the saved expenses by reading the file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program asks how many expenses to enter, writes each description and amount to expenses.txt, then reads and displays the file.",
+          "code": "n = int(input(\"How many expenses do you want to enter? \"))\nfile = open(\"expenses.txt\", \"w\")\nfor i in range(n):\n    print(\"\\nEnter details for expense\", i + 1)\n    description = input(\"Enter expense description: \")\n    amount = input(\"Enter amount: \")\n    file.write(\"Description: \" + description + \", Amount: \" + amount + \"\\n\")\nfile.close()\nfile = open(\"expenses.txt\", \"r\")\nprint(\"\\nSaved Expenses:\")\nprint(file.read())\nfile.close()"
+        },
+        {
+          "id": 208,
+          "question": "7. Write a Python program to: i) Accept a list of your favorite movies from the keyboard. ii) Save them in a file named movies.txt. iii) Then, reopen the file and display the list of movies.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "Each movie name is written on a new line, and the file is reopened in read mode to display the list.",
+          "code": "n = int(input(\"How many favorite movies do you have? \"))\nfile = open(\"movies.txt\", \"w\")\nfor i in range(n):\n    movie = input(\"Enter movie name: \")\n    file.write(movie + \"\\n\")\nfile.close()\nfile = open(\"movies.txt\", \"r\")\nprint(\"\\nFavorite Movies:\")\nprint(file.read())\nfile.close()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-12",
+      "questions": [
+        {
+          "id": 209,
+          "question": "1. Write names and ages of 3 friends into a CSV file named friends.csv.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The csv module's writer() and writerow() store the header and three records with newline=\"\".",
+          "code": "import csv\nfile = open(\"friends.csv\", \"w\", newline=\"\")\nwriter = csv.writer(file)\nwriter.writerow([\"Name\", \"Age\"])\nfor i in range(3):\n    name = input(\"Enter friend's name: \")\n    age = int(input(\"Enter friend's age: \"))\n    writer.writerow([name, age])\nfile.close()\nprint(\"friends.csv file has been created successfully.\")"
+        },
+        {
+          "id": 210,
+          "question": "2. Read and display all records from the friends.csv file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The file is opened in read mode, a reader object is created, and a for loop prints each row as a list.",
+          "code": "import csv\nfile = open(\"friends.csv\", \"r\")\nreader = csv.reader(file)\nprint(\"Friend Records:\")\nfor row in reader:\n    print(row)\nfile.close()"
+        },
+        {
+          "id": 211,
+          "question": "3. Write 3 cities and their populations to a CSV file named cities.csv.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "Three city names and populations are taken from the keyboard and written to cities.csv with writerow().",
+          "code": "import csv\nfile = open(\"cities.csv\", \"w\", newline=\"\")\nwriter = csv.writer(file)\nwriter.writerow([\"City\", \"Population\"])\nfor i in range(3):\n    city = input(\"Enter city name: \")\n    population = int(input(\"Enter population: \"))\n    writer.writerow([city, population])\nfile.close()\nprint(\"cities.csv file has been created successfully.\")"
+        },
+        {
+          "id": 212,
+          "question": "4. Read and display all city names only from cities.csv.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "Each row is read as a list, and only the first item row[0] is printed after skipping the header.",
+          "code": "import csv\nfile = open(\"cities.csv\", \"r\")\nreader = csv.reader(file)\nprint(\"City Names:\")\nnext(reader)\nfor row in reader:\n    print(row[0])\nfile.close()"
+        },
+        {
+          "id": 213,
+          "question": "5. Input names of 4 fruits and their prices from the keyboard and store them in fruits.csv. Then read and display them.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The program writes four fruit records and then reads the file back with csv.reader().",
+          "code": "import csv\nfile = open(\"fruits.csv\", \"w\", newline=\"\")\nwriter = csv.writer(file)\nwriter.writerow([\"Fruit\", \"Price\"])\nfor i in range(4):\n    fruit = input(\"Enter fruit name: \")\n    price = int(input(\"Enter price: \"))\n    writer.writerow([fruit, price])\nfile.close()\nfile = open(\"fruits.csv\", \"r\")\nreader = csv.reader(file)\nprint(\"\\nFruit Records:\")\nfor row in reader:\n    print(row)\nfile.close()"
+        },
+        {
+          "id": 214,
+          "question": "6. Input 4 movie names and their release years from the keyboard and store them in movies.csv, then read and display them.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The movie names and release years are written to movies.csv, then displayed by reading the file.",
+          "code": "import csv\nfile = open(\"movies.csv\", \"w\", newline=\"\")\nwriter = csv.writer(file)\nwriter.writerow([\"Movie\", \"Release Year\"])\nfor i in range(4):\n    movie = input(\"Enter movie name: \")\n    year = int(input(\"Enter release year: \"))\n    writer.writerow([movie, year])\nfile.close()\nfile = open(\"movies.csv\", \"r\")\nreader = csv.reader(file)\nprint(\"\\nMovie Records:\")\nfor row in reader:\n    print(row)\nfile.close()"
+        },
+        {
+          "id": 215,
+          "question": "7. Input 3 country names and their capitals from the keyboard and save them in countries.csv, then read and display them.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The country and capital pairs are written with writerow() and later displayed with csv.reader().",
+          "code": "import csv\nfile = open(\"countries.csv\", \"w\", newline=\"\")\nwriter = csv.writer(file)\nwriter.writerow([\"Country\", \"Capital\"])\nfor i in range(3):\n    country = input(\"Enter country name: \")\n    capital = input(\"Enter capital name: \")\n    writer.writerow([country, capital])\nfile.close()\nfile = open(\"countries.csv\", \"r\")\nreader = csv.reader(file)\nprint(\"\\nCountry Records:\")\nfor row in reader:\n    print(row)\nfile.close()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-13",
+      "questions": [
+        {
+          "id": 216,
+          "question": "1. Create a CSV file named products.csv using the Pandas library. The file should contain the names, prices, and quantities of 3 products. Display a message after successfully saving the file.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "A DataFrame is built from a dictionary and saved with to_csv(\"products.csv\", index=False) so index numbers are not written.",
+          "code": "import pandas as pd\ndata = {\n    \"Product\": [\"Pen\", \"Notebook\", \"Bag\"],\n    \"Price\": [20, 50, 1500],\n    \"Quantity\": [10, 25, 5]\n}\nproducts = pd.DataFrame(data)\nproducts.to_csv(\"products.csv\", index=False)\nprint(\"products.csv file has been created successfully.\")"
+        },
+        {
+          "id": 217,
+          "question": "2. You have a CSV file named products.csv containing product names, prices, and quantities. Write a program using Pandas to read this CSV file and display all the records on the screen.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "pd.read_csv() converts the CSV file into a DataFrame, and print() displays all its records.",
+          "code": "import pandas as pd\nproducts = pd.read_csv(\"products.csv\")\nprint(products)"
+        },
+        {
+          "id": 218,
+          "question": "3. Create a DataFrame containing the names and grades of 5 students. Save this DataFrame into a CSV file named grades.csv. Then, read the file using Pandas and display the records.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The DataFrame is saved with index=False and then read back with read_csv() for display.",
+          "code": "import pandas as pd\ndata = {\n    \"Name\": [\"Asha\", \"Bikash\", \"Chetan\", \"Deepa\", \"Elina\"],\n    \"Grade\": [\"A\", \"B+\", \"A\", \"C\", \"B\"]\n}\ngrades = pd.DataFrame(data)\ngrades.to_csv(\"grades.csv\", index=False)\nprint(\"grades.csv file has been created successfully.\")\nstudents = pd.read_csv(\"grades.csv\")\nprint(students)"
+        },
+        {
+          "id": 219,
+          "question": "4. Write a program using Pandas to read a CSV file named grades.csv. Use the head() function to display the first 3 records only and the tail() function to display the last 3 records only.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "head(3) shows the first three rows and tail(3) shows the last three rows of the DataFrame.",
+          "code": "import pandas as pd\nstudents = pd.read_csv(\"grades.csv\")\nprint(\"First Three Records:\")\nprint(students.head(3))\nprint(\"\\nLast Three Records:\")\nprint(students.tail(3))"
+        },
+        {
+          "id": 220,
+          "question": "5. Create a program using Pandas to read a CSV file named employees.csv that contains employee names, departments, and salaries. Display only the Name and Salary columns from this file using the usecols parameter.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The usecols parameter limits the DataFrame to the Name and Salary columns only.",
+          "code": "import pandas as pd\nemployees = pd.read_csv(\"employees.csv\", usecols=[\"Name\", \"Salary\"])\nprint(employees)"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-14",
+      "questions": [
+        {
+          "id": 221,
+          "question": "1. Create a line chart that shows the monthly sales of two shops for 6 months. Use a dashed line with circle markers for Shop A. Use a dotted line with square markers for Shop B. Add a legend, title, X and Y labels, and grid lines.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The table gives 6 months of sales for both shops; each shop is plotted with its own linestyle and marker, and plt.legend() explains the lines.",
+          "code": "import matplotlib.pyplot as plt\nmonths = [\"Jan\", \"Feb\", \"March\", \"April\", \"May\", \"June\"]\nshop_a = [12000, 15000, 18000, 16000, 20000, 22000]\nshop_b = [10000, 14000, 16000, 12000, 18000, 20000]\nplt.plot(months, shop_a, label=\"Shop A\", color=\"blue\", linestyle=\"--\", marker=\"o\")\nplt.plot(months, shop_b, label=\"Shop B\", color=\"green\", linestyle=\":\", marker=\"s\")\nplt.title(\"Monthly Sales of Two Shops\")\nplt.xlabel(\"Months\")\nplt.ylabel(\"Sales\")\nplt.grid()\nplt.legend()\nplt.show()"
+        },
+        {
+          "id": 222,
+          "question": "2. Plot a graph to show the average daily temperatures over a week for two cities: City X and City Y. City X should have a solid line with triangle markers (^). City Y should have a dashed line with star markers (*). Display a legend, title, X-axis as days of the week, Y-axis as temperature in °C, and grid.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The seven daily temperatures from the table are plotted for both cities with the required line styles and markers.",
+          "code": "import matplotlib.pyplot as plt\ndays = [\"Sun\", \"Mon\", \"Tue\", \"Wed\", \"Thr\", \"Fri\", \"Sat\"]\ncity_x = [30, 32, 31, 29, 28, 27, 26]\ncity_y = [25, 26, 28, 27, 29, 30, 31]\nplt.plot(days, city_x, label=\"City X\", color=\"red\", linestyle=\"-\", marker=\"^\")\nplt.plot(days, city_y, label=\"City Y\", color=\"blue\", linestyle=\"--\", marker=\"*\")\nplt.title(\"Average Daily Temperatures of Two Cities\")\nplt.xlabel(\"Days of the Week\")\nplt.ylabel(\"Temperature in °C\")\nplt.grid()\nplt.legend()\nplt.show()"
+        },
+        {
+          "id": 223,
+          "question": "3. Display a graph to compare the heights of 4 different trees over 5 years. Use a dotted line with square markers (s) for Tree A. Use a dashed line with circle markers (o) for Tree B. Include a legend, title, X-axis as years, and Y-axis as height in meters.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The table supplies height data for two trees over 5 years, so Tree A is plotted dotted with square markers and Tree B dashed with circle markers.",
+          "code": "import matplotlib.pyplot as plt\nyears = [1, 2, 3, 4, 5]\ntree_a = [1.5, 2, 2.5, 3.0, 3.5]\ntree_b = [1.2, 1.8, 2.4, 3.0, 3.6]\nplt.plot(years, tree_a, label=\"Tree A\", color=\"green\", linestyle=\":\", marker=\"s\")\nplt.plot(years, tree_b, label=\"Tree B\", color=\"brown\", linestyle=\"--\", marker=\"o\")\nplt.title(\"Heights of Trees over 5 Years\")\nplt.xlabel(\"Years\")\nplt.ylabel(\"Height in meters\")\nplt.grid()\nplt.legend()\nplt.show()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-15 (Pie Chart)",
+      "questions": [
+        {
+          "id": 224,
+          "question": "1. Create a pie chart to show the sales contribution (in percentage) of four different products in your shop: Pens, Notebooks, Erasers, and Markers. i) Input sales figures for each product. ii) Display the pie chart with percentages and labels. iii) Use startangle=90 and explode the product with the highest sales.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "Sales are entered for each product, the highest sale is exploded with a matching tuple, and autopct shows the percentages with startangle=90.",
+          "code": "import matplotlib.pyplot as plt\nproducts = [\"Pens\", \"Notebooks\", \"Erasers\", \"Markers\"]\nsales = []\nfor product in products:\n    value = int(input(\"Enter sales for \" + product + \": \"))\n    sales.append(value)\nhighest = sales.index(max(sales))\nexplode = [0, 0, 0, 0]\nexplode[highest] = 0.1\ncolors = [\"purple\", \"orange\", \"green\", \"blue\"]\nplt.pie(sales, labels=products, colors=colors, autopct=\"%1.1f%%\", startangle=90, explode=explode)\nplt.title(\"Sales Contribution of Products\")\nplt.show()"
+        },
+        {
+          "id": 225,
+          "question": "2. Visualize the percentage distribution of students' favorite subjects in your class: Math, Science, English, Social, and Computer. i) Input number of students choosing each subject. ii) Show a pie chart with labels, percentages, and a title: \"Favorite Subjects of Students\". iii) Highlight the subject with the least votes by exploding it.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The number of students for each subject is entered, and the subject with the least votes is exploded in the pie chart.",
+          "code": "import matplotlib.pyplot as plt\nsubjects = [\"Math\", \"Science\", \"English\", \"Social\", \"Computer\"]\nvotes = []\nfor subject in subjects:\n    count = int(input(\"Enter number of students for \" + subject + \": \"))\n    votes.append(count)\nleast = votes.index(min(votes))\nexplode = [0, 0, 0, 0, 0]\nexplode[least] = 0.1\ncolors = [\"red\", \"green\", \"blue\", \"orange\", \"purple\"]\nplt.pie(votes, labels=subjects, colors=colors, autopct=\"%1.1f%%\", startangle=90, explode=explode)\nplt.title(\"Favorite Subjects of Students\")\nplt.show()"
+        },
+        {
+          "id": 226,
+          "question": "3. Create a pie chart to show the monthly household expense distribution in your family. i) Categories: Food, Rent, Utilities, Transport, and Savings. ii) Input: amount spent on each category. iii) Display a pie chart with labels for each category, percentages, title: \"Monthly Household Expenses\", explode the category where the highest amount is spent, and use shadow=True and startangle=140 for better presentation.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The amounts are entered for each category, the highest amount is exploded, and shadow=True with startangle=140 is used as required.",
+          "code": "import matplotlib.pyplot as plt\ncategories = [\"Food\", \"Rent\", \"Utilities\", \"Transport\", \"Savings\"]\namounts = []\nfor category in categories:\n    value = int(input(\"Enter amount spent on \" + category + \": \"))\n    amounts.append(value)\nhighest = amounts.index(max(amounts))\nexplode = [0, 0, 0, 0, 0]\nexplode[highest] = 0.1\ncolors = [\"orange\", \"skyblue\", \"green\", \"grey\", \"purple\"]\nplt.pie(amounts, labels=categories, colors=colors, autopct=\"%1.1f%%\", startangle=140, explode=explode, shadow=True)\nplt.title(\"Monthly Household Expenses\")\nplt.show()"
+        },
+        {
+          "id": 227,
+          "question": "4. Show the population distribution of five continents using a pie chart. i) Predefined lists for continent names and their population. ii) Different colors for each slice. iii) Percentages on the chart. iv) A title: \"World Population Share by Continent\".",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The continent names and populations are predefined lists, each slice has its own color, and autopct displays the percentages.",
+          "code": "import matplotlib.pyplot as plt\ncontinents = [\"Asia\", \"Africa\", \"Europe\", \"North America\", \"South America\"]\npopulation = [4700, 1400, 750, 600, 430]\ncolors = [\"red\", \"green\", \"blue\", \"orange\", \"purple\"]\nplt.pie(population, labels=continents, colors=colors, autopct=\"%1.1f%%\", startangle=90)\nplt.title(\"World Population Share by Continent\")\nplt.show()"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activity-15 (Bar Chart)",
+      "questions": [
+        {
+          "id": 228,
+          "question": "1. Create a vertical bar chart showing the number of students in five different classes: Class 1, Class 2, Class 3, Class 4, and Class 5. i) Input number of students for each class using the keyboard. ii) Use different colors for each bar. iii) Set width=0.4. iv) Align bars to the edge. v) Add axis labels, a title, and a legend. vi) Display the chart.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The bar chart uses plt.bar() with individual colors, width=0.4 and align=\"edge\", plus a label for the legend.",
+          "code": "import matplotlib.pyplot as plt\nclasses = [\"Class 1\", \"Class 2\", \"Class 3\", \"Class 4\", \"Class 5\"]\nstudents = []\nfor class_name in classes:\n    count = int(input(\"Enter number of students in \" + class_name + \": \"))\n    students.append(count)\ncolors = [\"red\", \"green\", \"blue\", \"orange\", \"purple\"]\nplt.bar(classes, students, color=colors, width=0.4, align=\"edge\", label=\"Number of Students\")\nplt.title(\"Number of Students in Different Classes\")\nplt.xlabel(\"Classes\")\nplt.ylabel(\"Number of Students\")\nplt.legend()\nplt.show()"
+        },
+        {
+          "id": 229,
+          "question": "2. Create a horizontal bar chart displaying sales of five electronic items: TV, Laptop, Mobile, AC, and Fridge. i) Input sales numbers for each item. ii) Use a different color for each bar. iii) Set height=0.3 (in barh(), height controls the thickness of bars). iv) Align bars to the center. v) Add appropriate axis labels, a chart title, and a legend. vi) Display the chart.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The horizontal bar chart uses plt.barh() with individual colors, height=0.3 and align=\"center\".",
+          "code": "import matplotlib.pyplot as plt\nitems = [\"TV\", \"Laptop\", \"Mobile\", \"AC\", \"Fridge\"]\nsales = []\nfor item in items:\n    value = int(input(\"Enter sales for \" + item + \": \"))\n    sales.append(value)\ncolors = [\"purple\", \"orange\", \"green\", \"blue\", \"red\"]\nplt.barh(items, sales, color=colors, height=0.3, align=\"center\", label=\"Sales\")\nplt.title(\"Sales of Electronic Items\")\nplt.xlabel(\"Sales\")\nplt.ylabel(\"Electronic Items\")\nplt.legend()\nplt.show()"
+        },
+        {
+          "id": 230,
+          "question": "3. Visualize the number of visitors to four famous tourist places in your country using a bar chart. i) Tourist Places: Place A, Place B, Place C, Place D ii) Input the number of visitors. iii) Use custom colors for each bar. iv) Set width=0.6. v) Align bars to the edge. vi) Add a legend explaining the data. vii) Add a title, x-axis, and y-axis labels. viii) Display the bar chart.",
+          "content_type": "programming",
+          "language": "python",
+          "answer": "The visitor numbers are entered for the four places and plotted with custom colors, width=0.6 and align=\"edge\".",
+          "code": "import matplotlib.pyplot as plt\nplaces = [\"Place A\", \"Place B\", \"Place C\", \"Place D\"]\nvisitors = []\nfor place in places:\n    count = int(input(\"Enter number of visitors for \" + place + \": \"))\n    visitors.append(count)\ncolors = [\"skyblue\", \"lightgreen\", \"orange\", \"pink\"]\nplt.bar(places, visitors, color=colors, width=0.6, align=\"edge\", label=\"Number of Visitors\")\nplt.title(\"Visitors to Famous Tourist Places\")\nplt.xlabel(\"Tourist Places\")\nplt.ylabel(\"Number of Visitors\")\nplt.legend()\nplt.show()"
         }
       ]
     }

@@ -15,6 +15,7 @@ const App = () => {
           <Route path="/bookmarks" element={<Bookmarks />} />
           <Route path="/grade/:gradeId" element={<Grade />} />
           <Route path="/grade/:gradeId/:chapterId" element={<Chapter />} />
+          <Route path="*" element={<Home />} />
         </Routes>
       </div>
     </BrowserRouter>

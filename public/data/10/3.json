@@ -1,217 +1,657 @@
 {
   "chapter_no": 3,
-  "name": "Ethical & Social Issues in ICT",
+  "name": "Multimedia Technology",
   "questions": [
     {
-      "question_group": "Write very short answer of the following questions:",
+      "question_group": "Descriptive Questions - Answer the following questions briefly",
       "questions": [
         {
           "id": 1,
-          "question": "a. What is ethics?",
-          "answer": "Ethics are moral principles that guide right and wrong behavior.",
+          "question": "a) What is multimedia?",
+          "answer": "<p>Multimedia technology is a modern technology that combines different types of media such as text, images, audio, video, animations and graphics into a single interactive system. It allows users to store, create, edit and communicate information in an interesting and meaningful way.</p>",
           "content_type": "text"
         },
         {
           "id": 2,
-          "question": "b. What is ICT?",
-          "answer": "ICT stands for Information and Communication Technology used for information processing and communication.",
+          "question": "b) Write any two uses of multimedia.",
+          "answer": "<p>Two uses of multimedia are:</p><ol><li>Education: online classes, educational apps and digital presentations make learning easier through sounds, visuals and text.</li><li>Entertainment and advertising: animated videos, games and advertisements combine audio, video and animation to attract and inform people.</li></ol>",
           "content_type": "text"
         },
         {
           "id": 3,
-          "question": "c. What may happen if we don’t abide by ICT ethics?",
-          "answer": "If we don't abide by ICT ethics, it may lead to misuse of technology and legal punishment.",
+          "question": "c) What are multimedia components?",
+          "answer": "<p>Multimedia components are the different media elements that together make multimedia content meaningful, attractive and interactive. The main components are text, image, audio, video, animation and graphics.</p>",
           "content_type": "text"
         },
         {
           "id": 4,
-          "question": "d. What is a cyber crime?",
-          "answer": "Cyber crime is an illegal activity done using computers or the Internet.",
+          "question": "d) Name any two image file formats mentioned in your document.",
+          "answer": "<p>Any two image file formats are PNG (Portable Network Graphics) and JPG / JPEG (Joint Photographic Experts Group). Other formats mentioned are GIF, SVG and PDF.</p>",
           "content_type": "text"
         },
         {
           "id": 5,
-          "question": "e. What does computer crime include?",
-          "answer": "Computer crime includes hacking, identity theft, and spreading viruses. It violates computer security.",
+          "question": "e) Name any two audio file formats mentioned in your document.",
+          "answer": "<p>Any two audio file formats are MP3 (MPEG Audio Layer 3) and WAV (Waveform Audio File). A third format mentioned is AAC (Advanced Audio Coding).</p>",
           "content_type": "text"
         },
         {
           "id": 6,
-          "question": "f. What is digital citizenship?",
-          "answer": "Digital citizenship is responsible and ethical use of digital technology.",
+          "question": "f) What is video frame rate?",
+          "answer": "<p>A frame rate is the number of individual images (called frames) shown in one second of a video. It is measured in frames per second (fps). For example, 30 fps means 30 images are displayed every second to create smooth motion. Common frame rates are 24 fps, 30 fps and 60 fps.</p>",
           "content_type": "text"
         },
         {
           "id": 7,
-          "question": "g. What is an active digital footprint?",
-          "answer": "An active digital footprint is data intentionally shared online by a user.",
+          "question": "g) Name the video resolution that provides clearer and sharper images.",
+          "answer": "<p>HD (High Definition) provides sharper and clearer images because it has a higher number of pixels. The common HD resolutions are 1280×720 pixels and 1920×1080 pixels (Full HD).</p>",
           "content_type": "text"
         },
         {
           "id": 8,
-          "question": "h. What is a passive digital footprint?",
-          "answer": "A passive digital footprint is data collected without user awareness.",
+          "question": "h) Name any two video file formats.",
+          "answer": "<p>Any two video file formats are MP4 (MPEG-4 Part 14) and MOV (Apple QuickTime Movie). A third format mentioned is AVI (Audio Video Interleave).</p>",
           "content_type": "text"
         },
         {
           "id": 9,
-          "question": "i. What does digital citizenship include?",
-          "answer": "Digital Citizenship includes ethical behavior, online safety, and legal awareness.",
+          "question": "i) What is animation?",
+          "answer": "<p>Animation is a technique of creating moving images or objects by displaying a series of pictures or frames quickly, one after another. It gives the illusion of continuous motion to characters, drawings or objects, and is widely used in movies, cartoons, advertisements, educational videos, games and websites.</p>",
           "content_type": "text"
         },
         {
           "id": 10,
-          "question": "j. What is cyberbullying?",
-          "answer": "Cyberbullying is harassing or threatening someone using digital media.",
+          "question": "j) What is 2D animation?",
+          "answer": "<p>2D Animation creates motion in a two-dimensional space where objects have only height and width. It is made using flat images, drawings or characters that move on a flat surface like a page or a computer screen. In 2D animation, images move up, down, left, right or diagonally, but they do not have depth. Cartoons like Tom and Jerry are examples.</p>",
           "content_type": "text"
         },
         {
           "id": 11,
-          "question": "k. What is cyber law?",
-          "answer": "Cyber law governs the legal issues related to computers and the Internet.",
+          "question": "k) What is 3D animation?",
+          "answer": "<p>3D Animation creates motion in a three-dimensional space where objects have height, width and depth. It makes characters and objects look realistic and life-like because you can see their shape from all sides, and objects can move forward, backward, up, down and rotate in any direction. Movies like Frozen and Toy Story are examples.</p>",
           "content_type": "text"
         },
         {
           "id": 12,
-          "question": "l. What is ETA?",
-          "answer": "ETA stands for Electronic Transaction Act which is also known as the cyber law of Nepal.",
+          "question": "l) Name the image file format that supports simple animations.",
+          "answer": "<p>GIF (Graphics Interchange Format) supports simple animations and up to 256 colors. It is commonly used for animated icons, stickers and short web animations.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 13,
+          "question": "m) Which video resolution is suitable for small screens and older devices?",
+          "answer": "<p>SD (Standard Definition) is suitable for small screens, old televisions and basic mobile phones. It usually comes in 640×480 pixels or 720×480 pixels and requires less storage space and less internet data.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 14,
+          "question": "n) Write any two features of raster graphics.",
+          "answer": "<p>Two features of raster graphics are:</p><ol><li>They are made up of tiny colored squares called pixels, where each pixel holds a color.</li><li>They become blurry when zoomed in or enlarged, because the pixels stretch and become visible. They are mostly used for photographs, scanned images and detailed artwork.</li></ol>",
           "content_type": "text"
         }
       ]
     },
     {
-      "question_group": "Write short answer of the following questions:",
+      "question_group": "Descriptive Questions - Answer the following questions comprehensively",
       "questions": [
         {
-          "id": 1,
-          "question": "a. Why is ICT ethics important?",
-          "answer": "ICT ethics are important because they guide users to use technology responsibly and legally. They help protect privacy, prevent misuse of digital resources, and ensure safe and respectful behavior in the digital environment.",
-          "content_type": "text"
-        },
-        {
-          "id": 2,
-          "question": "b. Why should we manage our digital footprint?",
-          "answer": "We should manage our digital footprint to protect our personal information and online reputation. A well-managed digital footprint helps prevent identity theft, misuse of data, and future social or professional problems.",
-          "content_type": "text"
-        },
-        {
-          "id": 3,
-          "question": "c. How do you create a positive digital footprint?",
-          "answer": "A positive digital footprint is created by sharing responsible and ethical content online. Respecting others, protecting privacy, and avoiding harmful posts also help maintain a good digital image.",
-          "content_type": "text"
-        },
-        {
-          "id": 4,
-          "question": "d. Why do people cyberbully others?",
-          "answer": "People cyberbully others due to lack of awareness, anonymity on the Internet, or to harm others emotionally. Sometimes it happens because of anger, jealousy, or misuse of digital freedom.",
-          "content_type": "text"
-        },
-        {
-          "id": 5,
-          "question": "e. How does cyberbullying occur?",
-          "answer": "Cyberbullying occurs through social media, emails, messages, or online games. It includes sending threatening messages, spreading rumors, or sharing embarrassing content online.",
-          "content_type": "text"
-        },
-        {
-          "id": 6,
-          "question": "f. Why is cyber law formulated?",
-          "answer": "Cyber law is formulated to control cyber crimes and protect users in the digital world. It ensures legal protection for data, privacy, and online transactions.",
-          "content_type": "text"
-        },
-        {
-          "id": 7,
-          "question": "g. Why was cyber law formulated in a separate section?",
-          "answer": "Cyber law was formulated separately because cyber crimes are different from traditional crimes. They require special legal provisions to address digital and online offenses.",
-          "content_type": "text"
-        },
-        {
-          "id": 8,
-          "question": "h. Why is the Electronic Transaction Act enacted?",
-          "answer": "The Electronic Transaction Act is enacted to regulate electronic records and online transactions. It also helps control cyber crimes and ensure secure digital communication.",
-          "content_type": "text"
-        },
-        {
-          "id": 9,
-          "question": "i. List out the components of ICT.",
-          "answer": "The main components of ICT are hardware, software, data, people, procedures, and communication networks. These components work together to process and share information.",
-          "content_type": "text"
-        },
-        {
-          "id": 10,
-          "question": "j. Write any five codes of conduct of ICT ethics.",
-          "answer": "Some codes of ICT ethics include: <ol><li>We Should not use computer to harm other people.</li><li>We should not interfere with other people's computer work.</li><li>We should not snoop around other people's files.</li><li>We should not use a computer to bear false witness.</li><li>We should not use a computer to steal.</li></ol>",
-          "content_type": "text"
-        },
-        {
-          "id": 11,
-          "question": "k. What are the ethical and social issues in ICT?",
-          "answer": "Ethical and social issues in ICT include privacy violation, cyber crime, digital divide, and misuse of information. These issues affect individuals and society as a whole.",
-          "content_type": "text"
-        },
-        {
-          "id": 12,
-          "question": "l. Who is a digital citizen? Write qualities.",
-          "answer": "A digital citizen is a person who uses digital technology responsibly and ethically. Good digital citizens respect others, follow cyber laws, and protect their online safety.",
-          "content_type": "text"
-        },
-        {
-          "id": 13,
-          "question": "m. List the major themes of a digital citizen.",
-          "answer": "Major themes of digital citizenship include digital access, communication, literacy, safety, ethics, and responsibility. These themes promote safe and effective use of technology.",
-          "content_type": "text"
-        },
-        {
-          "id": 14,
-          "question": "n. What is a digital society? How is it created?",
-          "answer": "A digital society is one where digital technology is used in daily life activities. It is created through widespread use of ICT in communication, education, business, and governance.",
-          "content_type": "text"
-        },
-        {
           "id": 15,
-          "question": "o. What information does a digital footprint contain?",
-          "answer": "A digital footprint contains information about online activities such as searches, social media posts, comments, and shared personal data. It represents a user’s online presence.",
+          "question": "a) What are the main components of multimedia technology? Explain any four components in detail.",
+          "answer": "<p>The main components of multimedia are text, image, audio, video, animation and graphics. All these parts work together to deliver messages effectively.</p><ol><li><strong>Text:</strong> The most basic and common component. It includes written words, letters, numbers and symbols, and is used to provide information and instructions.</li><li><strong>Image:</strong> Pictures, drawings or photographs that help explain ideas or decorate content.</li><li><strong>Audio:</strong> Includes sound effects, music and spoken words that make content lively and clear.</li><li><strong>Video:</strong> Moving images combined with sound that show actions, events or stories.</li></ol><p>Animation (a sequence of moving drawings that creates the illusion of motion) and graphics (charts, diagrams, icons and illustrations) are the remaining two components.</p>",
           "content_type": "text"
         },
         {
           "id": 16,
-          "question": "p. What are the major components of cyber law?",
-          "answer": "The major components of cyber law include cyber crime control, data protection, privacy rights, and regulation of electronic transactions.",
-          "content_type": "text"
+          "question": "b) Define raster graphics and vector graphics. Write any two differences between them.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "Raster Graphics",
+              "Vector Graphics"
+            ],
+            "rows": [
+              [
+                "Definition",
+                "Digital images made up of tiny colored squares called pixels, where each pixel holds a color.",
+                "Images made using mathematical formulas, lines, shapes and curves."
+              ],
+              [
+                "Clarity when enlarged",
+                "Becomes blurry when zoomed in or enlarged because the pixels stretch and become visible.",
+                "Stays sharp and clear at any size because resizing does not lose quality."
+              ],
+              [
+                "Common uses",
+                "Photographs, scanned images and detailed artwork (JPG, PNG, GIF).",
+                "Logos, icons, diagrams and illustrations (SVG, PDF)."
+              ]
+            ]
+          }
         },
         {
           "id": 17,
-          "question": "q. What happens when you break cyber law?",
-          "answer": "When cyber law is broken, legal actions such as fines, punishment, or imprisonment may occur. The punishment depends on the nature of the cyber crime.",
+          "question": "c) Explain any three uses of multimedia technology in daily life.",
+          "answer": "<p>Three uses of multimedia technology in daily life are:</p><ol><li><strong>Education:</strong> online classes, educational apps and digital presentations present information through sounds, visuals and text, so students understand better.</li><li><strong>Entertainment:</strong> videos, games, cartoons and music use text, audio, video and animation together to make content lively and interesting.</li><li><strong>Advertising and communication:</strong> advertisements and social media posts combine images, audio and video to attract attention and communicate messages faster and more clearly.</li></ol>",
           "content_type": "text"
         },
         {
           "id": 18,
-          "question": "r. What is IT policy? Write any five provisions.",
-          "answer": "IT policy is a government guideline for ICT development. It aims to improve economic conditions, promote social values, reduce poverty, and transform lifestyles through the use of ICT. Its provisions are: <ol><li>To empower and facilitate Nepal's participation in the Global Knowledge Society.</li><li>To transform Government service delivery regime by promoting transparency, efficiency, inclusiveness and participation through effective utilization of information and communication technologies.</li><li>To promote ICT to further productivity among the sectors that is key drivers of the national economy.</li><li>To foster efficient, inter-operable, secure, reliable and sustainable national ICT infrastructure in alignment with grass-root needs, and compliant with regional and international standards.</li><li>To promote research and innovation on the role of ICT on the resilience of low-income communities amid potential environmental, economic and social shocks.</li></ol>",
+          "question": "d) What is video resolution? Explain SD and HD video resolutions.",
+          "answer": "<p>Video resolution refers to the number of pixels (tiny dots) that make up a video image on a screen. It affects the video's clarity, sharpness and quality; higher resolution means better picture quality. There are two common types:</p><ul><li><strong>SD (Standard Definition):</strong> a video resolution with a lower number of pixels, usually 640×480 or 720×480 pixels. Videos look less sharp and detailed, but they need less storage space and less internet data, so they load faster on slow connections. Suitable for small screens, old televisions and basic mobile phones.</li><li><strong>HD (High Definition):</strong> a video resolution with a higher number of pixels, making videos look sharper, clearer and more colorful. Common HD resolutions are 1280×720 pixels and 1920×1080 pixels (Full HD). HD needs more storage space and a faster internet connection, but the viewing experience is much better than SD.</li></ul>",
           "content_type": "text"
         },
         {
           "id": 19,
-          "question": "s. Define vision and mission of IT Policy 2072.",
-          "answer": "The vision of IT Policy 2072 is \"To transform Nepal into an information and knowledge-based society and economy.\" Its mission is \"To create conditions for the intensified development and growth of ICT sector as a key driver for Nepal's sustainable development and poverty reduction strategies.\"",
+          "question": "e) Define frame rate. Write any two effects of frame rate on video quality.",
+          "answer": "<p>A frame rate is the number of individual images (frames) shown in one second of a video, measured in frames per second (fps). Two effects of frame rate on video quality are:</p><ol><li>A higher frame rate means smoother and clearer motion.</li><li>A lower frame rate may make the video look jumpy or choppy.</li></ol>",
           "content_type": "text"
         },
         {
           "id": 20,
-          "question": "t. What is the Electronic Transaction Act of Nepal?",
-          "answer": "Electronic Transaction Act (ETA) of Nepal is the cyber law of Nepal enacted in 2063 BS (2006 AD) to give legal recognition to electronic records and digital signatures. It regulates and secures electronic transactions and communications conducted through electronic means, ensuring authenticity, reliability, and legal validity.",
-          "content_type": "text"
+          "question": "f) What is animation? Explain the differences between 2D and 3D animation.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Basis",
+              "2D Animation",
+              "3D Animation"
+            ],
+            "rows": [
+              [
+                "Space",
+                "Creates motion in a two-dimensional space where objects have only height and width.",
+                "Creates motion in a three-dimensional space where objects have height, width and depth."
+              ],
+              [
+                "Appearance",
+                "Uses flat images, drawings or characters that move on a flat surface.",
+                "Makes characters and objects look realistic and life-like, visible from all sides."
+              ],
+              [
+                "Creation",
+                "Simple and easy to create using hand-drawn or computer-made flat images.",
+                "More complex and takes longer to create using advanced computer software."
+              ],
+              [
+                "Examples",
+                "Cartoons like Tom and Jerry, motion graphics in presentations.",
+                "Movies like Frozen, Toy Story, Avengers and 3D games."
+              ]
+            ]
+          }
         },
         {
           "id": 21,
-          "question": "u. What opportunities are provided by social media?",
-          "answer": "Social media provides opportunities for communication, learning, business promotion, and global connectivity. It helps people share ideas and information quickly.",
+          "question": "g) Which multimedia technology do you use to design poster or banner? Give reason.",
+          "answer": "<p>Image editing tools such as Adobe Photoshop, CorelDRAW, Illustrator or the web-based Pixlr are used to design a poster or banner. Pixlr is convenient for students because it runs directly in a web browser without installing software and provides cropping, filters, layers, retouching and text effects. These tools let us combine images, text and shapes on separate layers, adjust colors and export the design in formats like JPG, PNG or PDF suitable for printing or online use.</p>",
           "content_type": "text"
         },
         {
           "id": 22,
-          "question": "v. List the threats of social media.",
-          "answer": "Threats of social media include cyberbullying, privacy loss, addiction, and spread of false information. These threats can negatively affect users and society.",
+          "question": "h) What is an audio waveform? Write any two advantages of using audio waveform in multimedia.",
+          "answer": "<p>An audio waveform is a visual representation of sound waves. It shows how the sound's volume (loudness) and pitch (high or low tone) change over time: the waveform goes up and down to represent sound vibrations, higher waves mean louder sounds and lower waves mean softer sounds.</p><p>Two advantages are:</p><ol><li>It helps people edit, cut or mix sound precisely in music software and audio editors.</li><li>It lets editors see exactly where a sound is loud, soft, silent or distorted, so problems like noise can be found and corrected easily.</li></ol>",
+          "content_type": "text"
+        },
+        {
+          "id": 23,
+          "question": "i) Write any four image file formats used in multimedia technology with one feature each.",
+          "content_type": "table",
+          "table_data": {
+            "headers": [
+              "Format",
+              "One Feature"
+            ],
+            "rows": [
+              [
+                "PNG",
+                "High-quality image format that supports transparent backgrounds and uses lossless compression."
+              ],
+              [
+                "GIF",
+                "Supports simple animations and up to 256 colors."
+              ],
+              [
+                "JPG / JPEG",
+                "Popular format for photos that reduces file size by slightly lowering image quality."
+              ],
+              [
+                "SVG",
+                "Vector image format that can be resized without losing quality."
+              ]
+            ]
+          }
+        },
+        {
+          "id": 24,
+          "question": "j) What is the importance of video in multimedia? Write any three uses of video in multimedia applications.",
+          "answer": "<p>Video is a multimedia component that shows moving images along with sound, created by recording a series of images and playing them quickly one after another. It makes information more clear, lively and interesting, so the message is understood faster and remembered longer.</p><p>Three uses of video are:</p><ol><li>Online lessons and educational videos explain topics through live demonstrations.</li><li>Advertisements and social media messages attract and inform viewers.</li><li>Movies, presentations and video messages communicate stories and events effectively.</li></ol>",
+          "content_type": "text"
+        },
+        {
+          "id": 25,
+          "question": "k) Which image file format supports transparency? Explain with a reason.",
+          "answer": "<p>PNG (Portable Network Graphics) supports transparent backgrounds. It uses lossless compression, so the image quality stays the same when saved, and the transparent areas allow the image to be placed over another background, such as a gradient sky, without a visible box around it. That is why PNG is good for web images, icons and logos.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 26,
+          "question": "l) Which image file format should be used to design a large advertising display? Explain with a reason.",
+          "answer": "<p>A vector format such as SVG (or a PDF for print) should be used. Vector graphics are made using mathematical formulas, lines, shapes and curves instead of pixels, so they can be enlarged to any size, like a large advertising display, without losing quality. They stay sharp and clear, whereas a raster format like JPG would become blurry and show pixels when stretched to a big size.</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Write the Full Form of:",
+      "questions": [
+        {
+          "id": 27,
+          "question": "a) MP3",
+          "answer": "<p>MPEG Audio Layer 3</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 28,
+          "question": "b) AAC",
+          "answer": "<p>Advanced Audio Coding</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 29,
+          "question": "c) WAV",
+          "answer": "<p>Waveform Audio File</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 30,
+          "question": "d) SD",
+          "answer": "<p>Standard Definition</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 31,
+          "question": "e) HD",
+          "answer": "<p>High Definition</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 32,
+          "question": "f) PNG",
+          "answer": "<p>Portable Network Graphics</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 33,
+          "question": "g) GIF",
+          "answer": "<p>Graphics Interchange Format</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 34,
+          "question": "h) JPEG",
+          "answer": "<p>Joint Photographic Experts Group</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 35,
+          "question": "i) SVG",
+          "answer": "<p>Scalable Vector Graphics</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 36,
+          "question": "j) PDF",
+          "answer": "<p>Portable Document Format</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 37,
+          "question": "k) MOV",
+          "answer": "<p>Apple QuickTime Movie</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 38,
+          "question": "l) AVI",
+          "answer": "<p>Audio Video Interleave</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 39,
+          "question": "m) fps",
+          "answer": "<p>frames per second</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Write the tech terms for the following:",
+      "questions": [
+        {
+          "id": 40,
+          "question": "a) A technology that combines text, images, audio, video, and graphics to present information interactively.",
+          "answer": "<p>Multimedia technology</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 41,
+          "question": "b) The most basic and common multimedia component used to display written words, numbers, and symbols.",
+          "answer": "<p>Text</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 42,
+          "question": "c) Images made using mathematical formulas, lines, and shapes that do not lose quality when resized.",
+          "answer": "<p>Vector graphics</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 43,
+          "question": "d) Digital images made up of tiny colored squares called pixels that lose clarity when enlarged.",
+          "answer": "<p>Raster graphics</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 44,
+          "question": "e) The unit used to measure the number of frames shown per second in a video.",
+          "answer": "<p>Frame rate (fps)</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 45,
+          "question": "f) A video resolution with fewer pixels and lower image clarity, suitable for small screens.",
+          "answer": "<p>SD (Standard Definition)</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 46,
+          "question": "g) A video resolution with more pixels and sharper, clearer images, used in modern devices.",
+          "answer": "<p>HD (High Definition)</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 47,
+          "question": "h) A type of image file format that uses lossless compression and supports transparent backgrounds.",
+          "answer": "<p>PNG</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 48,
+          "question": "i) A visual representation of sound waves showing how volume and pitch change over time.",
+          "answer": "<p>Audio waveform</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 49,
+          "question": "j) A compressed audio file format commonly used for music and recordings online.",
+          "answer": "<p>MP3</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 50,
+          "question": "k) A video file format often used for professional video editing, developed by Apple.",
+          "answer": "<p>MOV</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 51,
+          "question": "l) Animation created in two-dimensional space using flat images.",
+          "answer": "<p>2D animation</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 52,
+          "question": "m) Animation created in three-dimensional space where objects have height, width, and depth.",
+          "answer": "<p>3D animation</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 53,
+          "question": "n) An image file format that supports simple animations and up to 256 colors.",
+          "answer": "<p>GIF</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 54,
+          "question": "o) A file format used to store text and images in a printable and easy-to-share document format.",
+          "answer": "<p>PDF</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Application-based Questions",
+      "questions": [
+        {
+          "id": 55,
+          "question": "a) Ram Sharan is preparing a digital poster for a school event. The poster has a gradient sky-colored background, and he wants to place another image on top of it without any visible background around that image. Which image file format should he use for this purpose, and why?",
+          "answer": "<p>He should use the PNG format. PNG supports transparent backgrounds and uses lossless compression, so the image keeps its quality and its transparent area lets the gradient sky background show through without any visible box or border around the image.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 56,
+          "question": "b) Anu is creating a video for online streaming that needs to load quickly, even on slow internet connections. Which video resolution should she select for this purpose, and why?",
+          "answer": "<p>She should select SD (Standard Definition), for example 640×480 or 720×480 pixels. SD videos have fewer pixels, so they require less storage space and use less internet data, which makes them load faster on slow connections. HD would look sharper but needs more data and a faster connection.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 57,
+          "question": "c) Prakash is developing an animated storytelling app for children. Which type of animation would be more suitable for his project: 2D animation or 3D animation? Give one reason.",
+          "answer": "<p>2D animation is more suitable. It is simple and easy to create using flat, hand-drawn or computer-made images, and flat cartoon-style characters move well on a mobile screen while keeping the app light and fast, which suits a children's storytelling app. 3D animation is more complex, takes longer to create and needs more processing power.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 58,
+          "question": "d) Sitasma is editing an audio file in multimedia software. She notices a visual graph on the screen showing changes in sound's loudness and pitch. What is this graph called, and how does it help her?",
+          "answer": "<p>The graph is called an audio waveform. It is a visual representation of sound waves that shows how volume (loudness) and pitch change over time. It helps her see exactly where the sound is loud, soft, silent or noisy, so she can cut, trim, remove noise or mix the audio precisely.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 59,
+          "question": "e) Hari Narayan wants to design a company logo that can be resized without losing clarity. Which type of graphic should he choose: raster or vector? Give one reason.",
+          "answer": "<p>He should choose vector graphics. Vector graphics are made using mathematical formulas, lines, shapes and curves rather than pixels, so they can be resized to any size, small or very large, without losing quality. They stay sharp and clear, which is ideal for logos and icons.</p>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Case Study-based Questions",
+      "questions": [
+        {
+          "id": 60,
+          "question": "a) Sundar Pulami is helping his school to design a multimedia-based digital notice board. He plans to display written information about school events, scanned photographs of students, audio clips of school songs, and short video messages from teachers. Suggest which multimedia components he should use for each of these tasks and explain why.",
+          "answer": "<p>He should use these multimedia components:</p><ol><li><strong>Text</strong> for written information about school events, because text is the most basic component for providing information and instructions.</li><li><strong>Image</strong> for scanned photographs of students, because images explain ideas and decorate content.</li><li><strong>Audio</strong> for the school songs, because audio includes music and spoken words that make content lively.</li><li><strong>Video</strong> for the teachers' messages, because video combines moving images with sound and shows actions and events clearly.</li></ol><p>He can also use graphics for charts of event schedules and animation to make the notice board attractive.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 61,
+          "question": "b) Kunta Magrati is preparing a digital presentation on \"Environmental Awareness\" for an inter-school multimedia competition. She wants to use images with transparent backgrounds, high-quality video clips, and clear audio narrations. Recommend appropriate file formats for her images, videos, and audio files, and explain your choices.",
+          "answer": "<p>The recommended formats are:</p><ul><li><strong>Images: PNG</strong>, because PNG supports transparent backgrounds and uses lossless compression, so the images stay high in quality and can be placed over any slide background without a visible box.</li><li><strong>Videos: MP4</strong>, because MP4 gives good video quality with a small file size and works on almost all devices and presentation software.</li><li><strong>Audio: WAV</strong> for the clearest original narration, or MP3 if the file must be small, because WAV is uncompressed and keeps the original sound while MP3 uses compression for easy storage and sharing.</li></ul>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Activity-based Questions",
+      "questions": [
+        {
+          "id": 62,
+          "question": "a) In a group of four, prepare a digital poster for a school safety awareness campaign using different multimedia components. Write down which components your group will use in the poster and explain their purpose.",
+          "answer": "<p>Our group will use these components:</p><ol><li><strong>Text:</strong> a short safety slogan and rules, to give clear written instructions.</li><li><strong>Image:</strong> photographs or drawings of safe and unsafe situations, to explain the message visually.</li><li><strong>Graphics:</strong> icons and a small chart of emergency numbers, to highlight important information.</li><li><strong>Audio/Video (QR-linked clip):</strong> a short clip of a fire drill, to show the correct actions.</li></ol><p>These components work together so the poster is attractive, easy to understand and easy to remember.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 63,
+          "question": "b) In pairs, record a short audio message about \"Save Trees\" and edit it using audio editing software to adjust the volume and remove background noise. Write the steps you would follow in this task.",
+          "answer": "<p>The steps are:</p><ol><li>Open the audio editor (e.g., Audacity) and create a new project.</li><li>Set up the microphone from the Device Toolbar and adjust the recording level.</li><li>Click Record and speak the \"Save Trees\" message, then click Stop.</li><li>Play the recording to check it.</li><li>Select the noisy portions and apply Effect → Noise Reduction to remove background noise.</li><li>Select the whole track and apply Effect → Amplify to adjust the volume.</li><li>Export the final message as MP3 or WAV with File → Export.</li></ol>",
+          "content_type": "text"
+        },
+        {
+          "id": 64,
+          "question": "c) Form a group of three and create a digital presentation on \"My Beautiful Country Nepal.\" The presentation should include text, images, videos, and background music. List the multimedia components you will use and mention one file format suitable for each component.",
+          "answer": "<p>The components and suitable formats are:</p><ul><li><strong>Text:</strong> slide titles and descriptions (stored inside the presentation file).</li><li><strong>Images:</strong> photos of Nepal's mountains and temples in JPG, or PNG where transparency is needed.</li><li><strong>Video:</strong> a short clip of a festival or trek in MP4.</li><li><strong>Audio:</strong> background music or narration in MP3.</li></ul>",
+          "content_type": "text"
+        },
+        {
+          "id": 65,
+          "question": "d) In a group of three of you, design a comparison chart that explains the differences between raster graphics and vector graphics. Include at least three points of comparison in your chart, such as image clarity when enlarged, creation method, and common uses.",
+          "answer": "<p>Our comparison chart:</p><table border='1' cellpadding='5' style='border-collapse: collapse;'><thead><tr><th>Basis</th><th>Raster Graphics</th><th>Vector Graphics</th></tr></thead><tbody><tr><td>Creation method</td><td>Made of tiny colored squares called pixels; each pixel holds a color.</td><td>Made using mathematical formulas, lines, shapes and curves.</td></tr><tr><td>Clarity when enlarged</td><td>Becomes blurry because the pixels stretch and become visible.</td><td>Stays sharp and clear at any size without losing quality.</td></tr><tr><td>Common uses</td><td>Photographs, scanned images and detailed artwork.</td><td>Logos, icons, diagrams and illustrations.</td></tr><tr><td>Common formats</td><td>JPG, PNG, GIF</td><td>SVG, PDF</td></tr></tbody></table>",
+          "content_type": "text"
+        }
+      ]
+    },
+    {
+      "question_group": "Lab Activities",
+      "questions": [
+        {
+          "id": 66,
+          "question": "1. Create a birthday greeting card in Pixlr by using the Text and Shape tools to design an attractive and meaningful layout.",
+          "answer": "<p>Steps: open Pixlr and create a new blank canvas → add a background image with Layer → Add Image as Layer → select the Text Tool (T) and type the greeting, then set font, size and color → use the Shape Tool to add rectangles, circles or lines as borders and decorations → arrange the layers in the Layer Panel → export with File → Export As (PNG or JPG).</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 67,
+          "question": "2. Place an image in your design and position it properly. Then, add the text \"Happy Birthday\" and decorative shapes like stars or balloons to complete the design.",
+          "answer": "<p>Steps: go to Layer → Add Image as Layer and select the image → resize, move and rotate it to position it properly → add the text \"Happy Birthday\" with the Text Tool on a new layer → add stars and balloons with the Shape Tool or stickers → adjust the opacity and order of the layers → preview and export the finished card.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 68,
+          "question": "3. Place your image, such as a balloon or a cake, select a part of the image, and edit or move it without affecting the rest of the design.",
+          "answer": "<p>Steps: place the image on the canvas → choose a selection tool (Marquee, Lasso or Magic Wand) and select only the balloon or cake → move, resize or apply effects to the selected area → the rest of the design stays unchanged because the selection limits the edit to the chosen part.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 69,
+          "question": "4. Crop your image to remove unnecessary background and focus on the main subject, such as a cake or birthday card design.",
+          "answer": "<p>Steps: select the Crop Tool from the toolbar → drag the crop box around the main subject and adjust its corners → click Apply or press Enter → the unnecessary background is removed and the subject is highlighted.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 70,
+          "question": "5. Adjust the colors of your birthday card design, including the image, text, and shapes, by modifying brightness, contrast, or saturation to make the card more colorful and attractive.",
+          "answer": "<p>Steps: choose Adjustments (or the Auto Fix tool) → increase brightness and contrast to make the card brighter → adjust hue and saturation to make the colors richer → apply the change to the whole image or to a selected area → compare with the original before saving.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 71,
+          "question": "6. Use the Brush Tool to decorate your birthday card. Use the Eraser, Magic Eraser, and Background Eraser tools to remove unwanted areas or backgrounds and make your card clean and attractive.",
+          "answer": "<p>Steps: select the Draw/Brush Tool and paint decorations with the required color, brush size and opacity → use the Standard Eraser to remove mistakes manually → click with the Magic Eraser on a similar-color background to remove it quickly → use the Background Eraser to keep the main subject and delete the rest of the background.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 72,
+          "question": "7. Apply special effects such as drop shadow, glow, or blur to your birthday card design to make it more attractive and professional-looking.",
+          "answer": "<p>Steps: select the text or shape layer → open Layer Style in the right panel → add Drop Shadow, Glow, Inner Glow or Outline → to blur or sharpen the image use the Filter menu (Blur, Sharpen, Glowing Edges) → adjust the settings and preview the effect on the individual layer.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 73,
+          "question": "8. Open Audacity and create a new project named My First Edit, then save it on your desktop.",
+          "answer": "<p>Steps: launch Audacity → File → New (Ctrl + N) to get a blank Project Window → keep the Project Rate at 44100 Hz for CD-quality sound → File → Save Project → Save Project As → name it \"My First Edit\" and choose the Desktop as the location. The file is saved with the .aup3 extension.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 74,
+          "question": "9. Try recording your name and a short sentence like \"This is my first recording in Audacity.\" Then play it back to hear the result.",
+          "answer": "<p>Steps: connect the microphone and select it in the Device Toolbar → adjust the input volume slider → click the Record button (or press R) and say your name and the sentence → click Stop (or press Spacebar) → click Play to listen to the recording.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 75,
+          "question": "10. Import a music clip and play it in Audacity to check how it appears on the timeline.",
+          "answer": "<p>Steps: File → Import → Audio → browse and select the music file (e.g., .mp3, .wav, .ogg) → click Open → the clip appears as a new track with its waveform on the timeline → click Play to listen to it and observe the waveform.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 76,
+          "question": "11. Select a short portion of your recording and cut out an unwanted part to remove silence or mistakes. Then cut another section and paste it to a new location to rearrange your audio. Finally, use the Time Shift Tool to adjust clip positions precisely and play the project to review your edits.",
+          "answer": "<p>Steps: select the unwanted part with the Selection Tool → Edit → Cut (Ctrl + X) to remove it → select another section and copy or cut it → place the cursor at the new location → Edit → Paste (Ctrl + V) → drag clips with the Time Shift Tool (↔) for precise placement → use Undo (Ctrl + Z) if needed → play the project to review.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 77,
+          "question": "12. Select a short section of your audio and try adding different effects such as Amplify or Fade In. Then play the track to observe how the sound changes.",
+          "answer": "<p>Steps: select a portion of the track → open the Effect menu → choose Amplify or Fade In → adjust the settings in the dialog box → click Preview to hear the change → click OK to apply → play the track to compare the sound before and after the effect.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 78,
+          "question": "13. Export your edited project in both MP3 and WAV formats. Compare the file sizes and playback quality to understand the difference between compressed and uncompressed audio.",
+          "answer": "<p>Steps: File → Export → Export as MP3 and save the file, then repeat with Export as WAV → compare the two files. The MP3 file is much smaller because it is compressed but keeps good quality, while the WAV file is larger because it is uncompressed and keeps the original sound without loss.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 79,
+          "question": "14. Log in to Clipchamp and explore the dashboard. Recognize and become familiar with all the components and understand what each one is used for.",
+          "answer": "<p>The dashboard has these parts: Project Title/Name Bar, Your Media, Sidebar/Editing Tools Panel, Timeline/Editing Area, Preview Window/Monitor, Playback Controls, Properties/Inspector Panel and Timeline Controls. Project Title names the video, Your Media holds imported files, the Sidebar gives tools like Text and Transitions, the timeline arranges clips, the preview shows the result, playback controls play or pause it, the inspector adjusts clip properties and timeline controls zoom the timeline.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 80,
+          "question": "15. Import at least two videos, one image, and one audio file into Clipchamp and check that they appear in the Your Media section.",
+          "answer": "<p>Steps: open the Your Media section → click \"Import media\" or drag the files into it → select two videos, one image and one audio file → wait for the upload to finish → all files now appear in Your Media and are ready to be added to the timeline.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 81,
+          "question": "16. Drag one video clip into the timeline and play it in the preview window. Try pausing, playing, and seeking at different points to see how it works.",
+          "answer": "<p>Steps: drag the video clip from Your Media to the timeline → use the Play button under the preview window to start it → use Pause to stop temporarily → drag the playhead or use the seek bar to jump to different points → zoom the timeline if the clips are hard to see.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 82,
+          "question": "17. Import a short video, trim the beginning and end, then split it into two clips and observe how each part can be edited separately.",
+          "answer": "<p>Steps: drag the clip into the timeline → to trim, click the clip and drag its edges inward to remove the unwanted start and end → move the playhead to the cutting point → click the Split button (scissor icon) to divide the clip into two parts → click each part to trim it further or add effects separately.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 83,
+          "question": "18. Add a title at the beginning of your video and a caption in the middle. Try changing the font style and color to see the effect.",
+          "answer": "<p>Steps: select the clip in the timeline → click Text in the Sidebar → choose a title template and drag it to the beginning of the timeline → drag a caption style to the middle → click each text on the timeline and change the words, font, size and color in the inspector → preview the video.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 84,
+          "question": "19. Select a video clip and increase or decrease the volume. Then, speed up or slow down a section of the video and observe the effect in the preview window.",
+          "answer": "<p>Steps: select the clip → open the Properties/Inspector Panel → move the volume slider up or down → select the Speed option and choose faster or slower → preview the clip to see and hear the change.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 85,
+          "question": "20. Apply a filter to one clip and add a transition between two clips. Preview your video to see how it looks.",
+          "answer": "<p>Steps: select the clip and open the Properties/Inspector Panel → click Filters and choose a style → place two clips next to each other on the timeline → open Transitions in the Sidebar → drag the chosen transition between the two clips → preview the result.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 86,
+          "question": "21. Insert one background music track in your video and adjust the volume so it doesn't overpower the original video sound.",
+          "answer": "<p>Steps: click Your Media to upload your own audio file or click Stock Audio → choose a track → drag it to the audio layer below the video clips → adjust its length, start position and volume slider so the music stays in the background → preview to check the balance.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 87,
+          "question": "22. Add one sticker and one shape to your video. Resize or move them to fit your scene creatively.",
+          "answer": "<p>Steps: open the Content Library in the Sidebar → select Graphics or Stickers and Shapes → choose a sticker and drag it above the video clip → choose a shape and do the same → click each item in the timeline and resize, move or rotate it in the preview window → adjust how long it appears.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 88,
+          "question": "23. Change your project's screen size to 16:9 and then preview your video to see how it fits the frame.",
+          "answer": "<p>Steps: click the aspect ratio icon near the top right of the preview window → choose 16:9 (Widescreen), which is best for YouTube or a computer display → the preview adjusts to the new size → continue editing before exporting.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 89,
+          "question": "24. Export your edited video in 720p resolution and save it to your computer. Then, play it to check the final result.",
+          "answer": "<p>Steps: click the Export button at the top right → choose 720p resolution → wait while Clipchamp processes the video → click Save to your computer → open the saved MP4 file and play it to check the result.</p>",
+          "content_type": "text"
+        },
+        {
+          "id": 90,
+          "question": "25. Discuss with your friend about the safety rules you will follow when sharing your videos online or with others.",
+          "answer": "<p>We will follow these rules: watch the full video before sharing to make sure it is appropriate and respectful; never share personal information, school details or private images; share only with trusted people such as teachers, classmates or family; use safe and approved platforms recommended by the school; and respect copyright laws by using only free or permitted music, images and clips.</p>",
           "content_type": "text"
         }
       ]
